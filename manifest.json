@@ -1,1 +1,1 @@
-{"name": "Mon organisation", "short_name": "Mon organisation", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#123b39", "theme_color": "#123b39", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}], "id": "./"}
+{"name": "Mon organisation", "short_name": "Mon organisation", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#123b39", "theme_color": "#123b39", "icons": [{"src": "icon.png?v=44", "sizes": "512x512", "type": "image/png"}], "id": "./"}
