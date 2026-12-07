@@ -1,0 +1,1 @@
+{"name": "Mon organisation", "short_name": "Mon organisation", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#142b4d", "theme_color": "#142b4d", "icons": [{"src": "icon.png?v=61", "sizes": "512x512", "type": "image/png"}], "id": "./"}
