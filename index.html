@@ -99,11 +99,11 @@ body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section[d
 body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] .hubNew101{flex-direction:column;align-items:flex-start;justify-content:center;gap:10px}
 body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] .hubName101{flex:none;font-size:15px}
 body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] .hubChevron101{position:absolute;right:0;top:4px}
-body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section[data-module65=finance]{grid-column:1/-1}
-body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section[data-module65=finance] button{min-height:91px!important}
-body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section[data-module65=finance] .hubNew101{flex-direction:row;align-items:center;justify-content:flex-start}
-body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section[data-module65=finance] .hubName101{flex:1;font-size:17px}
-body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section[data-module65=finance] .hubChevron101{position:static}
+body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section.hubWide110[data-module65]{grid-column:1/-1}
+body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section.hubWide110[data-module65] button{min-height:91px!important}
+body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section.hubWide110[data-module65] .hubNew101{flex-direction:row;align-items:center;justify-content:flex-start}
+body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section.hubWide110[data-module65] .hubName101{flex:1;font-size:17px}
+body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section.hubWide110[data-module65] .hubChevron101{position:static}
 body[data-profile=L][data-module=menu] #hub38[data-hub-style101=halo] section[data-module65] button{background:transparent!important;border:0!important;min-height:126px!important;justify-content:center;padding:5px!important;border-radius:20px}
 body[data-profile=L][data-module=menu] #hub38[data-hub-style101=halo] .hubNew101{flex:none;flex-direction:column;justify-content:center;gap:9px;text-align:center}
 body[data-profile=L][data-module=menu] #hub38[data-hub-style101=halo] .hubIcon101{width:80px;height:80px;border-radius:50%;background:var(--hubTint101);border:1px solid var(--hubAccent101);box-shadow:0 6px 20px #0000000c}
@@ -839,7 +839,83 @@ body[data-profile][data-module=vehicles] #vcontent49 .vehicleDelete109{padding:0
 @media(prefers-reduced-motion:reduce){body[data-module=vehicles] #vcontent49 button{transition:none}body[data-module=vehicles] #vcontent49 button:active{transform:none}}
 
 </style>
-<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V109</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V109</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><header><h1>Mon organisation <small style="font-size:12px">V109</small></h1><button class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><button id="switchProfile" class="alt">Changer de profil</button></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V109</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V109</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V109</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V109</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><style id="workout95">
+<style id="style110">
+/* V110 – Bento placement follows the first visible slot. New calendar uses cool indigo. */
+body[data-profile=L][data-module=menu] #hub38 section[data-module65=day]{--hubAccent101:#a4a9e9;--hubTint101:#282b46}
+body[data-profile=L][data-mode71=light][data-module=menu] #hub38 section[data-module65=day]{--hubAccent101:#555ca0;--hubTint101:#e5e6f8}
+.hubIcon101 .hubIcon-day110{background:none!important;border:2px solid currentColor;border-radius:5px;position:relative;width:22px;height:21px;}
+.hubIcon-day110:before{content:'';position:absolute;top:5px;left:0;right:0;border-top:2px solid currentColor}
+.hubIcon-day110:after{content:'';position:absolute;width:3px;height:3px;border-radius:1px;background:currentColor;top:10px;left:4px;box-shadow:6px 0 currentColor,0 5px currentColor,6px 5px currentColor}
+body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] section[data-module65]{user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] .hubHeld110 button{opacity:.25;outline:1px dashed var(--hubAccent101);transform:none!important}
+.hubDragging110{user-select:none;-webkit-user-select:none;cursor:grabbing;}
+button.hubGhost110{position:fixed!important;display:flex;align-items:center;z-index:2147483647!important;pointer-events:none!important;box-sizing:border-box;margin:0!important;padding:13px 15px!important;border-radius:20px!important;border:1px solid var(--hubAccent101)!important;transform:scale(1.045);box-shadow:0 16px 38px #0006;overflow:hidden}
+.hubGhost110 .hubLegacy101,.hubGhost110 .moduleSub71{display:none!important}
+.hubGhost110 .hubNew101{display:flex;flex:1;gap:10px;text-align:left;align-items:flex-start;justify-content:center;flex-direction:column}
+.hubGhost110 .ghostWide110{flex-direction:row;align-items:center;justify-content:flex-start}
+.hubGhost110 .hubIcon101{display:grid;place-items:center;color:var(--hubAccent101);background:var(--hubTint101);width:46px;height:46px;border-radius:13px}
+.hubGhost110 .hubName101{font-size:15px;font-weight:600}
+.hubGhost110 .hubChevron101{margin-left:auto;color:var(--hubAccent101);font-size:24px}
+.hubArrange110{display:none}
+body[data-profile=L][data-module=menu] #hub38[data-hub-style101=bento] .hubArrange110{display:block;text-align:center;margin:16px 0 0;font-size:11px;color:var(--sub71);opacity:.8}
+body[data-module=day] #day110{max-width:620px;min-width:0;padding-top:20px}
+#day110 header h1{font-size:clamp(24px,5.5vw,29px)}
+#day110 header button{min-height:44px;min-width:44px}
+#dayContent110{display:grid;gap:13px;min-width:0}
+body[data-profile][data-module=day] #day110 section{margin:0;padding:16px;border:1px solid var(--border71);border-radius:19px;min-width:0}
+#day110 h2,#dayDialog110 h2{margin:0;font-size:19px;letter-spacing:-.3px}
+#day110 button,#dayDialog110 button{touch-action:manipulation;transition:transform .16s ease,filter .16s ease}
+#day110 button:active,#dayDialog110 button:active{transform:scale(.98)}
+#day110 button:disabled,#dayDialog110 button:disabled{opacity:.6}
+.dayHeader110{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;gap:7px;text-align:center;margin:8px 0 0}
+.dayHeader110>button{font-size:26px;padding:4px;height:44px;border-radius:12px}
+.dayHeader110 strong{font-size:17px;text-transform:capitalize;display:block}
+body[data-profile][data-module=day] #day110 .dayToday110{background:transparent!important;color:var(--accent71)!important;padding:5px 8px;font-size:12px;line-height:1.3}
+.dayActions110{display:grid;grid-template-columns:minmax(0,1fr) 53px;gap:8px}
+body[data-profile][data-module=day] #day110 .dayPrimary110,body[data-profile] #dayDialog110 .dayPrimary110{background:var(--accent71)!important;color:var(--bg71)!important;border:1px solid var(--accent71);border-radius:13px;min-height:49px;font-weight:650;width:100%}
+body[data-mode71=light][data-module=day] #day110 .dayPrimary110,body[data-mode71=light] #dayDialog110 .dayPrimary110{color:#fff!important}
+#day110 .dayAdd110{font-size:30px;line-height:1;padding:8px;min-height:53px}
+#day110 .dayRefresh110{font-size:24px;border-radius:13px;padding:5px}
+.dayPanelTitle110{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:9px}
+.dayPanelTitle110>span{font-size:12px;color:var(--sub71);font-variant-numeric:tabular-nums}
+body[data-profile][data-module=day] #day110 .dayEvent110{display:grid;grid-template-columns:66px 3px minmax(0,1fr) 13px;align-items:stretch;gap:10px;min-height:67px;width:100%;text-align:left;padding:12px 0;margin:0;background:transparent!important;color:var(--ink71)!important;border-radius:0;border-bottom:1px solid var(--border71)}
+#day110 .dayEvent110:last-child{border-bottom:0}
+.dayTime110{font-size:13px;font-weight:650;line-height:1.35;align-self:center}
+.dayTime110 small{display:block;font-size:11px;font-weight:400;color:var(--sub71);margin-top:3px}
+.dayStripe110{display:block;border-radius:5px;min-height:40px}
+.dayText110{align-self:center;min-width:0;overflow-wrap:anywhere}
+.dayText110 strong{display:block;font-size:15px;font-weight:650}
+.dayText110 small{display:block;color:var(--sub71);font-size:12px;margin-top:4px}
+.dayArrow110{align-self:center;font-size:23px;color:var(--sub71)}
+.dayTask110{display:grid;grid-template-columns:minmax(0,1fr) 44px;align-items:center;min-height:55px;border-bottom:1px solid var(--border71);gap:5px}
+.dayTask110:last-child{border-bottom:0}
+#day110 .dayTask110 label{display:flex;gap:11px;align-items:center;margin:0;min-height:48px;font-size:15px;color:var(--ink71)!important;overflow-wrap:anywhere}
+#day110 .dayTask110 input{width:21px;height:21px;flex:0 0 21px;margin:0;accent-color:var(--accent71)}
+#day110 .dayTask110 button{background:transparent!important;color:var(--sub71)!important;padding:5px;font-size:24px;min-height:44px}
+.dayDone110 label span{text-decoration:line-through;opacity:.65}
+.dayEmpty110{font-size:14px;color:var(--sub71);margin:9px 0 2px}
+.dayState110{display:grid;gap:10px;justify-items:center;text-align:center;padding:25px 18px!important}
+.dayState110 p{font-size:14px;color:var(--sub71);margin:0 0 5px}
+.dayBigIcon110{font-size:33px;color:var(--accent71);display:grid;place-items:center;width:65px;height:65px;border-radius:19px;background:color-mix(in srgb,var(--accent71) 12%,transparent)}
+.dayNotice110{font-size:13px;color:var(--red71);margin:0;overflow-wrap:anywhere}
+.dayNotice110:empty{display:none}
+body[data-profile][data-module=day] #day110 .dayDisconnect110{background:transparent!important;color:var(--sub71)!important;font-size:12px;border:0;justify-self:center}
+#dayDialog110{width:min(92vw,460px);max-height:88dvh;padding:18px;color:var(--ink71);background:var(--panel71);border:1px solid var(--border71);border-radius:23px}
+#dayDialog110 form{display:grid;gap:9px}
+#dayDialog110 label{margin:0;display:grid;gap:4px;font-size:13px}
+#dayDialog110 input,#dayDialog110 select,#dayDialog110 textarea{font-size:16px;width:100%;min-width:0;margin:0;padding:10px;border:1px solid var(--border71);border-radius:11px}
+#dayDialog110 .dayAll110{display:flex;align-items:center;gap:9px;min-height:35px}
+#dayDialog110 .dayAll110 input{width:19px;height:19px;accent-color:var(--accent71)}
+.dayTimes110,.dayType110{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.dayTimes110[hidden]{display:none}
+.dayType110{margin:13px 0}
+#dayDialog110 .dayType110 button{background:var(--bg71)!important;color:var(--sub71)!important;border:1px solid var(--border71);min-height:43px;font-size:14px}
+#dayDialog110 .dayType110 .chosen110{border-color:var(--accent71);color:var(--accent71)!important;background:color-mix(in srgb,var(--accent71) 14%,var(--bg71))!important}
+#dayDialog110 button.alt{min-height:44px}
+@media(prefers-reduced-motion:reduce){#day110 button,#dayDialog110 button{transition:none}}
+
+</style>
+<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V110</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V110</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><header><h1>Mon organisation <small style="font-size:12px">V110</small></h1><button class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="day"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'day',event)" aria-label="Ma journée"><span class="hubLegacy101">Ma journée →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-day110"></i></span><span class="hubName101">Ma journée</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><p class="hubArrange110">Maintiens une carte pour la déplacer.</p><button id="switchProfile" class="alt">Changer de profil</button></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="day110" hidden><header><button class="alt" onclick="dayBack110()" aria-label="Retour au menu">←</button><h1>Ma journée <small>V110</small></h1></header><p id="dayReturn110" class="dayNotice110" role="status"></p><div id="dayContent110"></div></main><dialog id="dayDialog110"><div id="dayDialogBody110"></div></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V110</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V110</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V110</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V110</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><style id="workout95">
 #workouts67 .increment95{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--border71,#555);padding:0 0 10px;margin:0 0 12px;font-size:13px;color:var(--sub71,#bbb)}
 #workouts67 .increment95 select{width:104px;flex:0 0 104px;margin:0;padding:6px;font-size:13px}
 #workouts67 .chart95{display:block;overflow:visible;color:var(--ink71,#eee)}
@@ -905,8 +981,8 @@ let own38, list38, page38='menu', stores38=[], products38=[], items38=[], prices
 const pending42=new Map();
 const db38=()=>active.client;
 function toggle42(id){if(pending42.has(id)){clearTimeout(pending42.get(id));pending42.delete(id);draw38();return;}const client=db38();const timer=setTimeout(async()=>{if(groceryPremium107()&&!drag76)draw38();try{const changed=result38(await client.from("grocery_items").update({purchased:true,purchased_at:new Date().toISOString()}).eq("id",id).eq("purchased",false).select("id"));if(!changed.length){await refresh38();throw Error("Article déjà acheté ou permission de modification manquante.");}items38=items38.filter(i=>i.id!==id);++load38;}catch(e){alert(e.message);}finally{pending42.delete(id);if(active&&db38()===client&&page38==="grocery"){draw38();refresh38();}}},3000);pending42.set(id,timer);draw38();}
-function applyModules65(){document.querySelectorAll('[data-module65]').forEach(el=>{el.hidden=s.modules65?.[el.dataset.module65]===false;el.style.display=el.hidden?'none':'';});applyHubStyle101();}
-function settings65(){const names={finance:'Mes finances',grocery:'Mon épicerie',vehicles:'Mes véhicules',meals:'Mes repas',workouts:'Mes workouts'}; $('moduleChoices65').innerHTML=Object.entries(names).map(([k,n])=>`<label style="display:flex;align-items:center;gap:12px;padding:12px 0"><input style="width:22px;height:22px" type="checkbox" ${s.modules65?.[k]===false?'':'checked'} onchange="toggleModule65('${k}',this.checked)">${n}</label>`).join('');const pref=$('hubStyleSettings101');pref.hidden=own38!=='L';if(own38==='L')$('hubStyle101').value=hubStyle101();$('settings65').showModal();}
+function applyModules65(){document.querySelectorAll('[data-module65]').forEach(el=>{el.hidden=s.modules65?.[el.dataset.module65]===false;el.style.display=el.hidden?'none':'';});applyHubStyle101();applyHubOrder110();}
+function settings65(){const names={finance:'Mes finances',grocery:'Mon épicerie',vehicles:'Mes véhicules',meals:'Mes repas',workouts:'Mes workouts',day:'Ma journée'}; $('moduleChoices65').innerHTML=Object.entries(names).map(([k,n])=>`<label style="display:flex;align-items:center;gap:12px;padding:12px 0"><input style="width:22px;height:22px" type="checkbox" ${s.modules65?.[k]===false?'':'checked'} onchange="toggleModule65('${k}',this.checked)">${n}</label>`).join('');const pref=$('hubStyleSettings101');pref.hidden=own38!=='L';if(own38==='L')$('hubStyle101').value=hubStyle101();$('settings65').showModal();}
 function toggleModule65(k,v){s.modules65={...s.modules65,[k]:v};applyModules65();cloudSave();}
 let expanding66=false;
 function expand66(button,page,event){
@@ -922,8 +998,8 @@ function expand66(button,page,event){
  a.oncancel=finish;setTimeout(()=>{if(layer.isConnected){try{if(page38==='menu')go38(page);}finally{finish();}}},650);
  }catch(e){finish();go38(page);}
 }
-function go38(page){page38=page;document.body.dataset.profile=own38;$('workouts67').hidden=page!=='workouts';if(page==='workouts'){workoutPage67='home';drawWorkout67();}$('meals64').hidden=page!=='meals';if(page==='meals'){mealPage64='home';draw64();}document.body.dataset.module=page;applyTheme71();document.querySelector('meta[name="theme-color"]').content=({menu:"#142b4d",finance:"#123b39",grocery:"#392b20",vehicles:"#101216",meals:"#21192d",workouts:"#111111"})[page]||"#142b4d";$('vehicles49').hidden=page!=='vehicles';document.body.classList.toggle('vehicle49',page==='vehicles');if(page==='vehicles'){vid49=null;section51=null;editing49=false;refresh49();}$('hub38').hidden=page!=='menu';if(page==='menu')applyModules65();$('grocery38').hidden=page!=='grocery';$('finance38').hidden=page!=='finance';$('nav').hidden=page!=='finance';if(page==='finance'){render();refresh55();}applyTheme71();if(page==='grocery'){list38=own38;chosen38=null;$('search38').value='';draw38();refresh38();} }
-function start38(){own38=active.uid===owners38.L?'L':'E';list38=own38;try{selectedStore40=localStorage.getItem('mf-store70-'+own38)}catch(e){};$('who38').textContent=names38[own38];go38('menu');channel38=db38().channel('grocery-v49');for(const table of ['grocery_stores','grocery_products','grocery_items','grocery_prices','vehicles','vehicle_records'])channel38.on('postgres_changes',{event:'*',schema:'public',table},()=>{if(page38==='grocery')refresh38();if(page38==='vehicles')refresh49()});channel38.subscribe(status=>{if(status==='SUBSCRIBED'&&page38==='grocery')refresh38()});}
+function go38(page){if(page38==='day'&&page!=='day')daySeq110++;page38=page;$('day110').hidden=page!=='day';if(page==='day')dayEnter110();document.body.dataset.profile=own38;$('workouts67').hidden=page!=='workouts';if(page==='workouts'){workoutPage67='home';drawWorkout67();}$('meals64').hidden=page!=='meals';if(page==='meals'){mealPage64='home';draw64();}document.body.dataset.module=page;applyTheme71();document.querySelector('meta[name="theme-color"]').content=({menu:"#142b4d",finance:"#123b39",grocery:"#392b20",vehicles:"#101216",meals:"#21192d",workouts:"#111111"})[page]||"#142b4d";$('vehicles49').hidden=page!=='vehicles';document.body.classList.toggle('vehicle49',page==='vehicles');if(page==='vehicles'){vid49=null;section51=null;editing49=false;refresh49();}$('hub38').hidden=page!=='menu';if(page==='menu')applyModules65();$('grocery38').hidden=page!=='grocery';$('finance38').hidden=page!=='finance';$('nav').hidden=page!=='finance';if(page==='finance'){render();refresh55();}applyTheme71();if(page==='grocery'){list38=own38;chosen38=null;$('search38').value='';draw38();refresh38();} }
+function start38(){own38=active.uid===owners38.L?'L':'E';list38=own38;try{selectedStore40=localStorage.getItem('mf-store70-'+own38)}catch(e){};$('who38').textContent=names38[own38];go38('menu');channel38=db38().channel('grocery-v49');for(const table of ['grocery_stores','grocery_products','grocery_items','grocery_prices','vehicles','vehicle_records'])channel38.on('postgres_changes',{event:'*',schema:'public',table},()=>{if(page38==='grocery')refresh38();if(page38==='vehicles')refresh49()});channel38.subscribe(status=>{if(status==='SUBSCRIBED'&&page38==='grocery')refresh38()});dayReturn110();}
 function result38(r){if(r.error)throw Error(r.error.message);return r.data;}
 async function refresh38(){const seq=++load38;try{const r=await Promise.all([db38().from('grocery_stores').select('*').order('name'),db38().from('grocery_products').select('*').order('name'),db38().from('grocery_items').select('*').eq('purchased',false),db38().from('grocery_prices').select('*')]);const [a,b,c,d]=r.map(result38);if(seq!==load38)return;stores38=a;products38=b;items38=c;prices39=d;draw38();$('gstatus38').textContent='Synchronisé';}catch(e){$('gstatus38').textContent='Erreur : '+e.message;}}
 const norm38=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
@@ -1284,7 +1360,7 @@ function chart68(h,e){
 }
 function drawWorkout67(){const d=workoutData67(),el=$('workoutContent67'),p=programs67[workoutId67];if(workoutPage67==='home'){el.innerHTML=['Main split','Réhabilitation'].map((n,i)=>`<button class="workTile68" onclick="openSplit87(${i})">${n}</button>`).join('');return;}if(workoutPage67==='split'||workoutPage67==='history'){const hist=workoutPage67==='history';el.innerHTML=(hist?'<h2>Historique</h2>':'')+programs67.map((p,i)=>((i<4)===(split87===0))?`<button class="workTile68" onclick="${hist?'history68':'startWorkout67'}(${i})">${p[0]}</button>`:'').join('')+(hist?'':'<button class="workHistory68" onclick="nav68(\'history\')">Historique</button>');return;}if(workoutPage67==='historyDetail'){const h=d.history.filter(x=>x.program===workoutId67);el.innerHTML=`<h2>${esc(p[0])}</h2><section><h3>Progression par exercice</h3><select aria-label="Exercice" onchange="chartExercise68=Number(this.value);drawWorkout67()">${p[1].map((e,i)=>`<option value="${i}" ${i===chartExercise68?'selected':''}>${e[0]}</option>`).join('')}</select>${chart68(h,p[1][chartExercise68])}</section>`+h.map(x=>`<details><summary>${new Date(x.date).toLocaleString('fr-CA')}</summary>${p[1].map((e,i)=>{const z=representative68(x.sets[i]);if(e[1]==='floors')return `<div class="workOld68">${e[0]} · ${z.floors??'—'}</div>`;return `<div class="workOld68">${e[0]} · ${x.sets[i]?.length||0} séries · ${weightLabel67(z.weight,e[1])}${e[1]==='dual'?' / '+weightLabel67(z.weight2,e[1]):''} × ${z.reps??'—'}</div>`;}).join('')}</details>`).join('');return;}const a=d.drafts[workoutId67];el.innerHTML=`<h2>${esc(p[0])}</h2><div class="workTable106"><div class="workRow68 workHead68"><span>Exercice</span><span>Séries</span><span>Poids</span><span>Reps</span></div>`+p[1].map((e,i)=>{const z=representative68(a.sets[i]);if(e[1]==='floors')return `<div class="workRow68"><span>${e[0]}</span><div style="grid-column:2/-1">${select68(i,'floors',z.floors,floorOptions96(e,z.floors),'floors')}</div></div>`;return `<div class="workRow68"><span>${e[0]}</span>${select68(i,'count',a.sets[i].length,[1,2,3,4],e[1])}${e[1]==='dual'?`<div class="dual87">${select68(i,'weight',z.weight,weightOptions95(e,'weight',z.weight),'dual')}${select68(i,'weight2',z.weight2,weightOptions95(e,'weight2',z.weight2),'dual')}</div>`:select68(i,'weight',z.weight,weightOptions95(e,'weight',z.weight),e[1])}${select68(i,'reps',z.reps,Array.from({length:21},(_,j)=>j),e[1])}</div>`;}).join('')+'</div><button class="workHistory68 workSave106" onclick="finishWorkout67()">Enregistrer le workout</button>';}
 
-function applyTheme71(){const b=document.body,p=b.dataset.profile;if(!p)return;let mode;try{mode=localStorage.getItem('mo-theme71-'+p)}catch(e){}mode=mode||(p==='L'?'dark':'light');b.dataset.mode71=mode;b.classList.toggle('dark',mode==='dark');const m=b.dataset.module||'menu';const L={menu:['#101216','#1c2027','#a3a9b9'],finance:['#0c1714','#172a23','#65d9a0'],grocery:['#121315','#1c1e21','#f1bc72'],vehicles:['#151719','#24282c','#d5dbe1'],meals:['#141715','#202620','#bdd697'],workouts:['#111214','#202226','#e05b60']};const E={menu:['#241d26','#352a38','#d6b8d7','#f8f5f7','#ffffff','#765477'],finance:['#251d27','#382b39','#d8b5d4','#f8f5f7','#fffafd','#765477'],grocery:['#252118','#383024','#e4cd91','#faf8f0','#fffdf7','#79643c'],vehicles:['#142725','#203936','#a6d2c8','#f3f7f5','#e0ece8','#426e65'],meals:['#251e30','#382d45','#d0b8e5','#f5f0fa','#ffffff','#75558f'],workouts:['#291c23','#402c35','#e5a8b9','#faf1f4','#ffffff','#9b4964']};let t=(p==='L'?L:E)[m]||(p==='L'?L.menu:E.menu),dark=mode==='dark',bg=dark?t[0]:p==='E'?t[3]:'#f3f5f5',panel=dark?t[1]:p==='E'?t[4]:'#ffffff',accent=dark?t[2]:p==='E'?t[5]:({finance:'#176c57',grocery:'#886026',vehicles:'#4a515a',meals:'#526c35',workouts:'#a73540',menu:'#46515f'})[m],ink=dark?'#f0edf0':p==='E'?({finance:'#493747',grocery:'#554b3a',vehicles:'#354f4b',menu:'#493747'})[m]||'#493747':'#242a2e';const vars={bg,panel,accent,ink,sub:dark?'#b9b8bd':'#66636a',border:dark?'#ffffff24':'#00000020',button:dark?(m==='workouts'?'#a93542':t[1]):accent,buttonInk:dark?'#fff':'#fff',green:dark?'#85c99a':'#416c47',red:dark?'#f2a0a7':'#a64d65',scheme:mode};for(const [k,v] of Object.entries(vars))b.style.setProperty('--'+k+'71',v);document.querySelectorAll('.theme71,#theme').forEach(x=>{x.textContent=dark?'☀':'☾';x.setAttribute('aria-label',dark?'Activer le mode clair':'Activer le mode foncé')});document.querySelector('meta[name="theme-color"]').content=bg;}
+function applyTheme71(){const b=document.body,p=b.dataset.profile;if(!p)return;let mode;try{mode=localStorage.getItem('mo-theme71-'+p)}catch(e){}mode=mode||(p==='L'?'dark':'light');b.dataset.mode71=mode;b.classList.toggle('dark',mode==='dark');const m=b.dataset.module||'menu';const L={menu:['#101216','#1c2027','#a3a9b9'],finance:['#0c1714','#172a23','#65d9a0'],grocery:['#121315','#1c1e21','#f1bc72'],vehicles:['#151719','#24282c','#d5dbe1'],meals:['#141715','#202620','#bdd697'],workouts:['#111214','#202226','#e05b60'],day:['#151822','#202536','#b1baf3']};const E={menu:['#241d26','#352a38','#d6b8d7','#f8f5f7','#ffffff','#765477'],finance:['#251d27','#382b39','#d8b5d4','#f8f5f7','#fffafd','#765477'],grocery:['#252118','#383024','#e4cd91','#faf8f0','#fffdf7','#79643c'],vehicles:['#142725','#203936','#a6d2c8','#f3f7f5','#e0ece8','#426e65'],meals:['#251e30','#382d45','#d0b8e5','#f5f0fa','#ffffff','#75558f'],workouts:['#291c23','#402c35','#e5a8b9','#faf1f4','#ffffff','#9b4964'],day:['#252337','#342f49','#c7b9ef','#f6f3fa','#ffffff','#77619d']};let t=(p==='L'?L:E)[m]||(p==='L'?L.menu:E.menu),dark=mode==='dark',bg=dark?t[0]:p==='E'?t[3]:'#f3f5f5',panel=dark?t[1]:p==='E'?t[4]:'#ffffff',accent=dark?t[2]:p==='E'?t[5]:({finance:'#176c57',grocery:'#886026',vehicles:'#4a515a',meals:'#526c35',workouts:'#a73540',day:'#545c9d',menu:'#46515f'})[m],ink=dark?'#f0edf0':p==='E'?({finance:'#493747',grocery:'#554b3a',vehicles:'#354f4b',menu:'#493747'})[m]||'#493747':'#242a2e';const vars={bg,panel,accent,ink,sub:dark?'#b9b8bd':'#66636a',border:dark?'#ffffff24':'#00000020',button:dark?(m==='workouts'?'#a93542':t[1]):accent,buttonInk:dark?'#fff':'#fff',green:dark?'#85c99a':'#416c47',red:dark?'#f2a0a7':'#a64d65',scheme:mode};for(const [k,v] of Object.entries(vars))b.style.setProperty('--'+k+'71',v);document.querySelectorAll('.theme71,#theme').forEach(x=>{x.textContent=dark?'☀':'☾';x.setAttribute('aria-label',dark?'Activer le mode clair':'Activer le mode foncé')});document.querySelector('meta[name="theme-color"]').content=bg;}
 function toggleTheme71(){const p=document.body.dataset.profile;if(!p)return;const next=document.body.dataset.mode71==='dark'?'light':'dark';try{localStorage.setItem('mo-theme71-'+p,next)}catch(e){}applyTheme71();}
 for(const h of document.querySelectorAll('main header')){if(h.querySelector('#theme'))continue;const b=document.createElement('button');b.type='button';b.className='alt theme71';b.textContent='☾';b.onclick=toggleTheme71;h.append(b);}
 const subtitles71=['Budget et transactions','Listes et achats','Entretien et suivi','Nutrition et objectifs','Entraînement et progression'];document.querySelectorAll('#hub38 section[data-module65] button').forEach((b,i)=>{const sub=document.createElement('span');sub.className='moduleSub71';sub.textContent=subtitles71[i];b.append(sub)});
@@ -1607,6 +1683,7 @@ function rippleHub101(button,event){
  button.querySelector('.hubRipple101')?.remove();button.append(halo);setTimeout(()=>halo.remove(),340);
 }
 function expandHub101(button,page,event){
+ if(Date.now()<hubSuppress110||hubDrag110?.active)return;
  if(expanding66||page38!=='menu'||own38!=='L')return;
  hapticHub101();
  if(reducedHub101()||!button.animate){go38(page);window.scrollTo(0,0);return;}
@@ -1642,7 +1719,7 @@ function expandHub101(button,page,event){
 
 
 // V102 — use the currently visible header's back button, never browser history.
-const swipePages102={finance:'finance38',grocery:'grocery38',vehicles:'vehicles49',meals:'meals64',workouts:'workouts67'};
+const swipePages102={finance:'finance38',grocery:'grocery38',vehicles:'vehicles49',meals:'meals64',workouts:'workouts67',day:'day110'};
 let swipeState102=null;
 function swipeRoute102(){
  switch(page38){
@@ -1651,6 +1728,7 @@ function swipeRoute102(){
   case 'vehicles':return JSON.stringify([page38,vid49,section51,editing49]);
   case 'meals':return JSON.stringify([page38,mealPage64,recipe64]);
   case 'workouts':return JSON.stringify([page38,workoutPage67,split87,workoutId67]);
+  case 'day':return JSON.stringify([page38,daySelected110]);
   default:return '';
  }
 }
@@ -2215,6 +2293,196 @@ draw64=function(){
  else routeChange83('meals',mealPage64,depth,el);
  refreshMealTimers108(true);
 };
+
+// V110 — menu arrangement stored in the profile's existing finance_data JSON.
+const hubKeys110=['finance','grocery','vehicles','meals','workouts','day'];
+function hubOrder110(value=s.menuOrder110){
+ const list=Array.isArray(value)?value.filter(x=>hubKeys110.includes(x)):[];return [...new Set([...list,...hubKeys110])];
+}
+function hubCards110(){return [...document.querySelectorAll('#hub38 .hubTileGrid101 > [data-module65]')]}
+function markWide110(){const cards=hubCards110();const first=cards.find(x=>!x.hidden);cards.forEach(x=>x.classList.toggle('hubWide110',x===first));}
+function applyHubOrder110(){
+ const cards=hubCards110();if(!cards.length)return;const grid=cards[0].parentElement;if(!grid)return;
+ const order=hubOrder110(),byKey=new Map(cards.map(x=>[x.dataset.module65,x]));
+ // Avoid unnecessary DOM moves (especially while touching a card).
+ if(cards.map(x=>x.dataset.module65).join(',')!==order.join(','))for(const k of order){const card=byKey.get(k);if(card)grid.appendChild(card);}
+ markWide110();
+}
+function hubReorder110(order,from,to){const result=order.slice();const i=result.indexOf(from),j=result.indexOf(to);if(i<0||j<0||i===j)return result;result.splice(i,1);result.splice(j,0,from);return result;}
+function hubMove110(from,to){
+ const cards=hubCards110(),order=cards.map(x=>x.dataset.module65),result=hubReorder110(order,from,to);
+ if(order.join(',')===result.join(','))return;
+ const nodes=new Map(cards.map(x=>[x.dataset.module65,x])),grid=cards[0].parentElement;
+ const rects=new Map(cards.map(x=>[x,x.getBoundingClientRect()]));
+ for(const k of result)grid.appendChild(nodes.get(k));
+ markWide110();
+ if(!reducedHub101())for(const el of cards){if(el.hidden||!el.animate)continue;const a=rects.get(el),b=el.getBoundingClientRect(),dx=a.left-b.left,dy=a.top-b.top;if(dx||dy)try{el.getAnimations().filter(v=>v.id==='hubMove110').forEach(v=>v.cancel());const anim=el.animate([{transform:'translate('+dx+'px,'+dy+'px)'},{transform:'translate(0,0)'}],{duration:170,easing:'ease-out'});anim.id='hubMove110';}catch{}}
+}
+let hubDrag110=null,hubSuppress110=0;
+function hubCanDrag110(){return page38==='menu'&&own38==='L'&&hubStyle101()==='bento'&&!expanding66;}
+function hubPress110(e,x,y,kind,pid){
+ if(!hubCanDrag110()||hubDrag110)return;
+ const tile=e.target.closest?.('#hub38 .hubTileGrid101 > [data-module65]');if(!tile||tile.hidden)return;
+ const d={tile,kind,pid,x,y,original:hubCards110().map(v=>v.dataset.module65),lastX:x,lastY:y,active:false,lastMove:0};hubDrag110=d;
+ d.timer=setTimeout(()=>{
+  if(hubDrag110!==d||!hubCanDrag110())return;
+  const r=d.tile.getBoundingClientRect(),button=d.tile.querySelector('button'),ghost=button.cloneNode(true),style=getComputedStyle(button);
+  d.active=true;d.ghost=ghost;d.offsetX=d.x-r.left;d.offsetY=d.y-r.top;
+  ghost.removeAttribute('onclick');ghost.setAttribute('aria-hidden','true');ghost.tabIndex=-1;ghost.classList.add('hubGhost110');
+  Object.assign(ghost.style,{width:r.width+'px',height:r.height+'px',left:r.left+'px',top:r.top+'px',background:style.background,color:style.color});
+  for(const prop of ['--hubAccent101','--hubTint101','--hubSurface101','--hubBorder101','--hubNeutral101','--ink71'])ghost.style.setProperty(prop,style.getPropertyValue(prop));
+  // Clone is outside the hub's scoped styles; retain the exact icon/name arrangement.
+  const inside=ghost.querySelector('.hubNew101');if(inside){inside.classList.add(d.tile.classList.contains('hubWide110')?'ghostWide110':'ghostSmall110');}
+  d.tile.classList.add('hubHeld110');document.body.classList.add('hubDragging110');document.body.appendChild(ghost);hapticHub101();
+ },440);
+}
+function hubDragMove110(e,x,y){
+ const d=hubDrag110;if(!d)return;
+ if(!d.active){if(Math.hypot(x-d.x,y-d.y)>10)hubDragEnd110(false);return;}
+ if(e.cancelable)e.preventDefault();
+ d.ghost.style.left=(x-d.offsetX)+'px';d.ghost.style.top=(y-d.offsetY)+'px';
+ if(y>window.innerHeight-65)window.scrollBy(0,13);else if(y<65)window.scrollBy(0,-13);
+ const moved=Math.hypot(x-d.lastX,y-d.lastY);if(moved<8||Date.now()-d.lastMove<120)return;d.lastX=x;d.lastY=y;
+ const target=document.elementFromPoint(x,y)?.closest?.('#hub38 .hubTileGrid101 > [data-module65]');
+ if(!target||target===d.tile||target.hidden)return;
+ d.lastMove=Date.now();hubMove110(d.tile.dataset.module65,target.dataset.module65);hapticHub101();
+}
+function hubDragEnd110(commit){
+ const d=hubDrag110;if(!d)return;hubDrag110=null;clearTimeout(d.timer);if(!d.active)return;
+ d.ghost?.remove();d.tile.classList.remove('hubHeld110');document.body.classList.remove('hubDragging110');hubSuppress110=Date.now()+750;
+ if(commit&&hubCanDrag110()){
+  const order=hubCards110().map(v=>v.dataset.module65);if(order.join(',')!==d.original.join(',')){s.menuOrder110=hubOrder110(order);cloudSave();}
+ }else applyHubOrder110();
+}
+const hubGrid110=document.querySelector('#hub38 .hubTileGrid101');
+if(hubGrid110){
+ hubGrid110.addEventListener('contextmenu',e=>{if(hubCanDrag110())e.preventDefault()});
+ hubGrid110.addEventListener('click',e=>{if(hubDrag110?.active||Date.now()<hubSuppress110){e.preventDefault();e.stopImmediatePropagation();}},true);
+ hubGrid110.addEventListener('touchstart',e=>{if(e.touches.length!==1){hubDragEnd110(false);return;}const t=e.touches[0];hubPress110(e,t.clientX,t.clientY,'touch',t.identifier)},{passive:true});
+ document.addEventListener('touchmove',e=>{const d=hubDrag110;if(d?.kind!=='touch')return;if(e.touches.length!==1){hubDragEnd110(false);return;}const t=[...e.touches].find(t=>t.identifier===d.pid);if(t)hubDragMove110(e,t.clientX,t.clientY);},{passive:false});
+ document.addEventListener('touchend',e=>{if(hubDrag110?.kind==='touch'){if(hubDrag110.active&&e.cancelable)e.preventDefault();hubDragEnd110(true)}},{passive:false});
+ document.addEventListener('touchcancel',()=>hubDragEnd110(false));
+ hubGrid110.addEventListener('mousedown',e=>{if(e.button===0&&Date.now()>hubSuppress110)hubPress110(e,e.clientX,e.clientY,'mouse',0)});
+ document.addEventListener('mousemove',e=>{if(hubDrag110?.kind==='mouse')hubDragMove110(e,e.clientX,e.clientY)});
+ document.addEventListener('mouseup',()=>{if(hubDrag110?.kind==='mouse')hubDragEnd110(true)});
+ window.addEventListener('blur',()=>hubDragEnd110(false));
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')hubDragEnd110(false);if(!hubCanDrag110()||!e.altKey||!['ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.key))return;const tile=e.target.closest?.('#hub38 [data-module65]'),cards=hubCards110().filter(x=>!x.hidden),i=cards.indexOf(tile),j=i+(['ArrowUp','ArrowLeft'].includes(e.key)?-1:1);if(i<0||!cards[j])return;e.preventDefault();hubMove110(tile.dataset.module65,cards[j].dataset.module65);s.menuOrder110=hubOrder110(hubCards110().map(x=>x.dataset.module65));cloudSave();tile.querySelector('button')?.focus();});
+}
+
+// V110 — Google Calendar and Tasks. The browser never receives Google tokens.
+const dayZone110='America/Toronto';
+const dayDateFormatter110=new Intl.DateTimeFormat('en-CA',{timeZone:dayZone110,year:'numeric',month:'2-digit',day:'2-digit'});
+const dayClockFormatter110=new Intl.DateTimeFormat('en-GB',{timeZone:dayZone110,hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+function dateDay110(value=new Date()){const p=Object.fromEntries(dayDateFormatter110.formatToParts(value).map(p=>[p.type,p.value]));return p.year+'-'+p.month+'-'+p.day;}
+function shiftDay110(day,delta){return new Date(Date.parse(day+'T00:00:00Z')+86400000*delta).toISOString().slice(0,10);}
+function clockDay110(date){return dayClockFormatter110.format(new Date(date));}
+function eventDay110(value){return value?.date||dateDay110(new Date(value.dateTime));}
+function safeColor110(value){return /^#[0-9a-f]{6}$/i.test(value||'')?value:'#8a9db8';}
+let daySelected110=dateDay110(),dayData110=null,dayError110='',dayLoading110=false,daySeq110=0,dayBusy110=false,dayOwner110=null,dayMode110='event';
+const dayEndpoint110=URL37+'/functions/v1/google-calendar-callback';
+async function dayCall110(action,data={}){
+ const account=active;if(!account)throw Error('Connexion requise.');
+ const result=await account.client.auth.getSession();
+ if(result.error||!result.data.session)throw Error('Reconnecte-toi à Mon organisation.');
+ const res=await fetch(dayEndpoint110,{method:'POST',headers:{Authorization:'Bearer '+result.data.session.access_token,apikey:KEY37,'Content-Type':'application/json'},body:JSON.stringify({action,...data}),signal:AbortSignal.timeout(25000)});
+ if(account!==active)throw Error('Profil changé.');
+ let payload;try{payload=await res.json()}catch{throw Error('Fonction Supabase non configurée ou indisponible.')}
+ if(!res.ok){const err=Error(payload.error||'Google Agenda indisponible.');err.status=res.status;throw err;}
+ return payload;
+}
+function dayHeader110(){
+ const name=new Date(daySelected110+'T12:00:00').toLocaleDateString('fr-CA',{weekday:'long',day:'numeric',month:'long'});
+ return `<div class="dayHeader110"><button type="button" onclick="dayShift110(-1)" aria-label="Jour précédent">‹</button><div><strong>${esc(name)}</strong><button type="button" class="dayToday110" onclick="dayToday110()">Aujourd’hui</button></div><button type="button" onclick="dayShift110(1)" aria-label="Jour suivant">›</button></div>`;
+}
+function dayEventRows110(events){
+ const sorted=[...events].sort((a,b)=>String(a.start?.date||a.start?.dateTime||'').localeCompare(String(b.start?.date||b.start?.dateTime||'')));
+ return sorted.map(e=>{const idx=events.indexOf(e),all=!!e.start?.date,when=all?'Toute la journée':clockDay110(e.start.dateTime),end=all?'':clockDay110(e.end.dateTime);return `<button type="button" class="dayEvent110" onclick="dayOpenForm110('event',${idx})"><span class="dayTime110">${esc(when)}${end?`<small>${esc(end)}</small>`:''}</span><span class="dayStripe110" style="background:${safeColor110(e.color)}"></span><span class="dayText110"><strong>${esc(e.title)}</strong><small>${esc(e.calendarName||'')}${e.location?' · '+esc(e.location):''}</small></span><span class="dayArrow110" aria-hidden="true">›</span></button>`;}).join('');
+}
+function dayTaskRows110(tasks){
+ return [...tasks].sort((a,b)=>Number(a.done)-Number(b.done)).map(t=>{const i=tasks.indexOf(t);return `<div class="dayTask110 ${t.done?'dayDone110':''}"><label><input type="checkbox" aria-label="Terminer la tâche" ${t.done?'checked':''} onchange="dayComplete110(${i},this.checked,this)"><span>${esc(t.title)}</span></label><button type="button" onclick="dayOpenForm110('task',${i})" aria-label="Modifier la tâche">›</button></div>`;}).join('');
+}
+function drawDay110(){
+ const root=$('dayContent110');if(!root)return;
+ if(!dayData110){
+  root.innerHTML=`${dayHeader110()}<section class="dayState110"><span class="dayBigIcon110" aria-hidden="true">▦</span><h2>${dayLoading110?'Synchronisation…':dayError110==='connect'?'Connecter Google Agenda':'Ma journée'}</h2><p>${dayLoading110?'':dayError110==='connect'?'Consulte et organise tes événements et tâches Google.':esc(dayError110||'Connecte ton compte Google pour afficher tes événements.')}</p>${dayLoading110?'':`<button class="dayPrimary110" onclick="dayConnect110()">Connecter Google</button>${dayError110&&dayError110!=='connect'?'<button class="alt" onclick="refreshDay110()">Réessayer</button>':''}`}</section>`;return;
+ }
+ const data=dayData110,events=data.events||[],tasks=data.tasks||[];
+ root.innerHTML=dayHeader110()+`<div class="dayActions110"><button class="dayPrimary110 dayAdd110" type="button" onclick="dayOpenForm110('event')" aria-label="Ajouter un événement ou une tâche">+</button><button type="button" class="dayRefresh110 alt" onclick="refreshDay110()" aria-label="Actualiser">${dayLoading110?'…':'↻'}</button></div>
+ ${dayError110?`<p class="dayNotice110" role="alert">${esc(dayError110)}</p>`:''}${(data.warnings||[]).map(v=>`<p class="dayNotice110">${esc(v)}</p>`).join('')}
+ <section class="dayPanel110"><div class="dayPanelTitle110"><h2>Événements</h2><span>${events.length}</span></div>${dayEventRows110(events)||'<p class="dayEmpty110">Aucun événement prévu.</p>'}</section>
+ <section class="dayPanel110"><div class="dayPanelTitle110"><h2>Tâches</h2><span>${tasks.filter(t=>t.done).length}/${tasks.length}</span></div>${dayTaskRows110(tasks)||'<p class="dayEmpty110">Aucune tâche prévue.</p>'}</section>
+ <button type="button" class="dayDisconnect110 alt" onclick="dayDisconnect110()">Déconnecter Google</button>`;
+}
+async function refreshDay110(){
+ if(!active||page38!=='day'||dayBusy110)return;
+ const seq=++daySeq110,owner=active.uid,day=daySelected110;dayLoading110=true;dayError110='';drawDay110();
+ try{const data=await dayCall110('day',{day});if(seq!==daySeq110||page38!=='day'||active?.uid!==owner)return;dayData110=data;dayOwner110=owner;}
+ catch(e){if(seq!==daySeq110||page38!=='day'||active?.uid!==owner)return;if(e.status===409){dayData110=null;dayError110='connect';}else dayError110=e.message;}
+ finally{if(seq===daySeq110&&page38==='day'&&active?.uid===owner){dayLoading110=false;drawDay110();}}
+}
+function dayEnter110(){if(dayOwner110!==active?.uid){dayData110=null;dayOwner110=active?.uid;}daySelected110=dateDay110();dayData110=null;dayError110='';refreshDay110();}
+function dayShift110(n){if(dayBusy110)return;daySelected110=shiftDay110(daySelected110,n);dayData110=null;refreshDay110();}
+function dayToday110(){if(dayBusy110)return;daySelected110=dateDay110();dayData110=null;refreshDay110();}
+async function dayConnect110(){
+ if(dayBusy110)return;dayBusy110=true;
+ try{const result=await dayCall110('connect');if(!String(result.url).startsWith('https://accounts.google.com/o/oauth2/v2/auth?'))throw Error('Adresse Google invalide.');location.assign(result.url);}
+ catch(e){dayError110=e.message;drawDay110()}finally{dayBusy110=false}
+}
+async function dayDisconnect110(){
+ if(dayBusy110||!confirm('Déconnecter Google de ce profil ? Tes événements et tâches seront conservés.'))return;
+ dayBusy110=true;try{await dayCall110('disconnect');dayData110=null;dayError110='connect';drawDay110();}catch(e){dayError110=e.message;drawDay110()}finally{dayBusy110=false}
+}
+async function dayComplete110(i,done,input){
+ const t=dayData110?.tasks?.[i];if(!t||dayBusy110||dayLoading110){input.checked=!done;return;}dayBusy110=true;input.disabled=true;
+ try{await dayCall110('complete',{list:t.list,id:t.id,done});t.done=done;hapticHub101();dayBusy110=false;if(page38==='day')await refreshDay110();}catch(e){dayError110=e.message;input.checked=!done;input.disabled=false;}
+ finally{dayBusy110=false;if(page38==='day'){drawDay110();}}
+}
+function dayFormOpt110(items,selected){return items.map(x=>`<option value="${esc(x.id)}" ${x.id===selected?'selected':''}>${esc(x.title)}</option>`).join('');}
+function dayOpenForm110(type,index=null){
+ if(!dayData110||dayBusy110||dayLoading110)return;
+ const dlg=$('dayDialog110'),existing=index!==null,record=existing?(type==='event'?dayData110.events[index]:dayData110.tasks[index]):null;
+ if(existing&&!record)return;
+ if(type==='event'&&existing&&!record.editable){
+  $('dayDialogBody110').innerHTML=`<h2>${esc(record.title)}</h2><p>${esc(record.start?.date?'Toute la journée':clockDay110(record.start.dateTime))}</p><p>${esc(record.calendarName||'')}</p><p class="dayNotice110">Événement en lecture seule.</p><button type="button" class="alt" onclick="$('dayDialog110').close()">Fermer</button>`;dlg.showModal();return;
+ }
+ dayMode110=type;const all=!!record?.start?.date;
+ const startDate=type==='event'&&record?eventDay110(record.start):type==='task'&&record?record.due:daySelected110;
+ const endDate=type==='event'&&record?(all?shiftDay110(record.end.date,-1):eventDay110(record.end)):startDate;
+ const startTime=type==='event'&&record&&!all?clockDay110(record.start.dateTime):'09:00';
+ const endTime=type==='event'&&record&&!all?clockDay110(record.end.dateTime):'10:00';
+ const choice=type==='event'?dayData110.calendars:dayData110.lists,selected=type==='event'?(record?.calendar||choice.find(x=>x.primary)?.id||choice[0]?.id):(record?.list||choice[0]?.id);
+ const selectName=type==='event'?'Agenda':'Liste';
+ $('dayDialogBody110').innerHTML=`<h2>${existing?'Modifier':'Ajouter'}</h2>${existing?'':`<div class="dayType110"><button type="button" class="${type==='event'?'chosen110':''}" onclick="dayOpenForm110('event')">Événement</button><button type="button" class="${type==='task'?'chosen110':''}" onclick="dayOpenForm110('task')">Tâche</button></div>`}
+ <form id="dayForm110"><label>Titre<input name="title" value="${esc(record?.title||'')}" required maxlength="1024"></label>
+ <label>${selectName}<select name="target" ${existing?'disabled':''} required>${dayFormOpt110(choice,selected)}</select></label>
+ <label>Date<input name="date" type="date" value="${startDate}" required></label>
+ ${type==='event'?`<label class="dayAll110"><input type="checkbox" name="allDay" ${all?'checked':''}> Toute la journée</label><div class="dayTimes110" ${all?'hidden':''}><label>Début<input name="startTime" type="time" value="${startTime}"></label><label>Fin<input name="endTime" type="time" value="${endTime}"></label></div><label>Date de fin<input name="endDate" type="date" value="${endDate}" required></label><label>Lieu<input name="location" value="${esc(record?.location||'')}"></label>`:''}
+ <label>Notes<textarea name="notes" rows="3" maxlength="8000">${esc(record?.notes||'')}</textarea></label>
+ ${record?.recurring?'<p class="dayNotice110">Seule cette occurrence sera modifiée.</p>':''}
+ ${!choice.length?'<p class="dayNotice110">Aucun agenda ou liste modifiable disponible.</p>':''}
+ <p id="dayFormError110" class="dayNotice110" role="alert"></p><button class="dayPrimary110" type="submit" ${!choice.length?'disabled':''}>Enregistrer</button><button class="alt" type="button" onclick="if(!dayBusy110)$('dayDialog110').close()">Annuler</button></form>`;
+ if(!dlg.open)dlg.showModal();
+ const f=$('dayForm110');
+ if(type==='event'){f.elements.allDay.onchange=()=>{f.querySelector('.dayTimes110').hidden=f.elements.allDay.checked;};f.elements.date.onchange=()=>{if(f.elements.endDate.value<f.elements.date.value)f.elements.endDate.value=f.elements.date.value};}
+ f.onsubmit=async e=>{
+  e.preventDefault();if(dayBusy110)return;const fd=new FormData(f),target=existing?selected:fd.get('target');
+  const data={id:record?.id,title:fd.get('title'),notes:fd.get('notes'),date:fd.get('date')};
+  if(type==='event')Object.assign(data,{calendar:target,allDay:fd.has('allDay'),endDate:fd.get('endDate'),startTime:fd.get('startTime'),endTime:fd.get('endTime'),location:fd.get('location')});else data.list=target;
+  const button=f.querySelector('[type=submit]');button.disabled=true;dayBusy110=true;
+  try{await dayCall110(type,data);dlg.close();hapticHub101();dayBusy110=false;await refreshDay110();}
+  catch(err){$('dayFormError110').textContent=err.message;button.disabled=false;}finally{dayBusy110=false;}
+ };
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&page38==='day'&&!$('dayDialog110')?.open&&!dayBusy110)refreshDay110()});
+setInterval(()=>{if(page38==='day'&&!document.hidden&&!$('dayDialog110')?.open&&!dayLoading110&&!dayBusy110&&dayData110)refreshDay110()},60000);
+function dayBack110(){if(dayBusy110)return;daySeq110++;dayData110=null;go38('menu');}
+function dayReturn110(){
+ try{
+  const u=new URL(location.href);if(!u.searchParams.has('journee'))return;
+  const result=u.searchParams.get('journee');u.searchParams.delete('journee');history.replaceState(null,'',u.href);
+  go38('day');if(result!=='ok')$('dayReturn110').textContent='Autorisation annulée ou incomplète. Réessaie la connexion.';
+ }catch{}
+}
 
 </script></html>
 
