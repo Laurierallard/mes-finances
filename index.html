@@ -630,7 +630,142 @@ body[data-profile=L][data-module=grocery] #priceDialog45{background:var(--g-pane
 @media(prefers-reduced-motion:reduce){body[data-profile=L][data-module=grocery] .grow107.pending42::after{animation:none;transform:scaleX(1)}body[data-profile=L][data-module=grocery] #grocery38 button{transition:none!important}}
 
 </style>
-<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V107</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V107</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><header><h1>Mon organisation <small style="font-size:12px">V107</small></h1><button class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><button id="switchProfile" class="alt">Changer de profil</button></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V107</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V107</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V107</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V107</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><style id="workout95">
+<style id="style108">
+/* V108 — large, reachable transaction control. The existing quick sheet handles the action. */
+body[data-profile=L][data-module=finance] #finance38 .finMonthBar103.finWideMonth108 {
+ display:grid;grid-template-columns:minmax(0,1fr);gap:8px;width:100%;
+}
+body[data-profile=L][data-module=finance] #finance38 .finWideMonth108 .monthnav103{width:100%;min-width:0}
+body[data-profile=L][data-module=finance] #finance38 button.finAdd108{
+ display:grid;place-items:center;width:100%;max-width:none;min-height:58px;height:58px;margin:0;padding:0!important;border-radius:15px;
+ border:1px solid #559977!important;background:#24583f!important;color:#d4ffdf!important;font-size:36px;font-weight:400;line-height:1;transition:transform .13s ease,filter .13s ease;
+}
+body[data-profile=L][data-module=finance][data-mode71=light] #finance38 button.finAdd108{background:#dcefe3!important;color:#176b48!important;border-color:#97c6ab!important}
+body[data-profile=L][data-module=finance] #finance38 button.finAdd108:active{transform:scale(.985);filter:brightness(1.12)}
+/* Performance Olive — Laurier only. */
+body[data-profile=L][data-module=meals]{
+ --mealBg108:#141715;--mealPanel108:#202620;--mealInset108:#191e19;--mealAccent108:#bdd697;--mealLine108:#394338;--mealMuted108:#b3bfad;--mealInk108:#edf2e9;
+ background:var(--mealBg108)!important;color:var(--mealInk108)!important;
+}
+body[data-profile=L][data-module=meals][data-mode71=light]{
+ --mealBg108:#f3f4ed;--mealPanel108:#fff;--mealInset108:#edf0e8;--mealAccent108:#42632b;--mealLine108:#d8ddce;--mealMuted108:#52614c;--mealInk108:#283125;
+}
+body[data-profile=L][data-module=meals] #meals64{min-width:0;max-width:780px}
+body[data-profile=L][data-module=meals] #meals64 #mealContent64{display:grid;gap:14px;min-width:0}
+body[data-profile=L][data-module=meals] #meals64 #mealContent64 section{
+ background:var(--mealPanel108)!important;color:var(--mealInk108)!important;border:1px solid var(--mealLine108)!important;border-radius:18px;box-shadow:none;margin:0;padding:16px;min-width:0;
+}
+body[data-profile=L][data-module=meals] #meals64 h2{font-size:21px;line-height:1.2;letter-spacing:-.35px;margin:0 0 6px}
+body[data-profile=L][data-module=meals] #meals64 h3{font-size:16px;margin:0 0 6px}
+body[data-profile=L][data-module=meals] #meals64 .mealHero108{background:linear-gradient(145deg,#30412c,var(--mealPanel108) 78%)!important}
+body[data-profile=L][data-module=meals][data-mode71=light] #meals64 .mealHero108{background:linear-gradient(145deg,#e0e9d8,var(--mealPanel108) 80%)!important}
+#meals64 .mealGoal108{font-size:13px;color:var(--mealMuted108);font-weight:550}
+#meals64 .mealWeight108{font-size:31px;line-height:1.18;font-weight:720;letter-spacing:-.9px;color:var(--mealAccent108);font-variant-numeric:tabular-nums;margin:5px 0 14px}
+#meals64 .mealCal108{border-top:1px solid var(--mealLine108);padding-top:13px;margin-bottom:4px}
+#meals64 .mealCal108 small{display:block;color:var(--mealMuted108);font-size:12px;font-weight:500}
+#meals64 .mealCal108 strong{font-size:clamp(27px,7vw,36px);font-weight:700;letter-spacing:-.7px;display:block;margin:4px 0}
+#meals64 .mealCal108 strong span{font-size:15px;color:var(--mealMuted108);font-weight:500;letter-spacing:0}
+#meals64 .mealMacroCaption108{color:var(--mealMuted108);font-size:11px;margin:13px 0 6px}
+#meals64 .mealRings108{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;min-width:0}
+#meals64 .mealRing108{display:flex;flex-direction:column;align-items:center;gap:5px;color:var(--mealInk108);min-width:0}
+#meals64 .mealRingTrack108{width:min(100%,83px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;position:relative;background:conic-gradient(var(--ringColor108) 0 var(--ringStop108),var(--mealLine108) var(--ringStop108) 360deg);animation:mealRing108 .35s ease-out both}
+#meals64 .mealRingTrack108::before{content:"";position:absolute;inset:5px;background:var(--mealInset108);border-radius:50%}
+#meals64 .mealRingTrack108 b{position:relative;z-index:1;font-size:clamp(14px,4vw,21px);font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.1}
+#meals64 .mealRing108 small{font-size:11px;color:var(--mealMuted108);white-space:nowrap}
+@keyframes mealRing108{from{opacity:.25;transform:scale(.9)}to{opacity:1;transform:scale(1)}}
+#meals64 .mealCategories108,#meals64 .mealLinks108{display:grid;gap:10px;min-width:0}
+body[data-profile=L][data-module=meals] #meals64 button.mealTile108{
+ display:grid;grid-template-columns:minmax(0,41%) minmax(0,1fr) 15px;align-items:center;gap:12px;min-height:88px;width:100%;margin:0;padding:9px;
+ text-align:left;border-radius:16px;background:var(--mealPanel108)!important;color:var(--mealInk108)!important;border:1px solid var(--mealLine108)!important;
+ transition:transform .13s ease,filter .13s ease;overflow:hidden;
+}
+#meals64 .mealTile108:active,#meals64 .mealRecipe108:active,#meals64 .mealLink108:active{transform:scale(.985);filter:brightness(1.1)}
+#meals64 .mealPhoto108{
+ display:block;width:100%;aspect-ratio:2/1;min-width:0;background-color:#333b2b;background-image:url('meal-photos108.png');background-repeat:no-repeat;background-size:200% 500%;border-radius:10px;
+}
+#meals64 .mealTileText108{display:flex;flex-direction:column;gap:5px;min-width:0}
+#meals64 .mealTileText108 b{font-size:16px;line-height:1.2;font-weight:650;overflow-wrap:anywhere}
+#meals64 .mealTileText108 small{font-size:11px;color:var(--mealMuted108);font-weight:400;line-height:1.35}
+#meals64 .mealChevron108{font-size:25px;font-weight:400;line-height:1;color:var(--mealAccent108)}
+body[data-profile=L][data-module=meals] #meals64 button.mealLink108{
+ display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:48px;padding:12px 15px;margin:0;text-align:left;
+ background:var(--mealPanel108)!important;color:var(--mealInk108)!important;border:1px solid var(--mealLine108)!important;border-radius:13px;font-size:14px;font-weight:600;
+}
+#meals64 .mealLink108>span:first-child{display:flex;align-items:center;gap:10px;min-width:0}
+#meals64 .mealLinkIcon108{width:32px;height:32px;display:grid;place-items:center;font-size:20px;border-radius:9px;background:var(--mealInset108);color:var(--mealAccent108)}
+#meals64 .mealGrid108{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+body[data-profile=L][data-module=meals] #meals64 button.mealRecipe108{
+ display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;width:100%;padding:0;margin:0;overflow:hidden;border-radius:15px;
+ background:var(--mealPanel108)!important;color:var(--mealInk108)!important;border:1px solid var(--mealLine108)!important;text-align:left;transition:transform .13s ease,filter .13s ease;
+}
+#meals64 .mealRecipe108 .mealPhoto108{border-radius:0;flex:none}
+#meals64 .mealRecipeInfo108{padding:11px 10px;display:flex;flex-direction:column;gap:5px;flex:1}
+#meals64 .mealRecipeName108{font-size:14px;font-weight:650;line-height:1.25;overflow-wrap:anywhere;min-height:2.5em}
+#meals64 .mealRecipeStats108{display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px;margin-top:auto;font-size:11px;color:var(--mealMuted108);line-height:1.3}
+#meals64 .mealRecipeStats108 b{color:var(--mealAccent108);font-weight:650}
+#meals64 .mealDetailPhoto108{border-radius:17px;box-shadow:0 6px 20px #0002;transform-origin:top left}
+#meals64 .mealDetailTitle108{margin:0!important}
+#meals64 .mealImageNote108{font-size:10px;margin:-9px 0 0;text-align:right;color:var(--mealMuted108)}
+#meals64 .mealDetailStats108 .mealCal108{padding-top:0;border:0}
+#meals64 .mealHelp108{font-size:11px;color:var(--mealMuted108);line-height:1.5;margin:12px 0 0}
+#meals64 .mealControls108{display:grid;gap:7px;min-width:0}
+#meals64 .mealChoices108{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+body[data-profile=L][data-module=meals] #meals64 button.mealChoice108{
+ width:100%;min-width:0;min-height:43px;padding:9px 7px!important;font-size:13px;border-radius:11px;text-align:center;font-weight:600;
+ border:1px solid var(--mealLine108)!important;color:var(--mealMuted108)!important;background:var(--mealInset108)!important;
+}
+body[data-profile=L][data-module=meals] #meals64 button.mealChoice108[aria-pressed=true]{color:var(--mealAccent108)!important;background:#33452b!important;border-color:#8eae72!important}
+body[data-profile=L][data-module=meals][data-mode71=light] #meals64 button.mealChoice108[aria-pressed=true]{background:#e3efd9!important;border-color:#8eac77!important}
+#meals64 .mealIngredient108{display:grid;gap:0}
+#meals64 .mealIngredient108 .mealLine64{margin:0;padding:12px 0;border-bottom:1px solid var(--mealLine108);gap:12px;align-items:center;min-width:0}
+#meals64 .mealIngredient108 .mealLine64:last-child{border:0;padding-bottom:0}
+#meals64 .mealIngredient108 .mealLine64 span{min-width:0;overflow-wrap:anywhere;font-size:14px;line-height:1.35}
+#meals64 .mealIngredient108 .mealLine64 strong{max-width:48%;text-align:right;white-space:normal;font-variant-numeric:tabular-nums;font-size:14px;color:var(--mealAccent108)}
+#meals64 .mealIngredient108 .mealLine64 small{font-size:11px;color:var(--mealMuted108)}
+#meals64 .mealSteps108{display:grid;gap:0;padding:0;margin:7px 0 0;list-style:none}
+#meals64 .mealStep108{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start;padding:13px 0;border-top:1px solid var(--mealLine108);font-size:14px;line-height:1.45}
+#meals64 .mealStep108:first-child{border:0}
+#meals64 .mealStepNo108{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:var(--mealInset108);color:var(--mealAccent108);font-weight:700;font-size:13px}
+#meals64 .mealStepBody108{min-width:0}
+#meals64 .mealStepMeta108{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:9px;color:var(--mealMuted108);font-size:12px}
+body[data-profile=L][data-module=meals] #meals64 button.mealTimer108{
+ min-height:38px;min-width:0;padding:7px 10px!important;border-radius:10px;font-size:12px;font-weight:600;
+ background:var(--mealInset108)!important;color:var(--mealAccent108)!important;border:1px solid var(--mealLine108)!important;font-variant-numeric:tabular-nums;
+}
+body[data-profile=L][data-module=meals] #meals64 button.mealTimer108[data-running108=true]{border-color:#a6c58a!important;background:#34472b!important;color:#e6f7d7!important}
+#meals64 .mealTimerTray108{display:grid;gap:8px}
+#meals64 .mealTimerTray108[hidden]{display:none!important}
+#meals64 .mealTimerRow108{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px}
+#meals64 .mealTimerRow108 span{min-width:0;overflow-wrap:anywhere}
+#meals64 .mealProgress108 p{margin:6px 0;line-height:1.45;font-size:13px;color:var(--mealMuted108)}
+#meals64 .mealProgress108 strong{font-size:15px;color:var(--mealAccent108)}
+#meals64 .mealProgress108 small{color:var(--mealMuted108);font-size:11px}
+#meals64 .weight96{min-width:0}
+#meals64 .weight96 .weightChart96{display:block;width:100%;height:auto;overflow:visible;color:var(--mealInk108)}
+#meals64 .weight96 .weightChart96 .line96{stroke:var(--mealAccent108);stroke-width:2.5}
+#meals64 .weight96 .weightChart96 .weightVisible106{fill:var(--mealAccent108);stroke:var(--mealPanel108);stroke-width:1.5}
+#meals64 .weight96 .weightPoint106.selected106 .weightVisible106,#meals64 .weight96 .weightPoint106:focus .weightVisible106{stroke:var(--mealInk108);stroke-width:2.5;r:5.5}
+#meals64 .weightPoint106{cursor:pointer}
+#meals64 .weightDetail106{display:flex;justify-content:space-between;gap:8px;align-items:center;border:1px solid var(--mealLine108);border-radius:11px;padding:10px;font-size:13px;margin-top:5px;background:var(--mealInset108)}
+#meals64 .chartHint95{color:var(--mealMuted108);margin:2px 0 8px;font-size:12px}
+body[data-profile=L][data-module=meals] #meals64 #mealForm64 input,
+body[data-profile=L][data-module=meals] #meals64 #mealForm64 select,
+body[data-profile=L][data-module=meals] #meals64 #weightChooser108{
+ display:block;width:100%;max-width:100%;min-height:44px;padding:10px;border-radius:10px;border:1px solid var(--mealLine108)!important;color:var(--mealInk108)!important;background:var(--mealInset108)!important;font-size:16px;
+}
+body[data-profile=L][data-module=meals] #meals64 #mealForm64 button{
+ width:100%;min-height:46px;margin-top:13px;background:#436635!important;color:#fff!important;border:1px solid #88aa6c!important;border-radius:12px;font-weight:650;
+}
+body[data-profile=L][data-module=meals] #meals64 button:focus-visible{outline:2px solid var(--mealAccent108);outline-offset:2px}
+#meals64 .mealDisclaimer108{margin:0 3px;font-size:11px;line-height:1.45;color:var(--mealMuted108)}
+@media(max-width:350px){#meals64 .mealGrid108{gap:7px}#meals64 .mealRecipeInfo108{padding:9px 7px}#meals64 .mealRecipeName108{font-size:13px}#meals64 .mealTileText108 b{font-size:14px}}
+@media(prefers-reduced-motion:reduce){#meals64 .mealRingTrack108{animation:none}#meals64 button,#finance38 button.finAdd108{transition:none!important}}
+
+#meals64 #mealTimerNotice108:empty{display:none}
+#meals64 #mealTimerNotice108:not(:empty){font-size:13px;color:var(--mealAccent108)}
+
+</style>
+<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V108</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V108</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><header><h1>Mon organisation <small style="font-size:12px">V108</small></h1><button class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><button id="switchProfile" class="alt">Changer de profil</button></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V108</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V108</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V108</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V108</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><style id="workout95">
 #workouts67 .increment95{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--border71,#555);padding:0 0 10px;margin:0 0 12px;font-size:13px;color:var(--sub71,#bbb)}
 #workouts67 .increment95 select{width:104px;flex:0 0 104px;margin:0;padding:6px;font-size:13px}
 #workouts67 .chart95{display:block;overflow:visible;color:var(--ink71,#eee)}
@@ -923,13 +1058,13 @@ function foods64(id,side,grain,oil,toast,oats,drums=5){
  return baseFoods64(id,side,grain,oil,toast,oats,drums).map(f=>['Pomme','Fruits'].includes(f.n)?fruit():f);
 }
 function qty72(f){return `${f.q} ${f.u}${f.n==='Riz basmati sec'?' (≈ '+(f.q/180).toFixed(2).replace('.',',')+' tasse)':''}`;}
-function steps72(id,a){const q=i=>qty72(a[i]), steps=[];const add=(time,text)=>steps.push(`<li style="margin:10px 0">${text}<small style="display:block;opacity:.75">${time}</small></li>`);
+function steps72(id,a){const q=i=>qty72(a[i]), steps=[];const add=(time,text)=>steps.push(mealPremium108()?mealStepMarkup108(id,steps.length,time,text):`<li style="margin:10px 0">${text}<small style="display:block;opacity:.75">${time}</small></li>`);
  if(id==='eggs'){add('5–7 min',`Cuire ${q(0)} d’œufs; griller ${q(1)} de pain en parallèle.`);add('2 min',`Préparer ${q(2)} de ${a[2].n} et servir avec ${q(3)} de lait.`);}
  else if(id==='yogurt'||id==='overnight'){add('3 min',`Mélanger ${a.map(f=>qty72(f)+' de '+f.n).join(', ')}.`);if(id==='overnight')add('6–8 h', 'Réfrigérer à couvert toute la nuit.');}
  else if(id==='wrap'){add('8–10 min',`Cuire ${q(2)} de steak à 71 °C; ajouter ${q(1)} d’œufs et cuire complètement.`);add('2 min',`Garnir ${q(0)} de tortilla avec la viande, les œufs et ${q(3)} de fromage.`);add('2 min',`Servir avec ${q(4)} de lait et ${q(5)} de ${a[5].n}.`);}
  else if(id==='french'){add('2 min',`Battre ${q(1)} d’œufs et tremper ${q(0)} de pain.`);add('5–7 min', 'Cuire les tranches dans une poêle antiadhésive, des deux côtés.');add('2 min',`Servir avec ${a.slice(2).map(f=>qty72(f)+' de '+f.n).join(', ')}.`);}
  else {const rice=a[1].n.includes('Riz');add(rice?'15–20 min':'8–12 min',`Cuire ${q(1)} de ${a[1].n} selon l’emballage.`);add(id==='chicken'?'35–45 min':'8–15 min',`En parallèle, cuire ${q(0)} de ${a[0].n}${a.at(-1).q?' avec '+qty72(a.at(-1))+' d’huile':''}, jusqu’à ${['chicken','teriyaki','turkey'].includes(id)?'74':'71'} °C à cœur (74 °C si saucisses de volaille).`);add('5–7 min',`En parallèle, cuire ${q(2)} de ${a[2].n}.`);if(a.length>4)add('2–5 min',`Ajouter ${a.slice(3,-1).map(f=>qty72(f)+' de '+f.n).join(', ')} et servir.`);}
- return `<section><h2>Préparation</h2><ol style="padding-left:22px">${steps.join('')}</ol></section>`;
+ return mealPremium108()?`<section><h2>Préparation</h2><p class="mealHelp108">Lance plusieurs minuteurs au besoin. Pour la cuisson, vérifie aussi la température à cœur.</p><ol class="mealSteps108">${steps.join('')}</ol></section>`:`<section><h2>Préparation</h2><ol style="padding-left:22px">${steps.join('')}</ol></section>`;
 }
 function totals64(a){return a.reduce((t,f)=>({k:t.k+f.k,p:t.p+f.p,c:t.c+f.c,f:t.f+f.f}),{k:0,p:0,c:0,f:0});}
 function plan64(id,side,t){let best=null;const breakfast=['eggs','yogurt','wrap','french','overnight'].includes(id);for(let grain=20;grain<=180;grain+=5)for(let oil=0;oil<=20;oil+=5){if(breakfast&&(oil||grain>20))continue;for(let toast=1;toast<=3;toast++)for(let oats=30;oats<=100;oats+=10){if(!breakfast&&(toast!==1||oats!==30))continue;for(const drums of id==='chicken'?[4,5]:[5]){const a=foods64(id,side,grain,oil,toast,oats,drums),v=totals64(a),share=breakfast?.26:.37,score=t?Math.pow((v.k-t.k*share)/100,2)+Math.pow((v.p-t.protein*share)/25,2)+Math.pow((v.c-t.carb*share)/25,2)+Math.pow((v.f-t.fat*share)/12,2):Math.abs(grain-85)+oil+Math.abs(toast-2)+Math.abs(oats-50);if(!best||score<best.score)best={a,v,score};}}}return best;}
@@ -1023,7 +1158,7 @@ function chart68(h,e){
 }
 function drawWorkout67(){const d=workoutData67(),el=$('workoutContent67'),p=programs67[workoutId67];if(workoutPage67==='home'){el.innerHTML=['Main split','Réhabilitation'].map((n,i)=>`<button class="workTile68" onclick="openSplit87(${i})">${n}</button>`).join('');return;}if(workoutPage67==='split'||workoutPage67==='history'){const hist=workoutPage67==='history';el.innerHTML=(hist?'<h2>Historique</h2>':'')+programs67.map((p,i)=>((i<4)===(split87===0))?`<button class="workTile68" onclick="${hist?'history68':'startWorkout67'}(${i})">${p[0]}</button>`:'').join('')+(hist?'':'<button class="workHistory68" onclick="nav68(\'history\')">Historique</button>');return;}if(workoutPage67==='historyDetail'){const h=d.history.filter(x=>x.program===workoutId67);el.innerHTML=`<h2>${esc(p[0])}</h2><section><h3>Progression par exercice</h3><select aria-label="Exercice" onchange="chartExercise68=Number(this.value);drawWorkout67()">${p[1].map((e,i)=>`<option value="${i}" ${i===chartExercise68?'selected':''}>${e[0]}</option>`).join('')}</select>${chart68(h,p[1][chartExercise68])}</section>`+h.map(x=>`<details><summary>${new Date(x.date).toLocaleString('fr-CA')}</summary>${p[1].map((e,i)=>{const z=representative68(x.sets[i]);if(e[1]==='floors')return `<div class="workOld68">${e[0]} · ${z.floors??'—'}</div>`;return `<div class="workOld68">${e[0]} · ${x.sets[i]?.length||0} séries · ${weightLabel67(z.weight,e[1])}${e[1]==='dual'?' / '+weightLabel67(z.weight2,e[1]):''} × ${z.reps??'—'}</div>`;}).join('')}</details>`).join('');return;}const a=d.drafts[workoutId67];el.innerHTML=`<h2>${esc(p[0])}</h2><div class="workTable106"><div class="workRow68 workHead68"><span>Exercice</span><span>Séries</span><span>Poids</span><span>Reps</span></div>`+p[1].map((e,i)=>{const z=representative68(a.sets[i]);if(e[1]==='floors')return `<div class="workRow68"><span>${e[0]}</span><div style="grid-column:2/-1">${select68(i,'floors',z.floors,floorOptions96(e,z.floors),'floors')}</div></div>`;return `<div class="workRow68"><span>${e[0]}</span>${select68(i,'count',a.sets[i].length,[1,2,3,4],e[1])}${e[1]==='dual'?`<div class="dual87">${select68(i,'weight',z.weight,weightOptions95(e,'weight',z.weight),'dual')}${select68(i,'weight2',z.weight2,weightOptions95(e,'weight2',z.weight2),'dual')}</div>`:select68(i,'weight',z.weight,weightOptions95(e,'weight',z.weight),e[1])}${select68(i,'reps',z.reps,Array.from({length:21},(_,j)=>j),e[1])}</div>`;}).join('')+'</div><button class="workHistory68 workSave106" onclick="finishWorkout67()">Enregistrer le workout</button>';}
 
-function applyTheme71(){const b=document.body,p=b.dataset.profile;if(!p)return;let mode;try{mode=localStorage.getItem('mo-theme71-'+p)}catch(e){}mode=mode||(p==='L'?'dark':'light');b.dataset.mode71=mode;b.classList.toggle('dark',mode==='dark');const m=b.dataset.module||'menu';const L={menu:['#101216','#1c2027','#a3a9b9'],finance:['#0c1714','#172a23','#65d9a0'],grocery:['#121315','#1c1e21','#f1bc72'],vehicles:['#151719','#24282c','#d5dbe1'],meals:['#151e17','#253329','#b3d18a'],workouts:['#111214','#202226','#e05b60']};const E={menu:['#241d26','#352a38','#d6b8d7','#f8f5f7','#ffffff','#765477'],finance:['#251d27','#382b39','#d8b5d4','#f8f5f7','#fffafd','#765477'],grocery:['#252118','#383024','#e4cd91','#faf8f0','#fffdf7','#79643c'],vehicles:['#142725','#203936','#a6d2c8','#f3f7f5','#e0ece8','#426e65'],meals:['#251e30','#382d45','#d0b8e5','#f5f0fa','#ffffff','#75558f'],workouts:['#291c23','#402c35','#e5a8b9','#faf1f4','#ffffff','#9b4964']};let t=(p==='L'?L:E)[m]||(p==='L'?L.menu:E.menu),dark=mode==='dark',bg=dark?t[0]:p==='E'?t[3]:'#f3f5f5',panel=dark?t[1]:p==='E'?t[4]:'#ffffff',accent=dark?t[2]:p==='E'?t[5]:({finance:'#176c57',grocery:'#886026',vehicles:'#4a515a',meals:'#526c35',workouts:'#a73540',menu:'#46515f'})[m],ink=dark?'#f0edf0':p==='E'?({finance:'#493747',grocery:'#554b3a',vehicles:'#354f4b',menu:'#493747'})[m]||'#493747':'#242a2e';const vars={bg,panel,accent,ink,sub:dark?'#b9b8bd':'#66636a',border:dark?'#ffffff24':'#00000020',button:dark?(m==='workouts'?'#a93542':t[1]):accent,buttonInk:dark?'#fff':'#fff',green:dark?'#85c99a':'#416c47',red:dark?'#f2a0a7':'#a64d65',scheme:mode};for(const [k,v] of Object.entries(vars))b.style.setProperty('--'+k+'71',v);document.querySelectorAll('.theme71,#theme').forEach(x=>{x.textContent=dark?'☀':'☾';x.setAttribute('aria-label',dark?'Activer le mode clair':'Activer le mode foncé')});document.querySelector('meta[name="theme-color"]').content=bg;}
+function applyTheme71(){const b=document.body,p=b.dataset.profile;if(!p)return;let mode;try{mode=localStorage.getItem('mo-theme71-'+p)}catch(e){}mode=mode||(p==='L'?'dark':'light');b.dataset.mode71=mode;b.classList.toggle('dark',mode==='dark');const m=b.dataset.module||'menu';const L={menu:['#101216','#1c2027','#a3a9b9'],finance:['#0c1714','#172a23','#65d9a0'],grocery:['#121315','#1c1e21','#f1bc72'],vehicles:['#151719','#24282c','#d5dbe1'],meals:['#141715','#202620','#bdd697'],workouts:['#111214','#202226','#e05b60']};const E={menu:['#241d26','#352a38','#d6b8d7','#f8f5f7','#ffffff','#765477'],finance:['#251d27','#382b39','#d8b5d4','#f8f5f7','#fffafd','#765477'],grocery:['#252118','#383024','#e4cd91','#faf8f0','#fffdf7','#79643c'],vehicles:['#142725','#203936','#a6d2c8','#f3f7f5','#e0ece8','#426e65'],meals:['#251e30','#382d45','#d0b8e5','#f5f0fa','#ffffff','#75558f'],workouts:['#291c23','#402c35','#e5a8b9','#faf1f4','#ffffff','#9b4964']};let t=(p==='L'?L:E)[m]||(p==='L'?L.menu:E.menu),dark=mode==='dark',bg=dark?t[0]:p==='E'?t[3]:'#f3f5f5',panel=dark?t[1]:p==='E'?t[4]:'#ffffff',accent=dark?t[2]:p==='E'?t[5]:({finance:'#176c57',grocery:'#886026',vehicles:'#4a515a',meals:'#526c35',workouts:'#a73540',menu:'#46515f'})[m],ink=dark?'#f0edf0':p==='E'?({finance:'#493747',grocery:'#554b3a',vehicles:'#354f4b',menu:'#493747'})[m]||'#493747':'#242a2e';const vars={bg,panel,accent,ink,sub:dark?'#b9b8bd':'#66636a',border:dark?'#ffffff24':'#00000020',button:dark?(m==='workouts'?'#a93542':t[1]):accent,buttonInk:dark?'#fff':'#fff',green:dark?'#85c99a':'#416c47',red:dark?'#f2a0a7':'#a64d65',scheme:mode};for(const [k,v] of Object.entries(vars))b.style.setProperty('--'+k+'71',v);document.querySelectorAll('.theme71,#theme').forEach(x=>{x.textContent=dark?'☀':'☾';x.setAttribute('aria-label',dark?'Activer le mode clair':'Activer le mode foncé')});document.querySelector('meta[name="theme-color"]').content=bg;}
 function toggleTheme71(){const p=document.body.dataset.profile;if(!p)return;const next=document.body.dataset.mode71==='dark'?'light':'dark';try{localStorage.setItem('mo-theme71-'+p,next)}catch(e){}applyTheme71();}
 for(const h of document.querySelectorAll('main header')){if(h.querySelector('#theme'))continue;const b=document.createElement('button');b.type='button';b.className='alt theme71';b.textContent='☾';b.onclick=toggleTheme71;h.append(b);}
 const subtitles71=['Budget et transactions','Listes et achats','Entretien et suivi','Nutrition et objectifs','Entraînement et progression'];document.querySelectorAll('#hub38 section[data-module65] button').forEach((b,i)=>{const sub=document.createElement('span');sub.className='moduleSub71';sub.textContent=subtitles71[i];b.append(sub)});
@@ -1094,7 +1229,7 @@ function weightGraph96(){
   if(!h.length)return '<section><h3>Poids corporel</h3><p>Aucune pesée enregistrée.</p></section>';
   const pts=h.map(x=>({v:Number(x.weight),t:Date.parse(x.time||x.date)})),lo=Math.min(...pts.map(x=>x.v)),hi=Math.max(...pts.map(x=>x.v)),span=Math.max(1,hi-lo),mid=(lo+hi)/2,t0=pts[0].t,t1=pts.at(-1).t,xy=pts.map((x,i)=>[pts.length===1?203:t1===t0?48+i*280/(pts.length-1):48+(x.t-t0)*280/(t1-t0),20+(mid+span*.6-x.v)/(span*1.2)*116]);
   const last=pts.at(-1).v,prev=pts.at(-2)?.v;
-  const interact106=own38==='L'&&page38==='workouts'&&workoutPage67==='body96';
+  const interact106=own38==='L'&&((page38==='workouts'&&workoutPage67==='body96')||(page38==='meals'&&['weight108','profile'].includes(mealPage64)));
   if(interact106)workWeightPoints106=h.slice();
   return `<section class="weight96"><h3>Poids corporel</h3><div class="weightValue96">${weightText96(last)}</div><small>${prev==null?'Première pesée':deltaText96(last-prev)+' depuis la dernière pesée'}</small><svg class="weightChart96" viewBox="0 0 350 160" width="100%" role="${interact106?'group':'img'}" aria-label="Historique du poids corporel">${[0,1,2,3].map(i=>{const y=20+i*116/3,v=mid+span*.6-i*span*1.2/3;return `<line class="grid96" x1="48" x2="332" y1="${y}" y2="${y}"/><text x="43" y="${y+3}" text-anchor="end">${number95(v)}</text>`}).join('')}<polyline class="line96" points="${xy.map(x=>x.join(',')).join(' ')}"/>${xy.map(([x,y],i)=>interact106?weightPointMarkup106(x,y,h[i],i,i===h.length-1):`<circle cx="${x}" cy="${y}" r="3.2"><title>${esc(weightDate96(h[i]))} · ${weightText96(pts[i].v)}</title></circle>`).join('')}<text x="48" y="153">${esc(h[0].date)}</text>${h.length>1?`<text x="332" y="153" text-anchor="end">${esc(h.at(-1).date)}</text>`:''}</svg>${interact106?weightPointDetailMarkup106(h):''}<details><summary>Historique des pesées (${h.length})</summary>${h.slice().reverse().map(x=>`<div class="line"><span>${esc(weightDate96(x))}</span><strong>${weightText96(x.weight)}</strong></div>`).join('')}</details></section>`;
 }
@@ -1513,7 +1648,7 @@ const financePalette103=['#64c99b','#e5b56e','#87aecd','#d89091','#a7bf78','#ae9
 function financeNew103(){return active?active.uid===owners38.L:own38==='L';}
 function monthLabel103(m){return new Date(m+'-15T12:00:00').toLocaleDateString('fr-CA',{month:'long',year:'numeric'});}
 function monthNav103(quick=null){
- return `<div class="finMonthBar103"><div class="monthnav103" aria-label="Mois affiché"><button type="button" class="alt" data-shift="-1" aria-label="Mois précédent">‹</button><input id="month" type="month" value="${esc(selected)}" aria-label="Mois affiché"><button type="button" class="alt" data-shift="1" aria-label="Mois suivant">›</button></div>${quick?`<button type="button" class="finRound103" data-openquick103="${quick}" aria-label="Ajouter une transaction">+</button>`:''}</div>`;
+ return `<div class="finMonthBar103 ${quick?'finWideMonth108':''}"><div class="monthnav103" aria-label="Mois affiché"><button type="button" class="alt" data-shift="-1" aria-label="Mois précédent">‹</button><input id="month" type="month" value="${esc(selected)}" aria-label="Mois affiché"><button type="button" class="alt" data-shift="1" aria-label="Mois suivant">›</button></div>${quick?`<button type="button" class="finAdd108" data-openquick103="${quick}" aria-label="Ajouter une transaction">+</button>`:''}</div>`;
 }
 function financeIconKind103(category,type='expense'){
  const n=normText(category||'');
@@ -1606,7 +1741,7 @@ function txRows103(types,filtered=true){
 function txPage103(type,tx,incomeActual){
  const expense=type==='expense',val=expense?sum(tx.filter(x=>x.type==='expense'),x=>Number(x.amount)):incomeActual;
  const other=expense?tx.filter(x=>['transfer','review'].includes(x.type)).length:0;
- return `<div class="fin103 finTx103">${monthNav103()}<section><div class="finTxHeader103"><h2>${expense?'Transactions':'Revenus'}</h2><div class="finTools103"><button type="button" class="finRound103" data-search103="1" aria-label="Rechercher" aria-expanded="${!!(filters[tab].q||filters[tab].search103)}">⌕</button><button type="button" class="finRound103" data-openquick103="${type}" aria-label="Ajouter ${expense?'une dépense':'un revenu'}">+</button></div></div><div class="finTxTotal103 ${expense?'':'finPos103'}">${money(val)}</div>${filterMarkup103(type)}</section><section class="finTxList103" id="finList103">${txRows103([type])}<div id="finEmpty103" class="finEmpty103" hidden>Aucune transaction correspondante.</div></section>${expense?`<details class="finExtra103"><summary>Transferts et opérations à vérifier (${other})</summary>${txRows103(['transfer','review'],false)||'<p class="finCaption103">Aucune opération à vérifier.</p>'}</details>`:''}</div>`;
+ return `<div class="fin103 finTx103">${monthNav103(type)}<section><div class="finTxHeader103"><h2>${expense?'Transactions':'Revenus'}</h2><div class="finTools103"><button type="button" class="finRound103" data-search103="1" aria-label="Rechercher" aria-expanded="${!!(filters[tab].q||filters[tab].search103)}">⌕</button></div></div><div class="finTxTotal103 ${expense?'':'finPos103'}">${money(val)}</div>${filterMarkup103(type)}</section><section class="finTxList103" id="finList103">${txRows103([type])}<div id="finEmpty103" class="finEmpty103" hidden>Aucune transaction correspondante.</div></section>${expense?`<details class="finExtra103"><summary>Transferts et opérations à vérifier (${other})</summary>${txRows103(['transfer','review'],false)||'<p class="finCaption103">Aucune opération à vérifier.</p>'}</details>`:''}</div>`;
 }
 function txMatches103(x,f,rows){
  const catOK=!f.c||finCategory103(x)===f.c||(!f.exact103&&x.type==='expense'&&rows.some(r=>r.name===f.c&&fixedMatch(x,r)));
@@ -1743,14 +1878,14 @@ function weightDetail106(entry){
 }
 function weightPointDetailMarkup106(h){
   if(!h.length)return '';
-  return `<p class="chartHint95">Touche un point pour voir la pesée.</p>${h.length>12?`<select id="weightChooser106" aria-label="Choisir une pesée" onchange="pickWeight106(Number(this.value))">${h.map((x,i)=>`<option value="${i}" ${i===h.length-1?'selected':''}>${esc(weightDate96(x))} · ${weightText96(x.weight)}</option>`).join('')}</select>`:''}<div class="weightDetail106" id="weightDetail106" aria-live="polite">${weightDetail106(h.at(-1))}</div>`;
+  return `<p class="chartHint95">Touche un point pour voir la pesée.</p>${h.length>12?`<select id="${page38==='meals'?'weightChooser108':'weightChooser106'}" aria-label="Choisir une pesée" onchange="pickWeight106(Number(this.value))">${h.map((x,i)=>`<option value="${i}" ${i===h.length-1?'selected':''}>${esc(weightDate96(x))} · ${weightText96(x.weight)}</option>`).join('')}</select>`:''}<div class="weightDetail106" id="${page38==='meals'?'weightDetail108':'weightDetail106'}" aria-live="polite">${weightDetail106(h.at(-1))}</div>`;
 }
 function pickWeight106(i){
-  const entry=workWeightPoints106[i],detail=$('weightDetail106');
+  const entry=workWeightPoints106[i],detail=$(page38==='meals'?'weightDetail108':'weightDetail106');
   if(!entry||!detail)return;
   detail.innerHTML=weightDetail106(entry);
-  const chooser=$('weightChooser106');if(chooser)chooser.value=String(i);
-  document.querySelectorAll('#workoutContent67 .weightPoint106').forEach((dot,j)=>{dot.classList.toggle('selected106',j===i);dot.setAttribute('aria-pressed',String(j===i));});
+  const chooser=$(page38==='meals'?'weightChooser108':'weightChooser106');if(chooser)chooser.value=String(i);
+  document.querySelectorAll((page38==='meals'?'#mealContent64':'#workoutContent67')+' .weightPoint106').forEach((dot,j)=>{dot.classList.toggle('selected106',j===i);dot.setAttribute('aria-pressed',String(j===i));});
 }
 // Show confirmation only after the original workout save has added a history entry.
 const finishBase106=finishWorkout67;
@@ -1814,5 +1949,146 @@ toggle42=function(id){
 };
 
 $('addPrice107').oninput=()=> $('addPrice107').setCustomValidity('');
+// V108 — Performance Olive. Calculations, data and saves use the original functions.
+const mealBreakfast108=['eggs','yogurt','wrap','french','overnight'];
+const mealLunch108=['beef','chicken','sausage','teriyaki','turkey'];
+const photoIndex108={eggs:0,yogurt:1,wrap:2,french:3,overnight:4,beef:5,chicken:6,sausage:7,teriyaki:8,turkey:9};
+const mealPremium108=()=>own38==='L'&&page38==='meals';
+function mealPhoto108(id,cls=''){
+ const i=photoIndex108[id]??0;
+ return `<span class="mealPhoto108 ${cls}" aria-hidden="true" style="background-position:${i%2*100}% ${Math.floor(i/2)*25}%"></span>`;
+}
+function mealNum108(n){return Math.round(Number(n)||0).toLocaleString('fr-CA');}
+function mealRings108(v){
+ const macros=[['Protéines',v.p,4,'#a5c97a'],['Glucides',v.c,4,'#d8b675'],['Lipides',v.f,9,'#8faec2']];
+ const energy=macros.reduce((n,m)=>n+Math.max(0,Number(m[1])||0)*m[2],0);
+ return '<p class="mealMacroCaption108">Répartition énergétique estimée</p><div class="mealRings108">'+macros.map(([label,g,k,col])=>{
+   const share=energy?Math.max(0,Number(g)||0)*k/energy:0;
+   return `<div class="mealRing108"><div class="mealRingTrack108" style="--ringColor108:${col};--ringStop108:${share*360}deg" role="img" aria-label="${label}, ${mealNum108(g)} grammes, ${Math.round(share*100)} % de l’énergie des macros"><b>${mealNum108(g)}g</b></div><small>${label}</small></div>`;
+ }).join('')+'</div>';
+}
+function mealCalories108(k,label){return `<div class="mealCal108"><small>${esc(label)}</small><strong>${mealNum108(k)} <span>kcal</span></strong></div>`;}
+function mealCategory108(page,id,label,desc){return `<button type="button" class="mealTile108" onclick="hapticHub101();mealNav64('${page}')">${mealPhoto108(id)}<span class="mealTileText108"><b>${label}</b><small>${desc}</small></span><span class="mealChevron108" aria-hidden="true">›</span></button>`;}
+function mealLink108(page,label,icon){return `<button class="mealLink108" type="button" onclick="hapticHub101();mealNav64('${page}')"><span><i class="mealLinkIcon108" aria-hidden="true">${icon}</i>${label}</span><span class="mealChevron108" aria-hidden="true">›</span></button>`;}
+function mealRecipeCard108(id,t){
+ const v=plan64(id,side64,t).v;
+ return `<button type="button" class="mealRecipe108" onclick="openMeal108('${id}',this)">${mealPhoto108(id)}<span class="mealRecipeInfo108"><span class="mealRecipeName108">${esc(recipes64[id][0])}</span><span class="mealRecipeStats108"><span>${mealNum108(v.k)} kcal</span><b>${mealNum108(v.p)} g prot.</b></span></span></button>`;
+}
+function mealChoices108(type,current,items){
+ return `<section class="mealControls108"><h3>${type==='fruit'?'Fruit':'Accompagnement'}</h3><div class="mealChoices108" role="group" aria-label="${type==='fruit'?'Fruit':'Accompagnement'}">${items.map(([k,n])=>`<button type="button" class="mealChoice108" aria-pressed="${current===k}" onclick="setMealVariant108('${type}','${k}')">${n}</button>`).join('')}</div></section>`;
+}
+function setMealVariant108(type,value){
+ if(!mealPremium108()||mealPage64!=='detail')return;
+ if(type==='fruit'&&['kiwi','pine','apple','berry'].includes(value)){if(fruit72===value)return;fruit72=value;}
+ else if(type==='side'&&['rice','pasta'].includes(value)){if(side64===value)return;side64=value;}
+ else return;
+ hapticHub101();draw64();
+}
+let mealOpening108=false;
+function openMeal108(id,button){
+ if(!mealPremium108()||!recipes64[id])return;
+ hapticHub101();
+ const from=button?.querySelector?.('.mealPhoto108')?.getBoundingClientRect?.();
+ recipe64=id;
+ mealOpening108=true;
+ try{mealNav64('detail');}finally{mealOpening108=false;}
+ if(reducedHub101()||!from)return;
+ const photo=$('mealContent64')?.querySelector('.mealDetailPhoto108'),to=photo?.getBoundingClientRect?.();
+ if(!to?.width||!from.width||!photo?.animate)return;
+ // Animate the same photo from the chosen tile to its final position.
+ photo.animate([{transform:`translate(${from.left-to.left}px,${from.top-to.top}px) scale(${from.width/to.width})`,opacity:.72},{transform:'none',opacity:1}],{duration:240,easing:'cubic-bezier(.2,.8,.2,1)'});
+}
+function mealProgress108(){
+ const a=progressAdvice96();
+ return `<section class="mealProgress108"><h3>Progression vers mon objectif</h3><strong>${esc(a.status)}</strong><p>${esc(a.message)}</p><small>Estimations, pas des prescriptions. Aucun changement supplémentaire automatique.</small></section>`;
+}
+function mealDetail108(t){
+ const id=recipe64,breakfast=mealBreakfast108.includes(id),plan=plan64(id,side64,t),v=plan.v;
+ const controls=breakfast?mealChoices108('fruit',fruit72,[['kiwi','Kiwis'],['pine','Ananas'],['apple','Pomme'],['berry','Bleuets']]):['teriyaki','turkey'].includes(id)?'':mealChoices108('side',side64,[['rice','Riz basmati'],['pasta','Pâtes + sauce']]);
+ return `${mealPhoto108(id,'mealDetailPhoto108')}<p class="mealImageNote108">Photo illustrative</p><h2 class="mealDetailTitle108">${esc(recipes64[id][0])}</h2>
+ <section class="mealDetailStats108">${mealCalories108(v.k,'Par repas · estimation')}${mealRings108(v)}<p class="mealHelp108">${t?'Portions ajustées selon ton profil.':'Profil incomplet, portions de référence.'}</p></section>${controls}
+ <section class="mealIngredient108"><h2>Ingrédients</h2>${plan.a.map(f=>`<p class="mealLine64"><span>${esc(f.n)}<small>${mealNum108(f.k)} kcal · ${mealNum108(f.p)} g prot.</small></span><strong>${esc(qty72(f))}</strong></p>`).join('')}</section>
+ ${steps72(id,plan.a)}
+ ${t&&!breakfast&&(v.f*2>t.fat||Math.abs(v.k-t.k*.37)>150)?'<section class="mealProgress108"><p>Les portions imposées limitent l’atteinte des cibles. Ajuste les autres repas de la journée.</p></section>':''}`;
+}
+// Independent countdowns, using real timestamps so a suspended foreground tab does not lose elapsed time.
+const mealTimers108=new Map();let mealInterval108=null;
+function mealTimerKey108(id,index){return id+'-'+(mealBreakfast108.includes(id)?fruit72:['teriyaki','turkey'].includes(id)?'fixed':side64)+'-'+index;}
+function mealTimerSeconds108(time){const n=Number(String(time).match(/\d+/)?.[0]);return Number.isFinite(n)&&n>0?n*(String(time).trim().endsWith('h')?3600:60):0;}
+function mealTimerFormat108(sec){
+ sec=Math.max(0,Math.ceil(sec));const h=Math.floor(sec/3600),m=Math.floor(sec/60)%60,s=sec%60;
+ return (h?h+':':'')+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+}
+function mealTimerLength108(sec){return sec%3600===0?(sec/3600)+' h':Math.round(sec/60)+' min';}
+function mealStepMarkup108(id,index,time,description){
+ const key=mealTimerKey108(id,index),seconds=mealTimerSeconds108(time);
+ return `<li class="mealStep108"><span class="mealStepNo108">${index+1}</span><div class="mealStepBody108"><div>${description}</div><div class="mealStepMeta108"><span>${esc(time)}</span>${seconds?`<button type="button" class="mealTimer108" data-timer108="${key}" data-seconds108="${seconds}" onclick="toggleMealTimer108('${key}',${seconds},'${id}',${index})">▶ ${mealTimerLength108(seconds)}</button>`:''}</div></div></li>`;
+}
+function toggleMealTimer108(key,seconds,id,index){
+ if(!mealPremium108()||mealPage64!=='detail'||recipe64!==id||key!==mealTimerKey108(id,index)||!Number.isFinite(seconds)||seconds<=0||seconds>86400)return;
+ const old=mealTimers108.get(key);
+ if(old&&!old.done&&old.end>Date.now())mealTimers108.delete(key);
+ else mealTimers108.set(key,{id,index,seconds,end:Date.now()+seconds*1000,done:false});
+ hapticHub101();refreshMealTimers108(true);
+}
+function clearMealTimer108(key){if(!mealPremium108())return;mealTimers108.delete(key);refreshMealTimers108(true);}
+function mealTimerStatus108(entry,seconds,now=Date.now()){
+ if(!entry)return '▶ '+mealTimerLength108(seconds);
+ if(entry.done)return '✓ Terminé · Relancer';
+ return mealTimerFormat108((entry.end-now)/1000)+' · Annuler';
+}
+function refreshMealTimers108(updateTray=false){
+ const now=Date.now();let completed=false;
+ for(const entry of mealTimers108.values())if(!entry.done&&entry.end<=now){entry.done=true;completed=true;}
+ const hasRunning=[...mealTimers108.values()].some(x=>!x.done);
+ if(hasRunning&&mealInterval108==null)mealInterval108=setInterval(()=>refreshMealTimers108(),250);
+ if(!hasRunning&&mealInterval108!=null){clearInterval(mealInterval108);mealInterval108=null;}
+ if(!mealPremium108())return;
+ for(const b of document.querySelectorAll('#mealContent64 [data-timer108]')){
+  const e=mealTimers108.get(b.dataset.timer108),label=mealTimerStatus108(e,Number(b.dataset.seconds108),now);
+  if(b.textContent!==label)b.textContent=label;
+  b.dataset.running108=String(!!e&&!e.done);
+  b.setAttribute('aria-label',e&&!e.done?'Annuler le minuteur, '+mealTimerFormat108((e.end-now)/1000)+' restantes':e?.done?'Relancer le minuteur terminé':'Démarrer le minuteur de '+mealTimerLength108(Number(b.dataset.seconds108)));
+ }
+ // The tray shows running timers from other recipe/variant views.
+ const tray=$('mealTimers108');if(!tray)return;
+ const others=[...mealTimers108.entries()].filter(([key,e])=>mealPage64!=='detail'||key!==mealTimerKey108(recipe64,e.index));
+ if(updateTray||completed){
+  tray.hidden=!others.length;
+  tray.innerHTML=others.length?'<h3>Minuteurs</h3>'+others.map(([key,e])=>`<div class="mealTimerRow108"><span>${esc(recipes64[e.id][0])} · Étape ${e.index+1}</span><button type="button" class="mealTimer108" data-traytimer108="${key}" onclick="clearMealTimer108('${key}')">${e.done?'✓ Fermer':mealTimerFormat108((e.end-now)/1000)+' · Annuler'}</button></div>`).join(''):'';
+ }
+ for(const b of tray.querySelectorAll('[data-traytimer108]')){
+   const e=mealTimers108.get(b.dataset.traytimer108);if(e){const label=e.done?'✓ Fermer':mealTimerFormat108((e.end-now)/1000)+' · Annuler';if(b.textContent!==label)b.textContent=label;}
+ }
+ if(completed){const notice=$('mealTimerNotice108');if(notice)notice.textContent='Un minuteur est terminé.';hapticHub101();}
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&mealTimers108.size)refreshMealTimers108(true);});
+const drawMealBase108=draw64;
+draw64=function(){
+ if(!mealPremium108())return drawMealBase108();
+ const p=profile64(),t=targets64(p),el=$('mealContent64');
+ if(mealPage64==='profile'){
+  drawMealBase108();
+  el.insertAdjacentHTML('beforeend','<section id="mealTimers108" class="mealTimerTray108" hidden></section><span id="mealTimerNotice108" role="status"></span>');
+  refreshMealTimers108(true);return;
+ }
+ let h='';
+ if(mealPage64==='home'){
+  const goal=p.goal==='mass'?'Build mass':p.goal==='lean'?'Get lean':'Recomposition corporelle';
+  h=`<section class="mealHero108"><div class="mealGoal108">${goal}</div><div class="mealWeight108">${p.weight?weightText96(p.weight):'—'}</div>${t?mealCalories108(t.k,'Objectif calorique quotidien')+mealRings108({p:t.protein,c:t.carb,f:t.fat}):'<p>Complète ton profil pour calculer tes besoins.</p>'}</section>
+  <div class="mealCategories108">${mealCategory108('breakfast','eggs','Déjeuners','5 recettes')}${mealCategory108('lunch','beef','Dîners et soupers','5 recettes')}</div>
+  <div class="mealLinks108">${mealLink108('profile','Mon profil','⚙')}${mealLink108('weight108','Poids et progression','↗')}</div>`;
+ }else if(mealPage64==='breakfast'||mealPage64==='lunch'){
+  const b=mealPage64==='breakfast';h=`<h2>${b?'Mes déjeuners':'Mes dîners et soupers'}</h2><div class="mealGrid108">${(b?mealBreakfast108:mealLunch108).map(id=>mealRecipeCard108(id,t)).join('')}</div>`;
+ }else if(mealPage64==='weight108')h=mealProgress108()+weightGraph96();
+ else if(mealPage64==='detail'&&recipes64[recipe64])h=mealDetail108(t);
+ else return drawMealBase108();
+ el.innerHTML=h+'<section id="mealTimers108" class="mealTimerTray108" hidden></section><span id="mealTimerNotice108" role="status"></span><p class="mealDisclaimer108">Besoins estimés (Mifflin–St Jeor). Valeurs alimentaires à vérifier sur les emballages. Sauce : valeurs déclarées, calories et macros non concordantes.</p>';
+ const depth=mealPage64==='home'?0:mealPage64==='detail'?2:1;
+ if(mealOpening108)route83.meals={value:mealPage64,depth};
+ else routeChange83('meals',mealPage64,depth,el);
+ refreshMealTimers108(true);
+};
+
 </script></html>
 
