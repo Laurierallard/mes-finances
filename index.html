@@ -14,6 +14,7 @@ details summary{cursor:pointer;padding:12px 0;font-weight:600;color:inherit} det
 .financeLink61{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;min-height:48px}.financeLink61:active{transform:scale(.985)}.financeBack61{margin:8px 0 12px}
 
 .grip73{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}.ghost76{transform:scale(1.03);box-shadow:0 12px 28px #0005;border-radius:12px;transition:transform 180ms ease;user-select:none}.placeholder76{opacity:.16;outline:1px dashed currentColor;border-radius:10px}
+.assistantDestination121{font-size:.85rem;color:var(--muted,#aaa6b4);margin-bottom:8px;font-weight:500;}
 </style><style>body.vehicle49{background:#101216;color:#f1f3f5}#vehicles49 section{background:#20242c;color:#f1f3f5;border:1px solid #353d49}#vehicles49 button{background:#345578;color:white}#vehicles49 button.alt{background:#303945}#vehicles49 input,#vehicles49 select,#vehicles49 textarea{background:#151a22;color:#fff;border:1px solid #485566;width:100%;margin:5px 0 12px;padding:10px;border-radius:9px}#vehicles49 label{display:block;color:#aebed0;font-size:13px}#vehicles49 .vcard{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#20242c;border:1px solid #414b58;padding:12px;margin:12px 0;border-radius:18px}#vehicles49 .vcard img{width:39%;max-width:190px;object-fit:contain}#vehicles49 .vcard span{flex:1}#vehicles49 small{color:#aabed3}#vehicles49 .vgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}#vehicles49 .vline{border-bottom:1px solid #414b58;padding:12px 0}#vehicles49 h1{font-size:25px}#vehicles49 [hidden]{display:none!important}</style><style>
 body:not([data-module]),body[data-module="menu"]{background:#10151f;color:#e9f0fb;color-scheme:dark}
 #gate h1,#hub38 h1{color:#85baff}#gate button,#hub38 button{background:#234a79;color:#e9f0fb}#gate input,#gate select{border-color:#526b90;color:#e9f0fb}#hub38 section{background:#192537;border:1px solid #30445f;padding:12px}#hub38 button.alt{background:#253952;color:#d9e8ff}
@@ -938,7 +939,7 @@ body[data-profile][data-module=day] #day110 .dayDisconnect110{background:transpa
 @media(prefers-reduced-motion:reduce){#day110 button,#dayDialog110 button{transition:none}}
 
 </style>
-<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V120</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V120</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><div id="hubRefreshContent119"><header><h1>Mon organisation <small style="font-size:12px">V120</small></h1><div class="hubControls115"><button type="button" class="alt" id="assistantMenu115" title="Mon assistant" aria-label="Ouvrir Mon assistant IA" onclick="assistantOpen113()"><svg viewBox="0 0 24 24" fill="none" width="23" height="23" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></button><button type="button" class="alt theme71" id="hubTheme115" onclick="toggleTheme71()" aria-label="Changer le thème">☀</button><button type="button" class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></div></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="day"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'day',event)" aria-label="Ma journée"><span class="hubLegacy101">Ma journée →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-day110"></i></span><span class="hubName101">Ma journée</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><div class="refreshActions118"><button id="refreshButton118" class="alt" type="button" aria-label="Actualiser" title="Actualiser" onclick="refreshHome118()"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="switchProfile" class="alt">Changer de profil</button></div></div><div id="refreshIndicator118" hidden role="status" aria-live="polite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="refreshLabel118"></span></div><div id="refreshError119" hidden role="alert"></div></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button type="button" class="alt" onclick="switchProfile114()">Changer de profil sur cet appareil</button><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="day110" hidden><header><button class="alt" onclick="dayBack110()" aria-label="Retour au calendrier mensuel">←</button><h1>Ma journée <small>V120</small></h1></header><p id="dayReturn110" class="dayNotice110" role="status"></p><div id="dayContent110"></div></main><dialog id="dayDialog110"><div id="dayDialogBody110"></div></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V120</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V120</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V120</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V120</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><button type="button" id="assistantFab113" hidden aria-label="Ouvrir Mon assistant IA" title="Mon assistant" onclick="assistantOpen113()">
+<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V121</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V121</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><div id="hubRefreshContent119"><header><h1>Mon organisation <small style="font-size:12px">V121</small></h1><div class="hubControls115"><button type="button" class="alt" id="assistantMenu115" title="Mon assistant" aria-label="Ouvrir Mon assistant IA" onclick="assistantOpen113()"><svg viewBox="0 0 24 24" fill="none" width="23" height="23" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></button><button type="button" class="alt theme71" id="hubTheme115" onclick="toggleTheme71()" aria-label="Changer le thème">☀</button><button type="button" class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></div></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="day"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'day',event)" aria-label="Ma journée"><span class="hubLegacy101">Ma journée →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-day110"></i></span><span class="hubName101">Ma journée</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><div class="refreshActions118"><button id="refreshButton118" class="alt" type="button" aria-label="Actualiser" title="Actualiser" onclick="refreshHome118()"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="switchProfile" class="alt">Changer de profil</button></div></div><div id="refreshIndicator118" hidden role="status" aria-live="polite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="refreshLabel118"></span></div><div id="refreshError119" hidden role="alert"></div></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button type="button" class="alt" onclick="switchProfile114()">Changer de profil sur cet appareil</button><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="day110" hidden><header><button class="alt" onclick="dayBack110()" aria-label="Retour au calendrier mensuel">←</button><h1>Ma journée <small>V121</small></h1></header><p id="dayReturn110" class="dayNotice110" role="status"></p><div id="dayContent110"></div></main><dialog id="dayDialog110"><div id="dayDialogBody110"></div></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V121</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V121</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V121</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V121</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><button type="button" id="assistantFab113" hidden aria-label="Ouvrir Mon assistant IA" title="Mon assistant" onclick="assistantOpen113()">
   <svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg>
 </button>
 <dialog id="assistantDialog113" aria-labelledby="assistantTitle113">
@@ -2917,16 +2918,21 @@ function assistantContext113(text){
  return [...pairs,{role:'user',text}];
 }
 async function assistantSubmit113(event){
- event?.preventDefault?.();
- assistantSync113();
+ event?.preventDefault?.();assistantSync113();
  const account=active,input=$('assistantInput113'),text=input?.value.trim();
  if(!account||!$('assistantDialog113')?.open||assistantPending113||voice114||aiProposal115||aiExecuting116||!text)return;
  voiceNotice114='';
  if(text.length>2000){assistantError113='Le message doit contenir au maximum 2 000 caractères.';assistantRender113();return;}
- // Only a deliberate submit sends the entered text. No profile data or session token goes to Gemini.
- const recordText=recordRequest120(text),scope=aiResolve115(recordText),mealMode=aiMealIntent115(text)||scope==='meals';
+ const fresh=plan121(text,aiScope115);
+ let p=rememberedRecord121((!fresh.raw&&!commandOp121(text)&&!question121(text)?clarificationPlan121(text,account):null)||fresh);
+ const scope=p.scope||'none',recordText=scopedText121(p),mealMode=scope==='meals'&&(aiMealIntent115(text)||p.operation==='create');
+ const append=reply=>{assistantTurns113.push({role:'user',text},{role:'model',text:String(reply).trim().slice(0,6000)});if(assistantTurns113.length>80)assistantTurns113.splice(0,assistantTurns113.length-80);};
+ if(p.ask){
+  clarification121=null;if(p.field)storeClarification121(account,p,p.field);assistantDraft113='';input.value='';assistantError113='';append(p.ask);assistantRender113();return;
+ }
+ clarification121=null;
  const controller=new AbortController(),pending={text,controller,account,scope};assistantPending113=pending;
- const messages=assistantContext113(text);
+ const messages=assistantContext113(p.text.slice(0,2000));
  assistantDraft113='';input.value='';assistantError113='';assistantRender113();
  const same=()=>assistantPending113===pending&&active===account;
  const timer=setTimeout(()=>controller.abort(),60000);
@@ -2934,34 +2940,45 @@ async function assistantSubmit113(event){
   const {data,error}=await account.client.auth.getSession();
   if(error||!data?.session?.access_token)throw Error('Reconnecte-toi à Mon organisation.');
   if(!same())return;
-  const context=await actionContext116(scope,recordText,account);
-  if(!same())return;
-  const response=await fetch(URL37+'/functions/v1/assistant-ia',{method:'POST',headers:{
-   'Content-Type':'application/json',apikey:KEY37,Authorization:'Bearer '+data.session.access_token
-  },body:JSON.stringify({messages,version:120,context,mode:mealMode?'meal':'chat',today:dateDay110(),mealDate:aiPeriod115(text).day}),signal:controller.signal});
-  let body;
-  try{body=await response.json()}catch{throw Error('La fonction assistant-ia est indisponible.')}
-  if(!same())return;
-  if(!response.ok){
-   if(response.status===404)throw Error('Installe d’abord la fonction assistant-ia dans Supabase.');
-   if(response.status===401||response.status===403)throw Error('Accès refusé. Vérifie la connexion et la configuration de la fonction.');
-   throw Error(typeof body?.error==='string'?body.error:'Assistant indisponible.');
+  let body,local=false;
+  if(p.raw){recordRefs120=null;lastRecordScope120={account,scope};body={version:121,reply:'Vérifie et confirme la proposition.',action:p.raw};local=true;}
+  else{
+   const context=await actionContext116(scope,recordText,account);
+   if(!same())return;
+   const direct=recordRefBy121(p,context);
+   if(direct?.ask){body={version:121,reply:direct.ask};if(direct.field)storeClarification121(account,p,direct.field);}
+   else if(direct?.action){body={version:121,reply:'Vérifie et confirme la proposition.',action:direct.action};local=true;}
+   else{
+    if(context){
+     const intent={operation:p.operation||'read',kind:p.kind||null,date:p.date||dateDay110(),explicitDate:!!p.dateExplicit};
+     if(p.kind==='task'&&p.operation==='create'){const title=taskTitle121(p.text);if(title)intent.title=title.slice(0,250);}
+     if(JSON.stringify({...context,intent}).length<=11000)context.intent=intent;
+    }
+    const response=await fetch(URL37+'/functions/v1/assistant-ia',{method:'POST',headers:{'Content-Type':'application/json',apikey:KEY37,Authorization:'Bearer '+data.session.access_token},body:JSON.stringify({messages,version:121,context,mode:mealMode?'meal':'chat',today:dateDay110(),mealDate:p.date||aiPeriod115(text).day}),signal:controller.signal});
+    try{body=await response.json()}catch{throw Error('La fonction assistant-ia est indisponible.')}
+    if(!same())return;
+    if(!response.ok){
+     if(response.status===404)throw Error('Installe d’abord la fonction assistant-ia dans Supabase.');
+     if(response.status===401||response.status===403)throw Error('Accès refusé. Vérifie la connexion.');
+     throw Error(typeof body?.error==='string'?body.error:'Assistant indisponible.');
+    }
+   }
   }
-  if(body?.version!==120)throw Error('Mets à jour la fonction assistant-ia dans Supabase (V120).');
+  if(body?.version!==121)throw Error('Mets à jour la fonction assistant-ia dans Supabase (V121).');
   if(typeof body?.reply!=='string'||!body.reply.trim())throw Error('Aucune réponse. Réessaie.');
   const proposal=mealValue115(body.meal);
-  if(proposal&&!body.action&&!body.invalidProposal&&!recordIntent120(recordText))aiProposal115={value:{...proposal,estimated:true},account};
-  else if(body.action&&!body.meal&&!body.invalidProposal){try{const p=await prepareAction116(body.action,account);if(!same())return;aiProposal115=p;}catch(e){if(!same())return;body.reply='Je ne peux pas préparer cette action : '+e.message;}}
-  else if(body.meal||body.action||body.invalidProposal||body.invalidMeal){body.reply='Proposition invalide. Rien n’a été enregistré. Précise ta demande.';}
-  assistantTurns113.push({role:'user',text},{role:'model',text:body.reply.trim().slice(0,6000)});
-  if(assistantTurns113.length>80)assistantTurns113.splice(0,assistantTurns113.length-80);
+  if(proposal&&!body.action&&!body.invalidProposal&&p.operation==='create'&&scope==='meals')aiProposal115={value:{...proposal,estimated:true},account};
+  else if(body.action&&!body.meal&&!body.invalidProposal&&actionScopeOK121(p,body.action)){
+   try{const result=await prepareAction116(body.action,account);if(!same())return;aiProposal115=result;if(local)body.reply=proposalMessage121(result);}
+   catch(e){if(!same())return;body.reply='Je ne peux pas préparer cette action : '+e.message;if(p.operation==='create'&&['task','vehicleTask'].includes(p.kind)&&/titre|travail à faire/i.test(e.message))storeClarification121(account,p,'title');}
+  }else if(body.meal||body.action||body.invalidProposal||body.invalidMeal){body.reply='Proposition invalide. Rien n’a été enregistré. Précise ta demande.';if(p.operation&&p.operation!=='read'&&scope!=='none')storeClarification121(account,p);}
+  else if(!clarification121&&p.operation&&p.operation!=='read'&&/\?|précise|quel|quelle|indique/i.test(body.reply))storeClarification121(account,p,p.kind==='task'&&/titre/i.test(body.reply)?'title':'');
+  append(body.reply);
  }catch(err){
-  if(!same())return;
-  assistantError113=controller.signal.aborted?'Délai de réponse dépassé. Réessaie.':String(err?.message||'Assistant indisponible.');
+  if(!same())return;assistantError113=controller.signal.aborted?'Délai de réponse dépassé. Réessaie.':String(err?.message||'Assistant indisponible.');
   if(!input.value.trim()){input.value=text;assistantDraft113=text;}
  }finally{
-  clearTimeout(timer);
-  if(same()){assistantPending113=null;assistantDraft113=input.value;assistantRender113();}
+  clearTimeout(timer);if(same()){assistantPending113=null;assistantDraft113=input.value;assistantRender113();}
  }
 }
 function assistantFit113(){
@@ -3724,14 +3741,14 @@ document.addEventListener('touchcancel',clearPull118,{capture:true,passive:true}
 let recordRefs120=null,lastRecordScope120=null;
 const previousResolve120=aiResolve115, previousContext120=actionContext116, previousPrepare120=prepareAction116,
  previousPaint120=aiProposalPaint115,previousValidate120=validateAction116,previousExecute120=executeAction116;
-const recordIntent120=t=>/\b(supprime|supprimes|supprimer|efface|effaces|effacer|enleve|enleves|enlever|retire|retires|retirer|annule|annuler|modifie|modifies|modifier|corrige|corriges|corriger|ajuste|ajuster|change|changes|changer|remplace|remplacer|deplace|deplacer|reporte|repousser|coche|cocher|decoche|decocher|termine|terminer|delete|remove|edit|update)\b|\bmets? a jour\b/.test(aiNorm115(t));
+const recordIntent120=t=>['delete','update'].includes(commandOp121(t));
 function recordRequest120(t){
  if(recordIntent120(t)||!recordRefs120||recordRefs120.account!==active||aiProposal115)return t;
  const recent=assistantTurns113.slice(-2),last=recent[0];
  if(last?.role==='user'&&recordIntent120(last.text)&&recent[1]?.role==='model'&&/^(celle|celui|la|le|l['’]|du|de|pour|c['’]est|hier|aujourd|demain|\d)/.test(aiNorm115(t)))return last.text+' — précision : '+t;
  return t;
 }
-const deleteIntent120=t=>/\b(supprime|supprimes|supprimer|efface|effaces|effacer|enleve|enleves|enlever|retire|retires|retirer|annule|annuler|delete|remove)\b/.test(aiNorm115(t));
+const deleteIntent120=t=>commandOp121(t)==='delete';
 aiResolve115=function(t){
  if(aiScope115!=='auto'||!recordIntent120(t))return previousResolve120(t);
  const n=aiNorm115(t);
@@ -3925,6 +3942,253 @@ executeAction116=async function(P,v){
  if(P.kind==='record'&&P.google){const g=P.google,vals=g.value,m=new Map(Object.entries(vals).map(([k,v])=>[k,String(v??'')]));if(!vals.allDay)m.delete('allDay');return previousExecute120(g,previousValidate120(g,m));}
  return executeRecord120(P,v);
 };
+
+// V121 — command-first interpretation, scoped follow-up and backdrop dismissal.
+let clarification121=null,lastConfirmed121=null;
+const scopeForKind121={finance:'finance',grocery:'grocery',vehicleTask:'vehicles',oil:'vehicles',event:'day',task:'day',workout:'workouts',weight:'workouts',meal:'meals',vehicle:'vehicles'};
+const destination121={finance:'Mes finances',grocery:'Mon épicerie',vehicleTask:'Mes véhicules · Travaux à faire',oil:'Mes véhicules · Changement d’huile',vehicle:'Mes véhicules',event:'Ma journée · Google Agenda',task:'Ma journée · Google Tasks',workout:'Mes workouts',weight:'Poids corporel',meal:'Mes repas · Journal alimentaire'};
+function stripCourtesy121(t){return String(t||'').trim().replace(/^(?:salut[, ]+|stp[, ]+|s'il te plaît[, ]+|s’il te plaît[, ]+|peux-tu\s+|pourrais-tu\s+|je veux (?:que tu\s+)?|j['’]aimerais (?:que tu\s+)?|est-ce que tu peux\s+)/i,'').trim();}
+function commandOp121(t){
+ const n=aiNorm115(stripCourtesy121(t));
+ if(/^(?:ajout(?:e|er|es)?|cre(?:e|er|es)|enregistr(?:e|er|es)|inscri(?:s|re)|not(?:e|er)|planifi(?:e|er)|log|j['’ ]?ai (?:paye|depense|recu|fait|mange|bu))\b/.test(n))return 'create';
+ if(/^(?:supprim(?:e|es|er)|effac(?:e|es|er)|enlev(?:e|es|er)|retir(?:e|es|er)|annul(?:e|er)|delete|remove)\b/.test(n))return 'delete';
+ if(/^(?:modifi(?:e|es|er)|corrig(?:e|es|er)|ajust(?:e|er)|chang(?:e|es|er)|remplac(?:e|er)|deplac(?:e|er)|report(?:e|er)|repouss(?:e|er)|coch(?:e|er)|decoch(?:e|er)|termin(?:e|er)|edit|update|mets? a jour|mettre a jour|marque.{0,12}(?:termine|fait))\b/.test(n))return 'update';
+ // A noun-led task/title is a new item, even if it contains an imperative (e.g. tâche changer les pneus).
+ return '';
+}
+function question121(t){
+ const n=aiNorm115(stripCourtesy121(t));
+ return !commandOp121(t)&&(/\?\s*$/.test(n)||/^(?:combien|comment|pourquoi|quels?|quelles?|quoi|qu['’]est-ce|que pense|est-ce|montre|affiche|liste mes|donne-moi|donne moi|resume|explique|analyse|c['’]est quoi|as-tu|ai-je)\b/.test(n));
+}
+function dateParts121(text){
+ const t=String(text||'').normalize('NFC'),n=aiNorm115(t),now=dateDay110(),months=['janvier','fevrier','mars','avril','mai','juin','juillet','aout','septembre','octobre','novembre','decembre'];
+ let m,day=null,explicit=false;
+ const iso=/\b\d{4}-\d{2}-\d{2}\b/.exec(n);
+ if(iso){m=iso;day=m[0];}
+ else if((m=new RegExp('\\b(\\d{1,2})(?:er)?\\s+('+months.join('|')+')(?:\\s+(20\\d{2}))?\\b').exec(n))){day=(m[3]||now.slice(0,4))+'-'+String(months.indexOf(m[2])+1).padStart(2,'0')+'-'+String(m[1]).padStart(2,'0');}
+ else if((m=/\b(\d{1,2})\/(\d{1,2})(?:\/(20\d{2}))?\b/.exec(n))){day=(m[3]||now.slice(0,4))+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0');}
+ else if((m=/\b(avant[- ]hier|apres[- ]demain|aujourd['’ ]?hui|hier|demain|today|tomorrow|yesterday)\b/.exec(n))){day=shiftDay110(now,/avant/.test(m[0])?-2:/apres/.test(m[0])?2:/hier|yesterday/.test(m[0])?-1:/demain|tomorrow/.test(m[0])?1:0);}
+ else if((m=/\bdans\s+(\d{1,3})\s+jours?\b/.exec(n))){day=shiftDay110(now,Number(m[1]));}
+ else if((m=/\b(dimanche|lundi|mardi|mercredi|jeudi|vendredi|samedi)(?:\s+(prochain|prochaine))?\b/.exec(n))){
+  const wanted=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'].indexOf(m[1]),cur=new Date(now+'T12:00:00Z').getUTCDay();
+  let delta=(wanted-cur+7)%7;if(delta===0&&m[2])delta=7;day=shiftDay110(now,delta);
+ }
+ if(m){explicit=true;if(!validDate115(day))return {date:null,explicit:true,invalid:true,rest:(t.slice(0,m.index)+' '+t.slice(m.index+m[0].length)).trim()};}
+ return {date:day||now,explicit,invalid:false,rest:m?(t.slice(0,m.index)+' '+t.slice(m.index+m[0].length)).replace(/\s+/g,' ').trim():t};
+}
+function trimTitle121(v){return String(v||'').replace(/^[\s,:;–—-]+|[\s,:;–—-]+$/g,'').replace(/\s+/g,' ').trim();}
+function dropLead121(t){
+ return stripCourtesy121(t).replace(/^j['’ ]?ai\s+(?:payé|paye|dépensé|depense|reçu|recu)\b\s*/i,'').replace(/^(?:ajout(?:e|er|es)?|cré(?:e|er|es)|cre(?:e|er|es)|enregistr(?:e|er|es)|inscri(?:s|re)|not(?:e|er)|planifi(?:e|er)|supprim(?:e|er|es)|effac(?:e|er)|enlèv(?:e|er)|enlev(?:e|er)|retir(?:e|er)|annul(?:e|er)|modifi(?:e|er)|corrig(?:e|er)|chang(?:e|er)|déplac(?:e|er)|deplac(?:e|er)|termin(?:e|er)|coch(?:e|er))\b\s*/i,'').trim();
+}
+function moneyParts121(text){
+ const t=String(text||'').normalize('NFC'),matches=[...t.matchAll(/(?:\$\s*(\d+(?:[.,]\d{1,2})?)|\b(\d+(?:[.,]\d{1,2})?)\s*(?:\$|dollars?\b|CAD\b))/gi)];
+ if(matches.length!==1)return null;
+ const m=matches[0],amount=Number((m[1]||m[2]).replace(',','.'));
+ if(!Number.isFinite(amount)||amount<=0||amount>99999999.99)return null;
+ const p=dateParts121(t),before=t.slice(0,m.index),after=t.slice(m.index+m[0].length);
+ let name=dropLead121(dateParts121(before+' '+after).rest)
+  .replace(/^(?:(?:une?|la|le|ma|mon|les|mes)\s+)?(?:dépense|depense|transaction|facture|achat|revenu|salaire)\b\s*/i,'')
+  .replace(/^(?:(?:de|chez|au|à|a|pour|le|la)\s+|d['’])+/i,'')
+  .replace(/\b(?:chez|au|à|a|pour|de|le|du|en)\s*$/i,'');
+ name=trimTitle121(name);
+ // Strip orphan date prepositions after the date was removed, and don't infer a merchant from an empty or multi-action request.
+ if(!name||name.length>100||/\d/.test(name)||/\b(?:et puis|puis|ensuite|ainsi que|remboursement|virement|transfert)\b/i.test(name)||/\d/.test(name)&&/\b(?:jours?|mois|semaine)\b/i.test(name))return null;
+ return {name,amount,date:p.date,explicitDate:p.explicit,invalidDate:p.invalid};
+}
+function merchantCategory121(name,type,date){
+ const n=norm116(name);let category=type==='income'?(/salaire|paie|tr3e|emploi/.test(n)?'Salaire':'Autres'):
+ /\b(?:iga|metro|super c|maxi|provigo|costco|walmart|epicerie)\b/.test(n)&&!/essence|carburant/.test(n)?'Bouffe':
+ /\b(?:essence|carburant|gas)\b/.test(n)?'Essence':preferredCategory(name)||'Autres';
+ const cats=manualCategories(type,date.slice(0,7));
+ return match116(cats,category,x=>x)||(cats.includes('Autres')?'Autres':cats[0]||'');
+}
+function taskTitle121(text){
+ let t=dropLead121(dateParts121(text).rest)
+  .replace(/^(?:(?:une?|la|le|ma|mon)\s+)?(?:t[aâ]ches?|rappels?)\b\s*/i,'')
+  .replace(/^(?:google\s+tasks?|google\s+t[aâ]ches?|google|pour|de|d['’])\b\s*/i,'')
+  .replace(/^(?:pour|le|la|de|d['’]|au|à)\s+/i,'')
+  .replace(/^(?:pour|le|la|de|d['’]|au|à)\s+/i,'')
+  .replace(/\s+(?:dans|sur)\s+(?:mon|mes|le|les)?\s*(?:google\s+tasks?|google\s+agenda|google\s+t[aâ]ches?|agenda|calendrier|mes v[ée]hicules)\s*$/i,'')
+  .replace(/\s+(?:pour le|pour|le|à|a|de)\s*$/i,'');
+ return trimTitle121(t);
+}
+function taskRoute121(t){
+ const n=aiNorm115(t),event=/\b(?:rendez[- ]vous|rdv|evenement|meeting|reunion)\b/.test(n),task=/\b(?:taches?|rappels?|google tasks?)\b/.test(n);
+ const google=/\b(?:google tasks?|google taches?|google agenda|mon agenda|mon calendrier|calendrier google|ma journee)\b/.test(n);
+ const explicitVehicle=/\b(?:subaru|honda|hyundai|crosstrek|cr[- ]?v|accent|vehicules?|voitures?|autos?|chars?)\b/.test(n);
+ const service=/\b(?:pneus?|essuie[- ]glaces?|freins?|vidange|huile|bougies?|batterie|alignement|suspension|plaquettes?|kilometrage|entretien|antirouille|lave[- ]glace)\b/.test(n);
+ if(event&&!/^(?:(?:ajout(?:e|er)|cre(?:e|er)|not(?:e|er)|supprim(?:e|er)|modifi(?:e|er))\s+)?(?:(?:une?|la)\s+)?(?:taches?|rappels?)\b/.test(aiNorm115(stripCourtesy121(t))))return {scope:'day',kind:'event'};
+ if(task&&google)return {scope:'day',kind:'task'};
+ if(task&&(explicitVehicle||service))return {scope:'vehicles',kind:'vehicleTask'};
+ if(task&&/\bgarage\b/.test(n)&&!google)return {scope:'none',ambiguous:true};
+ if(task)return {scope:'day',kind:'task'};
+ if(commandOp121(t)==='create'&&explicitVehicle&&service&&!/\bkm\b|kilometrage/.test(n))return {scope:'vehicles',kind:'vehicleTask'};
+ return null;
+}
+function vehicleMention121(t){
+ const n=aiNorm115(t);return /\bsubaru|\bcrosstrek\b/.test(n)?'Subaru':/\bhonda|\bcr[- ]?v\b/.test(n)?'Honda':/\bhyundai|\baccent\b/.test(n)?'Hyundai':'';
+}
+function eventTime121(t){
+ const m=/\b([01]?\d|2[0-3])\s*(?:h\s*([0-5]\d)?|:([0-5]\d))\b/i.exec(t);
+ return m?{time:String(Number(m[1])).padStart(2,'0')+':'+(m[2]||m[3]||'00'),rest:t.slice(0,m.index)+' '+t.slice(m.index+m[0].length)}:null;
+}
+const oldResolve121=aiResolve115,oldReset121=aiReset115,oldPaint121=aiProposalPaint115,oldExecute121=executeAction116;
+function plan121(text,scopeOverride='auto'){
+ const t=String(text||'').trim();if(!t)return {text:t,scope:scopeOverride==='auto'?'none':scopeOverride,operation:'read'};const n=aiNorm115(t),op=commandOp121(t),date=dateParts121(t),route=taskRoute121(t);
+ let scope=scopeOverride==='auto'?oldResolve121(t):scopeOverride,kind=null,operation=op,raw=null,query=question121(t),money=null,ask='',field='';
+ if(query)return {text:t,scope,operation:'read',date:date.date};
+ const grocery=/\b(?:liste.{0,20}(?:epicerie|courses)|epicerie|courses|articles? a acheter)\b/.test(n)&&!(/\b(?:depense|transaction|facture|dollars?)\b|\$/.test(n));
+ const moneyCandidate=moneyParts121(t);
+ // A currency amount alone is not a merchant. "IGA 45 dollars" is a shorthand transaction.
+ // Explicit event/task and grocery destinations win over financial heuristics.
+ if(route?.ambiguous){scope='none';operation=op||'create';ask='Tu veux ajouter cette tâche dans Mes véhicules ou dans Google Tasks ?';field='destination';kind='task';}
+ else if(route){scope=route.scope;kind=route.kind;operation=op||'create';}
+ else if(grocery){scope='grocery';kind='grocery';operation=op||(/^liste\b|^epicerie\b/.test(n)?'create':'');}
+ else if(moneyCandidate&&(!scope||['none','finance'].includes(scope))&&!/\b(?:budget|remboursement|virement|transfert|dette|total|solde|prevision|estimation)\b/.test(n)){
+  scope='finance';kind='finance';money=moneyCandidate;operation=op||'create';
+ }else if(scope==='finance'&&/\b(?:depense|transaction|revenu|facture|achat)\b/.test(n))kind='finance';
+ else if(scope==='workouts'&&/\b(?:pesee|poids corporel|pese)\b/.test(n))kind='weight';
+ if(scopeOverride!=='auto'&&scope!=='none'&&scope!==scopeOverride){ask='Cette commande semble concerner '+(destination121[kind]||scope)+', mais tu as sélectionné '+(aiScopes115[scopeOverride]||scopeOverride)+'. Remets Auto ou choisis la bonne section.';field='';}
+ if(scope==='meals'&&aiMealIntent115(t)&&!operation)operation='create';
+ if(scope==='meals'&&aiMealMode115&&!date.explicit&&validDate115(aiMealDate115))date.date=aiMealDate115;
+ if(date.invalid&&operation){ask='La date indiquée n’est pas valide. Quelle date veux-tu utiliser ?';field='date';}
+ if(kind==='finance'&&money&&operation==='create'&&!ask&&!/\b(?:revenu|salaire|paie|depense|transaction|facture|achat)\b/i.test(money.name)&&!/^(?:cette|cet|celle|celui)\b/i.test(money.name)){
+  const type=/\b(?:revenu|salaire|paie|recu)\b/.test(n)?'income':'expense';
+  // A single merchant and amount are safe to turn into a preview. No writes are performed.
+  raw={kind:'finance',type,name:money.name,amount:money.amount,date:date.date,category:merchantCategory121(money.name,type,date.date)};
+ }
+ if(kind==='task'&&operation==='create'&&!ask){
+  const title=taskTitle121(t);
+  if(!title){ask='Quelle tâche veux-tu ajouter ?';field='title';}
+  else if(eventTime121(t)){ask='Google Tasks enregistre la date. Veux-tu plutôt un événement dans Google Agenda pour cette heure ?';field='destinationTime';}
+  else if(/\b(?:liste|notes?|description|recurrent|chaque|tous les|repete|et ajoute|et supprime|puis)\b/.test(n)){/* More detailed requests go to Gemini. */}
+  else raw={kind:'task',operation:'create',title,date:date.date};
+ }
+ if(kind==='vehicleTask'&&operation==='create'&&!ask){
+  let title=taskTitle121(t),vehicle=vehicleMention121(t);
+  title=trimTitle121(title.replace(/\s+(?:sur|pour|a|à|de|du|dans)\s+(?:ma|mon|le|la|mes)?\s*(?:subaru|honda|hyundai|crosstrek|cr[- ]?v|accent)(?:\s+\d{4})?\s*$/i,''));
+  if(!title){ask='Quel travail veux-tu ajouter ?';field='title';}
+  else if(!/\b(?:notes?|kilometrage|\d+\s*km)\b/.test(n))raw={kind:'vehicleTask',vehicle,title,date:date.date};
+ }
+ if(kind==='event'&&operation==='create'&&!ask){
+  const time=eventTime121(date.rest);
+  if(time&&!/\b(?:jusqu|duree|minutes?|pendant|invite|notes?|a\s+\d+h\s+et)\b/.test(n)&&!eventTime121(time.rest)){
+   let title=trimTitle121(dropLead121(time.rest).replace(/^(?:(?:un|une)\s+)?(?:evenement|événement)\s+/i,'').replace(/\s+(?:a|à|le|pour)\s*$/i,''));
+   if(title)raw={kind:'event',operation:'create',title,date:date.date,startTime:time.time};
+  }
+ }
+ // Do not send an uncertain new write to the previous section.
+ if(scope==='none'&&operation&&!ask){ask='Dans quelle section veux-tu faire cette action ?';field='destination';}
+ return {text:t,scope,kind,operation,date:date.date,dateExplicit:date.explicit,raw,ask,field,money};
+}
+function clarificationPlan121(text,account){
+ const previous=clarification121;
+ if(!previous||previous.account!==account||commandOp121(text)||question121(text))return null;
+ const n=aiNorm115(text),p=previous.plan,scopeChoice=/\b(?:vehicules?|autos?|voiture|subaru|honda|hyundai)\b/.test(n)?'vehicles':/\b(?:google tasks?|taches? google|google agenda|agenda|calendrier|ma journee)\b/.test(n)?'day':/\b(?:epicerie|courses)\b/.test(n)?'grocery':/\b(?:finance|finances|transaction)\b/.test(n)?'finance':/\b(?:repas|journal alimentaire)\b/.test(n)?'meals':/\b(?:workout|entrainement)\b/.test(n)?'workouts':null;
+ if(p.field==='destination'||p.field==='destinationTime'){
+  if(!scopeChoice)return {...p,ask:'Précise la section : '+(p.kind==='task'?'Mes véhicules ou Google Tasks / Agenda.':'Mes finances, Ma journée, Mon épicerie, Mes véhicules, Mes repas ou Mes workouts.')};
+  if(scopeChoice==='vehicles'&&p.kind==='task'){
+   const title=taskTitle121(p.text);return {...p,scope:'vehicles',kind:'vehicleTask',operation:'create',raw:title?{kind:'vehicleTask',title,date:p.date,vehicle:vehicleMention121(text)}:null,ask:title?'':'Quel travail veux-tu ajouter ?',field:title?'':'title'};
+  }
+  if(scopeChoice==='day'&&p.kind==='task'){
+   if(p.field==='destinationTime'&&/agenda|calendrier/.test(n)){const t=eventTime121(p.text);return {...p,scope:'day',kind:'event',ask:'',field:'',raw:t?{kind:'event',operation:'create',title:taskTitle121(t.rest),date:p.date,startTime:t.time}:null};}
+   if(p.field==='destinationTime')return {...p,ask:'Veux-tu garder uniquement la date dans Google Tasks, ou choisir Google Agenda pour l’heure ?',field:'destinationTime'};
+   const title=taskTitle121(p.text);return {...p,scope:'day',kind:'task',operation:'create',raw:title?{kind:'task',operation:'create',title,date:p.date}:null,ask:title?'':'Quelle tâche veux-tu ajouter ?',field:title?'':'title'};
+  }
+  return {...p,scope:scopeChoice,kind:null,text:p.text+' — section : '+text,ask:'',field:'',raw:null};
+ }
+ if(p.field==='title'&&['task','vehicleTask'].includes(p.kind)){
+  const title=trimTitle121(text);if(title)return {...p,text:p.text+' — titre : '+text,ask:'',field:'',raw:p.kind==='task'?{kind:'task',operation:'create',title,date:p.date}:{kind:'vehicleTask',title,date:p.date,vehicle:vehicleMention121(p.text)||vehicleMention121(text)}};
+ }
+ if(p.field==='date'||p.field==='matchDate'){
+  const d=dateParts121(text);
+  if(d.explicit&&!d.invalid){if(p.field==='matchDate')return {...p,text:p.text+' — date : '+d.date,date:d.date,dateExplicit:true,money:{...p.money,date:d.date,explicitDate:true},ask:'',field:'',raw:null};
+   // Regenerate from the previous utterance with its invalid date removed when possible.
+   const oldD=dateParts121(p.text);let next=plan121((oldD.invalid?oldD.rest:p.text)+' '+d.date,aiScope115);if(next.ask&&next.field==='date')return {...p,ask:'Renvoie la demande complète avec la date corrigée (ex. '+d.date+').' };return next;}
+  return {...p,ask:'Quelle date exactement ? Par exemple : '+dateDay110()+' ou demain.'};
+ }
+ // Follow-ups are scoped and retain the original operation. The model receives the explicit clarification.
+ return {...p,text:p.text+' — précision : '+text,ask:'',field:'',raw:null};
+}
+function rememberedRecord121(p){
+ if(!['delete','update'].includes(p.operation)||!lastConfirmed121||lastConfirmed121.account!==active)return p;
+ const l=lastConfirmed121,n=norm116(p.text),refer=/\b(?:cette|cet|celui|celle|la derniere|le dernier|ce|ca)\b/.test(n);
+ const named=l.title&&n.includes(norm116(l.title))||l.name&&n.includes(norm116(l.name));
+ if((refer||named)&&(!p.scope||p.scope==='none'||p.scope===l.scope)){
+  const scope=l.scope,kind=p.kind||l.kind,date=p.dateExplicit?p.date:(l.date||p.date);
+  return {...p,scope,kind,date,reference:l,ask:p.field==='destination'?'':p.ask,field:p.field==='destination'?'':p.field};
+ }
+ return p;
+}
+function scopedText121(p){
+ let t=p.text;
+ if(!commandOp121(t)&&p.operation)t=(p.operation==='delete'?'Supprime ':p.operation==='update'?'Modifie ':'Ajoute ')+t;
+ if(p.date&&(p.dateExplicit||p.reference?.date||p.operation==='create'))t+=' — date de référence '+p.date;
+ return t;
+}
+function actionScopeOK121(p,raw){return raw?.kind==='record'?['delete','update'].includes(p.operation)&&raw.operation===p.operation&&(!p.kind||recordRefs120?.refs.get(raw.recordRef)?.kind===({vehicleTask:'vehicle',oil:'vehicle'}[p.kind]||p.kind)):p.operation==='create'&&scopeForKind121[raw?.kind]===p.scope&&(!p.kind||p.kind===raw.kind||p.kind==='vehicleTask'&&raw.kind==='oil'&&/\bkm\b/i.test(p.text));}
+function recordRefBy121(p,context){
+ if(!recordRefs120||recordRefs120.account!==active)return null;
+ const rows=recordRefs120.rows,refKey=r=>[...recordRefs120.refs].find(([,x])=>x===r)?.[0];
+ if(p.money&&p.scope==='finance'&&p.operation==='delete'){
+  const m=p.money,n=norm116(m.name);
+  const matches=rows.filter(x=>x.kind==='finance'&&Math.round(Number(x.info.amount)*100)===Math.round(m.amount*100)&&(!m.explicitDate||x.info.date===p.date)&&(norm116(x.info.name)===n||(' '+norm116(x.info.name)+' ').includes(' '+n+' ')));
+  if(!matches.length)return {ask:'Aucune transaction de '+m.amount.toLocaleString('fr-CA')+' $ chez '+m.name+' trouvée. Vérifie la description ou le montant.',field:'',noMatch:true};
+  if(matches.length!==1&&m.explicitDate)return {ask:'Plusieurs transactions correspondent à cette date. Choisis la bonne dans Mes finances.',field:'',noMatch:true};
+  if(matches.length!==1)return {ask:'J’ai trouvé '+matches.length+' transactions correspondantes. Laquelle veux-tu supprimer ? Dates : '+[...new Set(matches.map(x=>x.info.date))].slice(0,12).join(', ')+'.',field:'matchDate'};
+  const key=refKey(matches[0]);return key?{action:{kind:'record',operation:'delete',recordRef:key}}:{ask:'La transaction est hors de l’aperçu. Précise sa date.',field:'matchDate'};
+ }
+ if(p.kind==='task'&&p.scope==='day'&&['delete','update'].includes(p.operation)){
+  const title=p.reference?.title||taskTitle121(p.text),n=norm116(title),done=/^(?:termine|terminer|coche|cocher|decoche|decocher)/.test(aiNorm115(stripCourtesy121(p.text)));
+  if(n&&(p.operation==='delete'||done)){
+   const matches=rows.filter(x=>x.kind==='task'&&norm116(x.info.title)===n&&(!p.dateExplicit||x.info.date===p.date));
+   if(matches.length===1){const key=refKey(matches[0]);if(key)return {action:{kind:'record',operation:p.operation,recordRef:key,...(done?{done:!/^decoch/.test(aiNorm115(stripCourtesy121(p.text)))}:{})}};}
+   return {ask:matches.length?'Plusieurs tâches portent ce titre. Ouvre Ma journée pour choisir la bonne.':'Je ne trouve pas cette tâche à cette date. Précise le titre ou la date.',field:matches.length?'':'matchDate'};
+  }
+ }
+ if(p.reference&&p.scope==='finance'&&p.operation==='update'&&/\b(?:cette|cet|celle|celui|la derniere|le dernier|ce|ca)\b/.test(aiNorm115(p.text))){
+  const m=p.text.match(/(?:\$\s*(\d+(?:[.,]\d{1,2})?)|\b(\d+(?:[.,]\d{1,2})?)\s*(?:\$|dollars?\b|CAD\b))/i),amount=m?Number((m[1]||m[2]).replace(',','.')):null;
+  if(amount>0&&p.reference.name&&p.reference.amount){
+   const matches=rows.filter(x=>x.kind==='finance'&&norm116(x.info.name)===norm116(p.reference.name)&&Number(x.info.amount)===Number(p.reference.amount)&&x.info.date===p.reference.date&&(!p.reference.type||x.info.type===p.reference.type));
+   const key=matches.length===1&&refKey(matches[0]);if(key)return {action:{kind:'record',operation:'update',recordRef:key,amount}};
+  }
+ }
+ return null;
+}
+function proposalMessage121(P){return destination121[P.kind==='record'?P.r.kind:P.kind||'meal']+' : vérifie et confirme la proposition.';}
+function storeClarification121(account,p,field=''){clarification121={account,plan:{...p,field,raw:null,ask:''}};}
+function clear121(){clarification121=null;lastConfirmed121=null;}
+aiReset115=function(profile=false){oldReset121(profile);clear121();recordRefs120=null;lastRecordScope120=null;};
+aiResolve115=function(t){return plan121(t,aiScope115).scope||'none';};
+aiProposalPaint115=function(){
+ oldPaint121();const P=aiProposal115,el=$('assistantProposal115');if(!P||!el)return;
+ const label=destination121[P.kind==='record'?P.r.kind:P.kind||'meal'];
+ if(label)el.insertAdjacentHTML('afterbegin','<div class="assistantDestination121">Destination : '+esc(label)+'</div>');
+};
+executeAction116=async function(P,v){
+ const result=await oldExecute121(P,v);
+ if(active===P.account){
+  const kind=P.kind==='record'?P.r.kind:P.kind,scope=scopeForKind121[kind];
+  if(P.kind==='record'&&P.operation==='delete')lastConfirmed121=null;
+  else{
+   const old=P.kind==='record'?P.r.info:{},g=P.google?.value||{},data={...old,...P.value,...v,...g};
+   lastConfirmed121={account:P.account,kind,scope,date:data.date||dateDay110(),name:data.name,title:data.title,amount:data.amount,type:data.type};
+  }
+  clarification121=null;
+ }
+ return result;
+};
+const oldDismiss121=aiMealDismiss115;
+aiMealDismiss115=function(){if(!aiExecuting116){clarification121=null;recordRefs120=null;}oldDismiss121();};
+function outsideAssistant121(d,e){
+ if(!d?.open||e.target!==d||!Number.isFinite(e.clientX)||!Number.isFinite(e.clientY)||typeof d.getBoundingClientRect!=='function')return false;
+ const r=d.getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;
+}
+let backdropStart121=false;
+$('assistantDialog113')?.addEventListener('pointerdown',e=>{backdropStart121=outsideAssistant121(e.currentTarget,e);});
+$('assistantDialog113')?.addEventListener('pointercancel',()=>{backdropStart121=false;});
+$('assistantDialog113')?.addEventListener('click',e=>{const close=backdropStart121&&outsideAssistant121(e.currentTarget,e);backdropStart121=false;if(close&&!aiExecuting116)assistantClose113();});
+$('assistantDialog113')?.addEventListener('cancel',e=>{if(aiExecuting116)e.preventDefault();});
 
 resumeProfile114();
 </script></html>
