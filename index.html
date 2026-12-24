@@ -15,6 +15,8 @@ details summary{cursor:pointer;padding:12px 0;font-weight:600;color:inherit} det
 
 .grip73{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}.ghost76{transform:scale(1.03);box-shadow:0 12px 28px #0005;border-radius:12px;transition:transform 180ms ease;user-select:none}.placeholder76{opacity:.16;outline:1px dashed currentColor;border-radius:10px}
 .assistantDestination121{font-size:.85rem;color:var(--muted,#aaa6b4);margin-bottom:8px;font-weight:500;}
+
+#day110 .notifBell126{width:42px;min-width:42px;height:42px;padding:0;display:grid;place-items:center;margin-left:auto;border-radius:12px}#day110 header h1{min-width:0;flex:1}#notifDialog126{width:min(92vw,460px);max-height:88dvh;overflow:auto;padding:18px;border-radius:23px;color:var(--ink71);background:var(--panel71);border:1px solid var(--border71)}#notifDialog126::backdrop{background:#0008;backdrop-filter:blur(3px)}#notifDialog126[open]{display:grid;gap:12px}#notifDialog126 [hidden]{display:none!important}.notifHead126,.notifRow126{display:flex;align-items:center;justify-content:space-between;gap:10px}.notifHead126 h2,.notifSection126 h3{margin:0}.notifHead126 button{font-size:24px;width:42px;padding:0;min-height:42px}.notifSection126{display:grid;gap:10px;padding:13px;border:1px solid var(--border71);border-radius:16px}.notifSection126 label{display:grid;gap:5px;margin:0}.notifSection126 .notifCheck126{display:flex;align-items:center;gap:10px}.notifCheck126 input{width:20px;height:20px;accent-color:var(--accent71);margin:0}.notifSection126 input:not([type=checkbox]),.notifSection126 select{width:100%;min-width:0;font-size:16px;margin:0}.notifSection126 button{width:100%;min-height:43px;margin:0}.notifRow126 button{flex:1}.notifHint126,#notifStatus126{font-size:13px;line-height:1.45;margin:0;color:var(--muted71,var(--ink71))}#notifStatus126{overflow-wrap:anywhere}#widgetTokenBox126{display:grid;gap:8px}
 </style><style>body.vehicle49{background:#101216;color:#f1f3f5}#vehicles49 section{background:#20242c;color:#f1f3f5;border:1px solid #353d49}#vehicles49 button{background:#345578;color:white}#vehicles49 button.alt{background:#303945}#vehicles49 input,#vehicles49 select,#vehicles49 textarea{background:#151a22;color:#fff;border:1px solid #485566;width:100%;margin:5px 0 12px;padding:10px;border-radius:9px}#vehicles49 label{display:block;color:#aebed0;font-size:13px}#vehicles49 .vcard{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#20242c;border:1px solid #414b58;padding:12px;margin:12px 0;border-radius:18px}#vehicles49 .vcard img{width:39%;max-width:190px;object-fit:contain}#vehicles49 .vcard span{flex:1}#vehicles49 small{color:#aabed3}#vehicles49 .vgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}#vehicles49 .vline{border-bottom:1px solid #414b58;padding:12px 0}#vehicles49 h1{font-size:25px}#vehicles49 [hidden]{display:none!important}</style><style>
 body:not([data-module]),body[data-module="menu"]{background:#10151f;color:#e9f0fb;color-scheme:dark}
 #gate h1,#hub38 h1{color:#85baff}#gate button,#hub38 button{background:#234a79;color:#e9f0fb}#gate input,#gate select{border-color:#526b90;color:#e9f0fb}#hub38 section{background:#192537;border:1px solid #30445f;padding:12px}#hub38 button.alt{background:#253952;color:#d9e8ff}
@@ -940,7 +942,23 @@ body[data-profile][data-module=day] #day110 .dayDisconnect110{background:transpa
 @media(prefers-reduced-motion:reduce){#day110 button,#dayDialog110 button{transition:none}}
 
 </style>
-<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V125</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V125</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><div id="hubRefreshContent119"><header><h1>Mon organisation <small style="font-size:12px">V125</small></h1><div class="hubControls115"><button type="button" class="alt" id="assistantMenu115" title="Mon assistant" aria-label="Ouvrir Mon assistant IA" onclick="assistantOpen113(this)"><svg viewBox="0 0 24 24" fill="none" width="23" height="23" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></button><button type="button" class="alt theme71" id="hubTheme115" onclick="toggleTheme71()" aria-label="Changer le thème">☀</button><button type="button" class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></div></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="day"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'day',event)" aria-label="Ma journée"><span class="hubLegacy101">Ma journée →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-day110"></i></span><span class="hubName101">Ma journée</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><div class="refreshActions118"><button id="refreshButton118" class="alt" type="button" aria-label="Actualiser" title="Actualiser" onclick="refreshHome118()"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="switchProfile" class="alt">Changer de profil</button></div></div><div id="refreshIndicator118" hidden role="status" aria-live="polite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="refreshLabel118"></span></div><div id="refreshError119" hidden role="alert"></div></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button type="button" class="alt" onclick="switchProfile114()">Changer de profil sur cet appareil</button><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="day110" hidden><header><button id="dayBack122" class="alt dayBack122" onclick="dayBack110()" aria-label="Retour à la semaine"><span aria-hidden="true">‹</span><span>Semaine</span></button><h1 id="dayTitle122">Ma journée <small>V125</small></h1></header><p id="dayReturn110" class="dayNotice110" role="status"></p><div id="dayContent110"></div></main><dialog id="dayDialog110"><div id="dayDialogBody110"></div></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V125</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V125</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V125</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V125</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><button type="button" id="assistantFab113" hidden aria-label="Ouvrir Mon assistant IA" title="Mon assistant" onclick="assistantOpen113(this)">
+<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V126</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V126</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><div id="hubRefreshContent119"><header><h1>Mon organisation <small style="font-size:12px">V126</small></h1><div class="hubControls115"><button type="button" class="alt" id="assistantMenu115" title="Mon assistant" aria-label="Ouvrir Mon assistant IA" onclick="assistantOpen113(this)"><svg viewBox="0 0 24 24" fill="none" width="23" height="23" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></button><button type="button" class="alt theme71" id="hubTheme115" onclick="toggleTheme71()" aria-label="Changer le thème">☀</button><button type="button" class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></div></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="day"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'day',event)" aria-label="Ma journée"><span class="hubLegacy101">Ma journée →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-day110"></i></span><span class="hubName101">Ma journée</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><div class="refreshActions118"><button id="refreshButton118" class="alt" type="button" aria-label="Actualiser" title="Actualiser" onclick="refreshHome118()"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="switchProfile" class="alt">Changer de profil</button></div></div><div id="refreshIndicator118" hidden role="status" aria-live="polite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="refreshLabel118"></span></div><div id="refreshError119" hidden role="alert"></div></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button type="button" class="alt" onclick="switchProfile114()">Changer de profil sur cet appareil</button><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="day110" hidden><header><button id="dayBack122" class="alt dayBack122" onclick="dayBack110()" aria-label="Retour à la semaine"><span aria-hidden="true">‹</span><span>Semaine</span></button><h1 id="dayTitle122">Ma journée <small>V126</small></h1><button type="button" class="alt notifBell126" onclick="openNotif126()" aria-label="Notifications et widget" title="Notifications et widget"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg></button></header><p id="dayReturn110" class="dayNotice110" role="status"></p><div id="dayContent110"></div></main><dialog id="notifDialog126" oncancel="if(notifBusy126)event.preventDefault();else{$('widgetToken126').value='';$('widgetTokenBox126').hidden=true;}">
+ <div class="notifHead126"><h2>Notifications</h2><button class="alt" type="button" onclick="closeNotif126()" aria-label="Fermer">×</button></div>
+ <p id="notifState126" class="notifHint126"></p>
+ <section class="notifSection126"><h3>Ma journée</h3>
+ <label class="notifCheck126"><input id="notifSummary126" type="checkbox" checked> Résumé quotidien</label>
+ <label>Heure du résumé<input id="notifTime126" type="time" value="07:00" required></label>
+ <label>Rappel d’événement<select id="notifReminder126"><option value="0">Aucun</option><option value="5">5 minutes avant</option><option value="15" selected>15 minutes avant</option><option value="30">30 minutes avant</option><option value="60">1 heure avant</option></select></label>
+ <p class="notifHint126">La pastille indique uniquement les tâches non terminées d’aujourd’hui. Les aperçus peuvent afficher tes titres sur l’écran verrouillé.</p>
+ <button id="notifEnable126" type="button" onclick="enableNotif126()">Activer les notifications</button>
+ <button id="notifSave126" type="button" hidden onclick="notifAction126('save')">Enregistrer</button>
+ <div class="notifRow126"><button id="notifTest126" class="alt" type="button" hidden onclick="notifAction126('test')">Tester</button><button id="notifDisable126" class="alt" type="button" hidden onclick="notifAction126('disable')">Désactiver</button></div></section>
+ <section class="notifSection126"><h3>Widget iPhone</h3><p class="notifHint126">Affiche tes événements et tes tâches dans Scriptable.</p>
+ <button id="widgetCreate126" class="alt" type="button" onclick="notifAction126('widget')">Créer une clé widget</button>
+ <div id="widgetTokenBox126" hidden><input id="widgetToken126" type="text" readonly autocomplete="off" spellcheck="false" aria-label="Clé privée du widget"><button class="alt" type="button" onclick="copyWidget126()">Copier la clé</button></div>
+ <button id="widgetRevoke126" class="alt" type="button" onclick="notifAction126('revoke')">Révoquer la clé</button></section>
+ <p id="notifStatus126" role="status" aria-live="polite"></p>
+ </dialog><dialog id="dayDialog110"><div id="dayDialogBody110"></div></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V126</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V126</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V126</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V126</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><button type="button" id="assistantFab113" hidden aria-label="Ouvrir Mon assistant IA" title="Mon assistant" onclick="assistantOpen113(this)">
   <svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg>
 </button>
 <dialog id="assistantDialog113" aria-labelledby="assistantTitle113" data-assistant-style="neural" data-assistant-state="idle">
@@ -1379,7 +1397,7 @@ function expand66(button,page,event){
  }catch(e){finish();go38(page);}
 }
 function go38(page){assistantSync113();if(page38==='day'&&page!=='day'){daySeq110++;stopDayMotion112();}page38=page;$('day110').hidden=page!=='day';if(page==='day')dayEnter110();document.body.dataset.profile=own38;$('workouts67').hidden=page!=='workouts';if(page==='workouts'){workoutPage67='home';drawWorkout67();}$('meals64').hidden=page!=='meals';if(page==='meals'){mealPage64='home';draw64();}document.body.dataset.module=page;applyTheme71();document.querySelector('meta[name="theme-color"]').content=({menu:"#142b4d",finance:"#123b39",grocery:"#392b20",vehicles:"#101216",meals:"#21192d",workouts:"#111111"})[page]||"#142b4d";$('vehicles49').hidden=page!=='vehicles';document.body.classList.toggle('vehicle49',page==='vehicles');if(page==='vehicles'){vid49=null;section51=null;editing49=false;refresh49();}$('hub38').hidden=page!=='menu';if(page==='menu')applyModules65();$('grocery38').hidden=page!=='grocery';$('finance38').hidden=page!=='finance';$('nav').hidden=page!=='finance';if(page==='finance'){render();refresh55();}applyTheme71();if(page==='grocery'){list38=own38;chosen38=null;$('search38').value='';draw38();refresh38();} }
-function start38(){own38=active.uid===owners38.L?'L':'E';list38=own38;try{selectedStore40=localStorage.getItem('mf-store70-'+own38)}catch(e){};$('who38').textContent=names38[own38];go38('menu');channel38=db38().channel('grocery-v49');for(const table of ['grocery_stores','grocery_products','grocery_items','grocery_prices','vehicles','vehicle_records'])channel38.on('postgres_changes',{event:'*',schema:'public',table},()=>{if(page38==='grocery')refresh38();if(page38==='vehicles')refresh49()});channel38.subscribe(status=>{if(status==='SUBSCRIBED'&&page38==='grocery')refresh38()});dayReturn110();}
+function start38(){own38=active.uid===owners38.L?'L':'E';list38=own38;try{selectedStore40=localStorage.getItem('mf-store70-'+own38)}catch(e){};$('who38').textContent=names38[own38];go38('menu');channel38=db38().channel('grocery-v49');for(const table of ['grocery_stores','grocery_products','grocery_items','grocery_prices','vehicles','vehicle_records'])channel38.on('postgres_changes',{event:'*',schema:'public',table},()=>{if(page38==='grocery')refresh38();if(page38==='vehicles')refresh49()});channel38.subscribe(status=>{if(status==='SUBSCRIBED'&&page38==='grocery')refresh38()});dayReturn110();notifStart126();}
 function result38(r){if(r.error)throw Error(r.error.message);return r.data;}
 async function refresh38(){const seq=++load38;try{const r=await Promise.all([db38().from('grocery_stores').select('*').order('name'),db38().from('grocery_products').select('*').order('name'),db38().from('grocery_items').select('*').eq('purchased',false),db38().from('grocery_prices').select('*')]);const [a,b,c,d]=r.map(result38);if(seq!==load38)return;stores38=a;products38=b;items38=c;prices39=d;draw38();$('gstatus38').textContent='Synchronisé';}catch(e){$('gstatus38').textContent='Erreur : '+e.message;}}
 const norm38=v=>v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
@@ -2768,6 +2786,9 @@ async function dayCall110(action,data={}){
  if(account!==active)throw Error('Profil changé.');
  let payload;try{payload=await res.json()}catch{throw Error('Fonction Supabase non configurée ou indisponible.')}
  if(!res.ok){const err=Error(payload.error||'Google Agenda indisponible.');err.status=res.status;throw err;}
+ if(['task','complete','deleteTask','delete','disconnect'].includes(action)&&notifRecord126()){
+  if(action==='disconnect')void notifSetBadge126(0);else setTimeout(()=>void notifSync126(true),250);
+ }
  return payload;
 }
 function dayHeader110(){
@@ -2800,7 +2821,7 @@ async function refreshDay110(){
  if(dayView112==='week')return refreshWeek122(true);
  if(dayView112==='month')return refreshMonth112();
  const seq=++daySeq110,owner=active.uid,day=daySelected110;dayLoading110=true;dayError110='';drawDay110();
- try{const data=await dayCall110('day',{day});if(seq!==daySeq110||page38!=='day'||active?.uid!==owner)return;dayData110=data;dayOwner110=owner;}
+ try{const data=await dayCall110('day',{day});if(seq!==daySeq110||page38!=='day'||active?.uid!==owner)return;dayData110=data;dayOwner110=owner;notifUseData126(data,day);}
  catch(e){if(seq!==daySeq110||page38!=='day'||active?.uid!==owner)return;if(e.status===409){dayData110=null;invalidateMonth112();dayError110='connect';}else dayError110=e.message;}
  finally{if(seq===daySeq110&&page38==='day'&&active?.uid===owner){dayLoading110=false;drawDay110();}}
 }
@@ -2818,7 +2839,7 @@ async function dayDisconnect110(){
 }
 async function dayComplete110(i,done,input){
  const t=dayData110?.tasks?.[i];if(!t||dayBusy110||dayLoading110||dayMoving112){input.checked=!done;return;}dayBusy110=true;input.disabled=true;
- try{await dayCall110('complete',{list:t.list,id:t.id,done});invalidateMonth112();t.done=done;hapticHub101();dayBusy110=false;if(page38==='day')await refreshDay110();}catch(e){dayError110=e.message;input.checked=!done;input.disabled=false;}
+ try{await dayCall110('complete',{list:t.list,id:t.id,done});invalidateMonth112();t.done=done;notifUseData126(dayData110,daySelected110);hapticHub101();dayBusy110=false;if(page38==='day')await refreshDay110();}catch(e){dayError110=e.message;input.checked=!done;input.disabled=false;}
  finally{dayBusy110=false;if(page38==='day'){drawDay110();}}
 }
 function dayFormOpt110(items,selected){return items.map(x=>`<option value="${esc(x.id)}" ${x.id===selected?'selected':''}>${esc(x.title)}</option>`).join('');}
@@ -2901,7 +2922,7 @@ function updateDayBack112(){
  const title=dayView112==='day'?'Ma journée':dayView112==='week'?'Ma semaine':'Mon calendrier';
  $('dayBack122').setAttribute('aria-label',dayView112==='day'?'Retour à la semaine':dayView112==='week'?'Retour au mois':'Retour au menu');
  $('dayBack122').innerHTML='<span aria-hidden="true">‹</span><span>'+label+'</span>';
- $('dayTitle122').innerHTML=title+' <small>V125</small>';
+ $('dayTitle122').innerHTML=title+' <small>V126</small>';
 }
 function drawMonth112(){
  const root=$('dayContent110');if(!root)return;updateDayBack112();
@@ -3419,6 +3440,7 @@ function rememberProfile114(profile){if(profile==='L'||profile==='E')put37(PROFI
 async function switchProfile114(){
  await queue;
  if(active?.pending){alert('Sauvegarde en attente. Réessaie en ligne avant de changer de profil.');return;}
+ if(notifRecord126()&&!await disableNotif126(true)){alert('Désactive les notifications en ligne avant de changer de profil.');return;}
  try{localStorage.removeItem(PROFILE_PREF114);}catch{alert('Impossible de changer la préférence sur cet appareil.');return;}
  voiceCancel114(true);location.reload();
 }
@@ -4762,6 +4784,121 @@ function bindRefund124(){
 }
 const bindBase124=bind55;
 bind55=function(){bindBase124();bindRefund124()};
+
+// V126 — notifications opt-in per browser installation, automatic badge, private widget.
+const notifKey126='mo-agenda-device126';
+let notifBusy126=false,notifSeq126=0,notifLast126=0,notifPrepared126=null,notifPreparing126=false;
+function notifRecord126(){const r=read37(notifKey126);return r&&r.uid===active?.uid?r:null;}
+function notifSupported126(){return typeof Notification!=='undefined'&&!!navigator.serviceWorker&&typeof PushManager!=='undefined';}
+async function notifCall126(action,data={}){
+ const a=active;if(!a)throw Error('Connexion requise.');
+ const r=await a.client.auth.getSession();if(r.error||!r.data.session||a!==active)throw Error('Reconnecte-toi.');
+ const response=await fetch(URL37+'/functions/v1/agenda-notifs',{method:'POST',headers:{Authorization:'Bearer '+r.data.session.access_token,apikey:KEY37,'Content-Type':'application/json'},body:JSON.stringify({action,...data}),signal:AbortSignal.timeout(25000)});
+ const result=await response.json().catch(()=>({}));if(a!==active)throw Error('Profil changé.');
+ if(!response.ok)throw Error(result.error||'Fonction agenda-notifs non configurée.');
+ return result;
+}
+function notifPrefs126(){return {time:$('notifTime126').value,reminder:Number($('notifReminder126').value),summary:$('notifSummary126').checked};}
+function notifMessage126(t){$('notifStatus126').textContent=t;}
+function notifPaint126(){
+ const r=notifRecord126(),supported=notifSupported126();
+ $('notifEnable126').hidden=!!r;$('notifEnable126').disabled=notifBusy126||notifPreparing126||!supported;
+ $('notifSave126').hidden=!r;$('notifTest126').hidden=!r;$('notifDisable126').hidden=!r;
+ for(const id of ['notifSave126','notifTest126','notifDisable126','widgetCreate126','widgetRevoke126'])$(id).disabled=notifBusy126;
+ $('notifState126').textContent=r?'Notifications activées sur cet appareil':supported?'Notifications désactivées':'Notifications indisponibles dans ce navigateur. Sur iPhone, ouvre Mon organisation depuis son icône sur l’écran d’accueil.';
+}
+function openNotif126(){
+ const r=notifRecord126(),p=r?.prefs||{time:'07:00',reminder:15,summary:true};
+ $('notifTime126').value=p.time;$('notifReminder126').value=String(p.reminder);$('notifSummary126').checked=p.summary;
+ $('widgetToken126').value='';$('widgetTokenBox126').hidden=true;notifMessage126('');notifPaint126();$('notifDialog126').showModal();if(!r&&notifSupported126())void notifPrepare126();
+}
+function closeNotif126(){if(notifBusy126)return;$('widgetToken126').value='';$('widgetTokenBox126').hidden=true;$('notifDialog126').close();}
+function notifDecode126(s){return Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-s.length%4)%4)),c=>c.charCodeAt(0));}
+async function notifRegistration126(){return Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('Service de notifications indisponible. Ferme puis rouvre l’application.')),10000))]);}
+async function notifSetBadge126(count){
+ try{if(!navigator.setAppBadge)return;if(count>0)await navigator.setAppBadge(count);else if(navigator.clearAppBadge)await navigator.clearAppBadge();else await navigator.setAppBadge(0);}catch{}
+}
+function notifCount126(data,day){return (data?.tasks||[]).filter(t=>t.due===day&&!t.done).length;}
+function notifUseData126(data,day){
+ if(!notifRecord126()||day!==dateDay110()||data?.warnings?.length||!Array.isArray(data?.tasks))return;
+ notifSeq126++;notifLast126=Date.now();void notifSetBadge126(notifCount126(data,day));
+}
+async function notifSync126(force=false){
+ if(!active||!notifRecord126()||!navigator.setAppBadge||(!force&&Date.now()-notifLast126<30000))return;
+ const a=active,day=dateDay110(),seq=++notifSeq126;notifLast126=Date.now();
+ try{const d=await dayCall110('day',{day});if(seq===notifSeq126&&active===a&&notifRecord126()&&day===dateDay110()&&!d.warnings?.length)await notifSetBadge126(notifCount126(d,day));}
+ catch(e){if(seq===notifSeq126&&active===a&&e.status===409)await notifSetBadge126(0);}
+}
+async function notifPrepare126(){
+ if(notifPreparing126||!active||!notifSupported126())return;
+ notifPreparing126=true;notifPrepared126=null;notifPaint126();const a=active;
+ try{
+  const [config,reg]=await Promise.all([notifCall126('config'),notifRegistration126()]);
+  const sub=await reg.pushManager.getSubscription();
+  if(active===a)notifPrepared126={account:a,reg,sub,key:notifDecode126(config.publicKey)};
+ }catch(e){notifMessage126(e.message);}
+ finally{notifPreparing126=false;notifPaint126();}
+}
+async function enableNotif126(){
+ if(notifBusy126||!active||!notifSupported126())return;
+ if(Notification.permission==='denied'){notifMessage126('Autorise les notifications dans les réglages de l’iPhone.');return;}
+ if(!notifPrepared126||notifPrepared126.account!==active){await notifPrepare126();if(notifPrepared126)notifMessage126('Prêt. Appuie encore sur Activer.');return;}
+ const {reg,key}=notifPrepared126;let sub=notifPrepared126.sub,created=false,serverId=null;
+ // Start subscribe directly on the click: the browser may display its permission prompt.
+ let pending;try{if(!sub){pending=reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:key});created=true;}}catch(e){notifMessage126(e.message);return;}
+ notifBusy126=true;notifPaint126();
+ try{
+  if(pending)sub=await pending;
+  if(Notification.permission!=='granted')throw Error('Autorise les notifications dans les réglages de l’iPhone.');
+  const prefs=notifPrefs126(),result=await notifCall126('subscribe',{subscription:sub.toJSON(),...prefs});serverId=result.id;
+  if(!put37(notifKey126,{uid:active.uid,id:result.id,prefs}))throw Error('Stockage local indisponible.');
+  notifMessage126('Notifications activées. Tu peux envoyer un test.');void notifSync126(true);
+ }catch(e){if(serverId)await notifCall126('unsubscribe',{id:serverId}).catch(()=>{});if(created&&sub)await sub.unsubscribe().catch(()=>{});notifMessage126(e.message);notifPrepared126=null;}
+ finally{notifBusy126=false;notifPaint126();}
+}
+async function disableNotif126(quiet=false){
+ const r=notifRecord126();if(!r)return true;
+ // First disable server delivery; then unsubscribe this physical browser.
+ try{
+  await notifCall126('unsubscribe',{id:r.id});
+  if(navigator.serviceWorker){const reg=await notifRegistration126(),sub=await reg.pushManager.getSubscription();if(sub)await sub.unsubscribe();}
+  localStorage.removeItem(notifKey126);notifPrepared126=null;notifSeq126++;await notifSetBadge126(0);if(!quiet)notifMessage126('Notifications désactivées.');return true;
+ }catch(e){if(!quiet)notifMessage126(e.message);return false;}
+}
+async function notifAction126(action){
+ if(notifBusy126)return;
+ const r=notifRecord126();notifBusy126=true;notifPaint126();notifMessage126('');
+ try{
+  if(action==='save'&&r){const prefs=notifPrefs126();await notifCall126('preferences',{id:r.id,...prefs});put37(notifKey126,{...r,prefs});notifMessage126('Réglages enregistrés.');}
+  if(action==='test'&&r){await notifCall126('test',{id:r.id});notifMessage126('Notification envoyée au service push. Vérifie ton iPhone.');}
+  if(action==='disable'&&!await disableNotif126())throw Error('Désactivation impossible. Réessaie en ligne.');
+  if(action==='widget'){
+   if(!confirm('Créer une clé de lecture pour ton widget ? Une ancienne clé sera révoquée.'))return;
+   const result=await notifCall126('widget-create');$('widgetToken126').value=result.token;$('widgetTokenBox126').hidden=false;notifMessage126('Copie cette clé dans Scriptable. Elle donne accès à ton agenda du jour pendant un an. Garde-la privée.');
+  }
+  if(action==='revoke'){
+   if(!confirm('Révoquer la clé du widget ?'))return;
+   await notifCall126('widget-revoke');$('widgetToken126').value='';$('widgetTokenBox126').hidden=true;notifMessage126('Accès widget révoqué.');
+  }
+ }catch(e){notifMessage126(e.message);}
+ finally{notifBusy126=false;notifPaint126();}
+}
+async function copyWidget126(){try{await navigator.clipboard.writeText($('widgetToken126').value);notifMessage126('Clé copiée. Colle-la dans Scriptable.');}catch{$('widgetToken126').select();notifMessage126('Sélectionne et copie la clé.');}}
+function notifOpenDay126(){if(!active)return;try{if($('notifDialog126').open)closeNotif126();}catch{};go38('day');}
+function notifStart126(){
+ if(!active)return;
+ const stored=read37(notifKey126);
+ if(stored&&stored.uid!==active.uid){void notifSetBadge126(0);}
+ else if(stored)void notifSync126(true);else void notifSetBadge126(0);
+ try{const u=new URL(location.href);if(u.searchParams.has('agenda126')){u.searchParams.delete('agenda126');history.replaceState(null,'',u.href);notifOpenDay126();}}catch{}
+}
+if(navigator.serviceWorker?.addEventListener)navigator.serviceWorker.addEventListener('message',e=>{
+ if(e.data?.type==='MO_AGENDA_REFRESH126')void notifSync126(true);
+ if(e.data?.type==='MO_AGENDA_OPEN126'&&active){if(document.querySelector('dialog[open]'))return;notifOpenDay126();}
+});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')void notifSync126(true);});
+window.addEventListener('focus',()=>{void notifSync126(false);});
+setInterval(()=>{if(document.visibilityState==='visible')void notifSync126(false);},60000);
 
 resumeProfile114();
 </script></html>
