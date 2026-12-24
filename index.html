@@ -73,7 +73,8 @@ body[data-profile][data-module=menu] #hub38 .refreshActions118 #switchProfile{ma
 #refreshError119{position:fixed;z-index:3001;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 24px);transform:translateX(-50%);width:max-content;max-width:calc(100vw - 24px);padding:12px 15px;border-radius:12px;border:1px solid var(--border71,#8885);background:var(--panel71,#23272d);color:var(--ink71,#fff);box-shadow:0 4px 20px #0003;font-size:13px;text-align:center;pointer-events:none}
 #refreshError119[hidden]{display:none!important}
 #voiceKeyboard119{align-self:flex-start;font-size:13px;border-radius:10px;padding:8px 12px;min-height:36px;margin:0 0 6px}
-#voiceKeyboard119[hidden]{display:none!important}
+#voiceKeyboard119[hidden],#voiceNative125[hidden]{display:none!important}
+#voiceNative125{align-self:flex-start;font-size:13px;border-radius:10px;padding:8px 12px;min-height:36px;margin:0 0 6px}
 @keyframes refreshSpin118{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){#hubRefreshContent119,#refreshIndicator118{transition:none}#refreshIndicator118[data-spinning="true"] svg,#refreshButton118[data-spinning="true"] svg{animation:none}}
 </style>
@@ -939,7 +940,7 @@ body[data-profile][data-module=day] #day110 .dayDisconnect110{background:transpa
 @media(prefers-reduced-motion:reduce){#day110 button,#dayDialog110 button{transition:none}}
 
 </style>
-<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V124</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V124</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><div id="hubRefreshContent119"><header><h1>Mon organisation <small style="font-size:12px">V124</small></h1><div class="hubControls115"><button type="button" class="alt" id="assistantMenu115" title="Mon assistant" aria-label="Ouvrir Mon assistant IA" onclick="assistantOpen113(this)"><svg viewBox="0 0 24 24" fill="none" width="23" height="23" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></button><button type="button" class="alt theme71" id="hubTheme115" onclick="toggleTheme71()" aria-label="Changer le thème">☀</button><button type="button" class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></div></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="day"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'day',event)" aria-label="Ma journée"><span class="hubLegacy101">Ma journée →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-day110"></i></span><span class="hubName101">Ma journée</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><div class="refreshActions118"><button id="refreshButton118" class="alt" type="button" aria-label="Actualiser" title="Actualiser" onclick="refreshHome118()"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="switchProfile" class="alt">Changer de profil</button></div></div><div id="refreshIndicator118" hidden role="status" aria-live="polite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="refreshLabel118"></span></div><div id="refreshError119" hidden role="alert"></div></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button type="button" class="alt" onclick="switchProfile114()">Changer de profil sur cet appareil</button><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="day110" hidden><header><button id="dayBack122" class="alt dayBack122" onclick="dayBack110()" aria-label="Retour à la semaine"><span aria-hidden="true">‹</span><span>Semaine</span></button><h1 id="dayTitle122">Ma journée <small>V124</small></h1></header><p id="dayReturn110" class="dayNotice110" role="status"></p><div id="dayContent110"></div></main><dialog id="dayDialog110"><div id="dayDialogBody110"></div></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V124</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V124</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V124</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V124</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><button type="button" id="assistantFab113" hidden aria-label="Ouvrir Mon assistant IA" title="Mon assistant" onclick="assistantOpen113(this)">
+<div id="gate"><div class="welcome69"><div class="mark69" aria-hidden="true"><i></i><i></i><i></i><i></i></div><h1>Mon organisation</h1><p class="tag69">Votre quotidien, au même endroit.</p><p class="choose69">Choisir un profil</p><div class="profiles69"><button id="profileL" type="button"><span class="avatar69">L</span><span>Laurier</span><span class="arrow69" aria-hidden="true">›</span></button><button id="profileE" type="button"><span class="avatar69">É</span><span>Élodie</span><span class="arrow69" aria-hidden="true">›</span></button></div><div id="login"></div><p id="gateStatus" role="status"></p><footer>MON ORGANISATION · V125</footer></div></div><main id="finance38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mes finances <small style="font-size:12px">V125</small></h1><button class="alt" id="theme">☾</button></header><div id="cloudbar" class="muted" role="status"></div><div id="view"></div></main><main id="hub38" hidden><div id="hubRefreshContent119"><header><h1>Mon organisation <small style="font-size:12px">V125</small></h1><div class="hubControls115"><button type="button" class="alt" id="assistantMenu115" title="Mon assistant" aria-label="Ouvrir Mon assistant IA" onclick="assistantOpen113(this)"><svg viewBox="0 0 24 24" fill="none" width="23" height="23" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></button><button type="button" class="alt theme71" id="hubTheme115" onclick="toggleTheme71()" aria-label="Changer le thème">☀</button><button type="button" class="alt" aria-label="Réglages des modules" onclick="settings65()">⚙</button></div></header><p class="hubProfile101"><span class="hubLegacyProfile101">Profil : </span><span id="who38"></span></p><div class="hubTileGrid101"><section data-module65="finance"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'finance',event)" aria-label="Mes finances"><span class="hubLegacy101">Mes finances →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-finance101"></i></span><span class="hubName101">Mes finances</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="grocery"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'grocery',event)" aria-label="Mon épicerie"><span class="hubLegacy101">Mon épicerie →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-grocery101"></i></span><span class="hubName101">Mon épicerie</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="vehicles"><button style="width:100%;min-height:80px;font-size:22px;background:#263b53" onclick="expand66(this,'vehicles',event)" aria-label="Mes véhicules"><span class="hubLegacy101">Mes véhicules →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-vehicles101"></i></span><span class="hubName101">Mes véhicules</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="meals"><button style="width:100%;min-height:80px;font-size:22px;background:#644780" onclick="expand66(this,'meals',event)" aria-label="Mes repas"><span class="hubLegacy101">Mes repas →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-meals101"></i></span><span class="hubName101">Mes repas</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="workouts"><button style="width:100%;min-height:80px;font-size:22px;background:#681f2a;color:#fff" onclick="expand66(this,'workouts',event)" aria-label="Mes workouts"><span class="hubLegacy101">Mes workouts →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-workouts101"></i></span><span class="hubName101">Mes workouts</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section><section data-module65="day"><button style="width:100%;min-height:80px;font-size:22px" onclick="expand66(this,'day',event)" aria-label="Ma journée"><span class="hubLegacy101">Ma journée →</span><span class="hubNew101"><span class="hubIcon101" aria-hidden="true"><i class="hubIcon-day110"></i></span><span class="hubName101">Ma journée</span><span class="hubChevron101" aria-hidden="true">›</span></span></button></section></div><div class="refreshActions118"><button id="refreshButton118" class="alt" type="button" aria-label="Actualiser" title="Actualiser" onclick="refreshHome118()"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button id="switchProfile" class="alt">Changer de profil</button></div></div><div id="refreshIndicator118" hidden role="status" aria-live="polite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.1M20 4v7h-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="refreshLabel118"></span></div><div id="refreshError119" hidden role="alert"></div></main><dialog id="settings65" style="width:min(90vw,420px);border-radius:16px;background:#142b4d;color:white;border:1px solid #58718e;padding:20px"><h2>Mes modules</h2><p>Choisis les modules visibles sur ton profil.</p><div id="hubStyleSettings101" hidden><label for="hubStyle101">Style du menu principal</label><select id="hubStyle101" onchange="changeHubStyle101(this.value)"><option value="graphite">Graphite Minimal</option><option value="bento">Bento Premium</option><option value="halo">Halo Launcher</option><option value="carbon">Carbon Signature</option></select></div><div id="moduleChoices65"></div><button type="button" class="alt" onclick="switchProfile114()">Changer de profil sur cet appareil</button><button onclick="document.getElementById('settings65').close()">Terminé</button></dialog><main id="day110" hidden><header><button id="dayBack122" class="alt dayBack122" onclick="dayBack110()" aria-label="Retour à la semaine"><span aria-hidden="true">‹</span><span>Semaine</span></button><h1 id="dayTitle122">Ma journée <small>V125</small></h1></header><p id="dayReturn110" class="dayNotice110" role="status"></p><div id="dayContent110"></div></main><dialog id="dayDialog110"><div id="dayDialogBody110"></div></dialog><main id="workouts67" hidden><header><button class="alt" onclick="backWorkout67()">←</button><h1>Mes workouts <small>V125</small></h1></header><div id="workoutContent67"></div></main><main id="meals64" hidden><header><button class="alt" onclick="back64()">←</button><h1>Mes repas <small>V125</small></h1></header><div id="mealContent64"></div></main><main id="vehicles49" hidden><header><button class="alt" onclick="back49()">←</button><h1>Mes véhicules <small>V125</small></h1></header><p id="vstatus49" role="status"></p><div id="vcontent49"></div></main><main id="grocery38" hidden><header><button class="alt" onclick="go38('menu')" aria-label="Retour au menu">←</button><h1>Mon épicerie <small style="font-size:12px">V125</small></h1></header><div class="grid" id="owners38"></div><p id="groceryListLabel86" aria-live="polite"></p><section id="addsection73"><label for="store70">Ajouter à cette épicerie</label><div id="stores38"></div><div class="add70"><input id="search38" autocapitalize="sentences" enterkeyhint="done" placeholder="Ajouter un article…" autocomplete="off"><button type="button" id="add70" aria-label="Ajouter un article">+</button></div></div><input id="qty38" aria-label="Quantité" inputmode="decimal" placeholder="Quantité (facultative)"><input id="addPrice107" hidden inputmode="decimal" placeholder="Prix ($)" aria-label="Prix unitaire facultatif"><div id="suggest38" class="gbuttons38"></div></section><div id="total70" aria-live="polite"></div><p id="gstatus38" class="muted" role="status"></p><button id="undo38" hidden>Annuler le dernier achat</button><div id="list38"></div><section id="storemanage43"><details><summary>Gestion des magasins</summary><div id="storelist43"></div><select id="storeselect43" aria-label="Choisir un magasin"></select><input id="customstore43" placeholder="Nom du magasin" hidden><button id="addstore38" class="alt">+ Ajouter un magasin</button></details></section></main><dialog id="priceDialog45" style="width:min(85vw,340px);border:1px solid #78958b;border-radius:14px;padding:20px;background:var(--card,#123b39);color:var(--text,#fff)"><form id="priceForm45"><label for="priceInput45">Prix unitaire ($)</label><input id="priceInput45" type="text" inputmode="decimal" autocomplete="off" autofocus required style="font-size:18px;width:100%;margin:12px 0"><div class="grid"><button type="button" class="alt" onclick="$('priceDialog45').close()">Annuler</button><button type="submit">Enregistrer</button></div></form></dialog><nav id="nav" hidden></nav><button type="button" id="assistantFab113" hidden aria-label="Ouvrir Mon assistant IA" title="Mon assistant" onclick="assistantOpen113(this)">
   <svg viewBox="0 0 24 24" fill="none" width="24" height="24" aria-hidden="true"><path d="M12 3.5 14.4 9.6 20.5 12 14.4 14.4 12 20.5 9.6 14.4 3.5 12 9.6 9.6 12 3.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M19 2v6M16 5h6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg>
 </button>
 <dialog id="assistantDialog113" aria-labelledby="assistantTitle113" data-assistant-style="neural" data-assistant-state="idle">
@@ -954,7 +955,7 @@ body[data-profile][data-module=day] #day110 .dayDisconnect110{background:transpa
     <div id="assistantLog113" class="assistantLog113" role="log" aria-live="polite" aria-relevant="additions text"></div>
     <div id="assistantPanel123" hidden></div>
     <form id="assistantForm113" onsubmit="assistantSubmit113(event)">
-      <p id="assistantStatus113" role="status" aria-live="polite"></p><button id="voiceKeyboard119" type="button" class="alt" hidden onclick="useKeyboard119()">Dicter avec le clavier</button>
+      <p id="assistantStatus113" role="status" aria-live="polite"></p><button id="voiceKeyboard119" type="button" class="alt" hidden onclick="useKeyboard119()">Dicter avec le clavier</button><button id="voiceNative125" type="button" class="alt" hidden onclick="useNative125()">Réessayer la dictée iPhone</button>
       <div id="voiceRow114" hidden><span class="voiceDot114" aria-hidden="true"></span><span id="voiceLabel114" role="status" aria-live="polite"></span><button type="button" id="voiceCancel114" onclick="voiceCancel114()">Annuler</button></div>
       <div class="assistantComposer113">
         <textarea id="assistantInput113" rows="2" maxlength="2000" placeholder="Écris ta demande…" aria-label="Ton message"></textarea>
@@ -2900,7 +2901,7 @@ function updateDayBack112(){
  const title=dayView112==='day'?'Ma journée':dayView112==='week'?'Ma semaine':'Mon calendrier';
  $('dayBack122').setAttribute('aria-label',dayView112==='day'?'Retour à la semaine':dayView112==='week'?'Retour au mois':'Retour au menu');
  $('dayBack122').innerHTML='<span aria-hidden="true">‹</span><span>'+label+'</span>';
- $('dayTitle122').innerHTML=title+' <small>V124</small>';
+ $('dayTitle122').innerHTML=title+' <small>V125</small>';
 }
 function drawMonth112(){
  const root=$('dayContent110');if(!root)return;updateDayBack112();
@@ -3028,7 +3029,7 @@ const assistantPrompts113=['Ajoute 40 $ chez IGA aujourd’hui.','Ajoute du lait
 function assistantSync113(){
  const uid=active?.uid||null;
  if(assistantOwner113!==uid){
-  assistantEnd123();assistantStopMotion123();assistantClosing123=false;
+  voiceRoute125='native';assistantEnd123();assistantStopMotion123();assistantClosing123=false;
   $('assistantDialog113')?.classList?.remove('assistantClosing123');
   aiReset115(true);voiceCancel114(true);
   if(assistantPending113?.controller)assistantPending113.controller.abort();
@@ -3169,132 +3170,156 @@ function voiceLabel114(seconds){return '0:'+String(Math.max(0,Math.min(VOICE_TIM
 function voicePaint114(){
  const b=$('assistantMic114'),row=$('voiceRow114'),label=$('voiceLabel114'),input=$('assistantInput113');
  if(!b||!row||!input)return;
- const mode=voice114?.mode||'idle';
- b.disabled=!!assistantPending113||!!aiProposal115||['permission','transcribing','stopping'].includes(mode);
+ const mode=voice114?.mode||(voiceResetting125?'resetting':'idle');
+ b.disabled=!!assistantPending113||!!aiProposal115||['permission','transcribing','stopping','resetting'].includes(mode);
  b.dataset.state=mode;b.setAttribute('aria-pressed',mode==='recording'?'true':'false');
- b.setAttribute('aria-label',mode==='recording'?'Arrêter et transcrire':'Dicter un message');
- b.title=mode==='recording'?'Arrêter et transcrire':'Dicter un message';
+ const micLabel=mode==='recording'?'Arrêter et transcrire':mode==='resetting'?'Réinitialisation du microphone':installedIOS119()&&voiceRoute125==='audio'?'Dicter avec Gemini':'Dicter un message';
+ b.setAttribute('aria-label',micLabel);b.title=micLabel;
  row.hidden=mode==='idle'&&!voiceNotice114;
  row.dataset.state=mode;
- const status=mode==='recording'?'Enregistrement · '+voiceLabel114(Math.floor((Date.now()-voice114.started)/1000))+' / 0:45':mode==='permission'?'Autorise le microphone…':mode==='stopping'?'Préparation de l’enregistrement…':mode==='transcribing'?'Transcription en cours…':voiceNotice114;
+ const status=mode==='recording'?'Enregistrement · '+voiceLabel114(Math.floor((Date.now()-voice114.started)/1000))+' / 0:45':mode==='permission'?'Autorise le microphone…':mode==='stopping'?'Préparation de l’enregistrement…':mode==='transcribing'?'Transcription en cours…':mode==='resetting'?'Microphone en cours de réinitialisation…':voiceNotice114;
  if(label.textContent!==status)label.textContent=status;
- $('voiceCancel114').hidden=mode==='idle';
+ $('voiceCancel114').hidden=!voice114;
  input.readOnly=!!voice114;
  $('assistantSend113').disabled=!!aiProposal115||!!voice114||!!assistantPending113||!input.value.trim();
  aiScopePaint115();paintKeyboard119();assistantState123();
 }
-function voiceTracks114(v){try{v?.stream?.getTracks().forEach(t=>t.stop());}catch{}}
-function voiceCleanup114(v){if(!v)return;clearInterval(v.tick);clearTimeout(v.limit);clearTimeout(v.timeout);nativeCleanup119(v);voiceTracks114(v);}
+function voiceTracks114(v){const stream=v?.stream;if(v)v.stream=null;try{stream?.getTracks().forEach(t=>t.stop())}catch{}}
+function voiceCleanup114(v){if(!v)return;clearInterval(v.tick);clearTimeout(v.limit);clearTimeout(v.timeout);nativeCleanup119(v);const r=v.recorder;v.recorder=null;if(r){r.ondataavailable=r.onerror=r.onstop=null;try{if(r.state!=='inactive')r.stop()}catch{}}voiceTracks114(v);}
 function voiceCancel114(quiet=false){
  const v=voice114;
  if(!v){if(quiet)voiceNotice114='';return;}
  voice114=null;v.controller?.abort();voiceCleanup114(v);
- try{if(v.recorder?.state!=='inactive')v.recorder?.stop();}catch{}
  v.chunks=[];voiceNotice114=quiet?'':'Dictée annulée.';voicePaint114();
 }
 function voiceFail114(v,message){
  if(voice114!==v)return;
- voiceCancel114(true);assistantError113=message;assistantRender113();
+ if(v.iosAudio)keyboardOffer119=true;voiceCancel114(true);assistantError113=message;assistantRender113();
 }
-// V119 — installed iOS web app: use the platform speech service rather than the broken audio blob path.
+// V125 — every tap owns one speech session; never restart a closed recognizer.
 function installedIOS119(){
  const ua=String(navigator.userAgent||'');
  const ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&Number(navigator.maxTouchPoints)>1);
  return ios&&(navigator.standalone===true||matchMedia('(display-mode: standalone)').matches);
 }
-let keyboardOffer119=false;
+let keyboardOffer119=false,voiceRoute125='native',voiceResetting125=false,voiceResetTimer125=null;
+const VOICE_RESET125=450,VOICE_FIRST_RESULT125=15000;
+function voiceCanRecord125(){return !!navigator.mediaDevices?.getUserMedia&&typeof MediaRecorder!=='undefined'}
+function voiceValidText125(raw){
+ const t=String(raw||'').trim();return !!t&&!/[<>»«]{2,}|\uFFFD|\bS[»«]\s*k€/iu.test(t)&&/[\p{L}\p{N}]/u.test(t)
+}
+function voiceReset125(){
+ // Chromium/WebKit can deliver end before all audio resources have been released.
+ // Do not auto-start after a timeout: the next tap must be a fresh user gesture.
+ clearTimeout(voiceResetTimer125);voiceResetting125=true;
+ voiceResetTimer125=setTimeout(()=>{voiceResetting125=false;voiceResetTimer125=null;voicePaint114()},VOICE_RESET125);
+}
 function paintKeyboard119(){
- const b=$('voiceKeyboard119');if(!b)return;
- b.hidden=!installedIOS119()||!keyboardOffer119||!!voice114||!!assistantPending113||!!aiProposal115;
+ const b=$('voiceKeyboard119'),alt=$('voiceNative125'),ready=!voice114&&!assistantPending113&&!aiProposal115&&!aiExecuting116;
+ if(b)b.hidden=!installedIOS119()||!keyboardOffer119||!ready;
+ if(alt){alt.hidden=!installedIOS119()||voiceRoute125!=='audio'||!ready;alt.disabled=voiceResetting125;}
 }
 function useKeyboard119(){
  if(assistantClosing123||assistantPanel123!=='chat'||voice114||assistantPending113||aiProposal115||aiExecuting116)return;
- keyboardOffer119=false;
- voiceNotice114='Utilise le microphone du clavier de l’iPhone.';
- assistantError113='';assistantRender113();$('assistantInput113')?.focus();
+ keyboardOffer119=false;voiceNotice114='Utilise le microphone du clavier de l’iPhone.';assistantError113='';
+ assistantRender113();$('assistantInput113')?.focus();
 }
-function nativeError119(v,message){
+function useNative125(){
+ if(assistantClosing123||assistantPanel123!=='chat'||voice114||voiceResetting125||assistantPending113||aiProposal115||aiExecuting116||!active)return;
+ voiceRoute125='native';keyboardOffer119=false;assistantError113='';voiceNotice114='Dictée iPhone prête. Appuie sur le micro.';assistantRender113();
+}
+function nativeError119(v,message,alternate=true){
  if(voice114!==v)return;
  keyboardOffer119=true;
+ if(alternate&&voiceCanRecord125()){
+  voiceRoute125='audio';
+  message+=' Appuie de nouveau sur le micro pour réessayer avec Gemini.';
+ }
  voiceFail114(v,message);
 }
-function nativeFinish119(v){
- if(voice114!==v)return;
- if(active!==v.account||!$('assistantDialog113')?.open){voiceCancel114(true);return;}
- const t=(v.finalText||'').trim();
- if(!t||/[<>»«]{2,}|\uFFFD|\bS[»«]\s*k€/iu.test(t)||!/[\p{L}\p{N}]/u.test(t)){
-  nativeError119(v,'Aucune parole reconnue. Réessaie ou utilise le microphone du clavier.');return;
- }
- voice114=null;
- // The recognition service has already stopped, unless we arrived here via its timeout.
- voiceCleanup114(v);
+function voiceAppend125(text,provisional=false){
  const input=$('assistantInput113'),prefix=input.value.trim();
- input.value=(prefix?prefix+' '+t:t).slice(0,2000);assistantDraft113=input.value;
- voiceNotice114='Texte transcrit. Vérifie-le avant de l’envoyer.';assistantError113='';keyboardOffer119=false;
- assistantRender113();
+ input.value=(prefix?prefix+' '+text.trim():text.trim()).slice(0,2000);assistantDraft113=input.value;
+ voiceNotice114=provisional?'Texte provisoire. Vérifie-le avant de l’envoyer.':'Texte transcrit. Vérifie-le avant de l’envoyer.';
+ assistantError113='';keyboardOffer119=false;
+}
+function nativeFinish119(v){
+ if(voice114!==v||v.finished)return;
+ if(active!==v.account||!$('assistantDialog113')?.open){voiceCancel114(true);return;}
+ let t=(v.finalText||'').trim(),provisional=false;
+ if(!voiceValidText125(t)&&voiceValidText125(v.interimText)){t=v.interimText.trim();provisional=true;}
+ if(!voiceValidText125(t)){
+  nativeError119(v,'Aucune parole reconnue par l’iPhone.');return;
+ }
+ v.finished=true;voice114=null;
+ // Release even if WebKit signaled end; detach callbacks before abort to prevent reentrancy.
+ voiceCleanup114(v);voiceAppend125(t,provisional);assistantRender113();
 }
 function nativeStart119(){
- if(assistantClosing123||assistantPanel123!=='chat'||voice114||assistantPending113||aiProposal115||aiExecuting116||!active||!$('assistantDialog113')?.open)return;
+ if(assistantClosing123||assistantPanel123!=='chat'||voice114||voiceResetting125||assistantPending113||aiProposal115||aiExecuting116||!active||!$('assistantDialog113')?.open)return;
  keyboardOffer119=false;voiceNotice114='';assistantError113='';
  const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;
  if(typeof Recognition!=='function'){
   keyboardOffer119=true;
-  assistantError113='La reconnaissance vocale intégrée n’est pas disponible dans ce mode. Utilise le microphone du clavier.';
+  if(voiceCanRecord125()){voiceRoute125='audio';assistantError113='La dictée iPhone est indisponible. Appuie de nouveau sur le micro pour utiliser Gemini.';}
+  else assistantError113='La dictée iPhone est indisponible. Utilise le microphone du clavier.';
   assistantRender113();return;
  }
- const v={mode:'permission',account:active,chunks:[],bytes:0,stream:null,recorder:null,native:true,recognition:null,ended:false,finalText:''};
+ const v={mode:'permission',account:active,chunks:[],bytes:0,stream:null,recorder:null,native:true,recognition:null,finished:false,finalText:'',interimText:''};
  voice114=v;assistantRender113();
  try{
   const recognition=new Recognition();v.recognition=recognition;
-  recognition.lang='fr-CA';
-  // Let the platform end each short command naturally after a pause, or stop on a second tap.
-  recognition.continuous=false;recognition.interimResults=true;recognition.maxAlternatives=1;
+  recognition.lang='fr-CA';recognition.continuous=false;recognition.interimResults=true;recognition.maxAlternatives=1;
   recognition.onstart=()=>{
-   if(voice114!==v)return;
+   if(voice114!==v||v.mode!=='permission')return;
    clearTimeout(v.timeout);v.started=Date.now();v.mode='recording';voicePaint114();
-   v.tick=setInterval(()=>{if(voice114===v&&v.mode==='recording')voicePaint114();},250);
-   v.limit=setTimeout(()=>{if(voice114===v&&v.mode==='recording')voiceStop114();},VOICE_TIME114*1000);
+   v.tick=setInterval(()=>{if(voice114===v&&v.mode==='recording')voicePaint114()},250);
+   v.limit=setTimeout(()=>{if(voice114===v&&v.mode==='recording')voiceStop114()},VOICE_TIME114*1000);
+   // A known WebKit failure can report "start" yet never supply a recognition result.
+   v.firstResult=setTimeout(()=>{if(voice114===v&&v.mode==='recording'&&!v.finalText&&!v.interimText)nativeError119(v,'Aucun résultat reçu de la dictée iPhone.')},VOICE_FIRST_RESULT125);
   };
   recognition.onresult=e=>{
-   if(voice114!==v||active!==v.account)return;
-   const parts=[];
-   for(let i=0;i<e.results.length;i++){const r=e.results[i];if(r.isFinal&&typeof r[0]?.transcript==='string')parts.push(r[0].transcript.trim());}
-   if(parts.length)v.finalText=parts.join(' ').slice(0,2000);
+   if(voice114!==v||active!==v.account||v.finished)return;
+   const finals=[],interims=[];
+   for(let i=0;i<e.results.length;i++){const r=e.results[i],t=r[0]?.transcript;if(typeof t==='string'&&t.trim())(r.isFinal?finals:interims).push(t.trim());}
+   if(finals.length)v.finalText=finals.join(' ').slice(0,2000);
+   v.interimText=interims.join(' ').slice(0,2000);
+   if(finals.length||interims.length)clearTimeout(v.firstResult);
   };
-  recognition.onnomatch=()=>{if(voice114===v)nativeError119(v,'Aucune parole reconnue. Réessaie ou utilise le microphone du clavier.');};
+  recognition.onnomatch=()=>{if(voice114===v)nativeFinish119(v)};
   recognition.onerror=e=>{
    if(voice114!==v)return;
+   if(voiceValidText125(v.finalText)){nativeFinish119(v);return;}
    const errors={
-    'not-allowed':'Autorise la reconnaissance vocale sur ton iPhone. Tu peux aussi utiliser le microphone du clavier.',
-    'service-not-allowed':'Le service de reconnaissance vocale est indisponible. Utilise le microphone du clavier.',
-    'audio-capture':'Le microphone est indisponible dans ce mode. Utilise le microphone du clavier.',
-    'no-speech':'Aucune parole reconnue. Réessaie ou utilise le microphone du clavier.',
-    'network':'Le service de reconnaissance vocale est indisponible. Utilise le microphone du clavier.'
+    'not-allowed':'Autorise la reconnaissance vocale sur ton iPhone.',
+    'service-not-allowed':'Le service de reconnaissance vocale de l’iPhone est indisponible.',
+    'audio-capture':'Le microphone iPhone est indisponible.',
+    'no-speech':'Aucune parole reconnue par l’iPhone.',
+    'network':'Le service de reconnaissance vocale de l’iPhone est indisponible.'
    };
-   nativeError119(v,errors[e?.error]||'Dictée interrompue. Réessaie ou utilise le microphone du clavier.');
+   nativeError119(v,errors[e?.error]||'Dictée iPhone interrompue.',e?.error!=='not-allowed');
   };
-  recognition.onend=()=>{
-   v.ended=true;
-   if(voice114===v)nativeFinish119(v);
-  };
-  // Bound a missing start event; the UI must never remain blocked on iOS.
-  v.timeout=setTimeout(()=>nativeError119(v,'Impossible de démarrer la dictée. Utilise le microphone du clavier.'),8000);
+  recognition.onend=()=>{if(voice114===v)nativeFinish119(v)};
+  v.timeout=setTimeout(()=>nativeError119(v,'Impossible de démarrer la dictée iPhone.'),8000);
   recognition.start();
- }catch{nativeError119(v,'Impossible de démarrer la dictée. Utilise le microphone du clavier.');}
+ }catch{nativeError119(v,'Impossible de démarrer la dictée iPhone.');}
 }
 function nativeStop119(v){
- v.mode='stopping';clearInterval(v.tick);clearTimeout(v.limit);clearTimeout(v.timeout);voicePaint114();
- v.timeout=setTimeout(()=>{if(voice114===v)nativeFinish119(v);},4500);
- try{v.recognition.stop();}
- catch{nativeFinish119(v);}
+ if(voice114!==v||v.mode!=='recording')return;
+ v.mode='stopping';clearInterval(v.tick);clearTimeout(v.limit);clearTimeout(v.timeout);clearTimeout(v.firstResult);voicePaint114();
+ v.timeout=setTimeout(()=>{if(voice114===v)nativeFinish119(v)},4500);
+ // Preserve all results before cancelling; a final result is normally delivered before end.
+ try{v.recognition.stop()}catch{nativeFinish119(v)}
 }
 function nativeCleanup119(v){
- if(!v?.native)return;
- // Detach first: abort may synchronously emit error/end; never insert late text.
- const r=v.recognition;if(!r)return;
- r.onstart=r.onresult=r.onnomatch=r.onerror=r.onend=null;
- if(!v.ended)try{r.abort();}catch{}
- v.recognition=null;
+ if(!v?.native)return;clearTimeout(v.firstResult);
+ const r=v.recognition;v.recognition=null;
+ if(r){
+  r.onstart=r.onresult=r.onnomatch=r.onerror=r.onend=null;
+  // Explicitly abort the old recognition even after end, then wait briefly for the OS.
+  try{r.abort()}catch{}
+  voiceReset125();
+ }
 }
 
 function voiceMime114(raw){
@@ -3305,18 +3330,22 @@ function voiceMime114(raw){
 }
 async function voiceToggle114(){
  if(voice114?.mode==='recording'){voiceStop114();return;}
- if(installedIOS119()){nativeStart119();return;}
+ if(voiceResetting125)return;
+ if(installedIOS119()&&voiceRoute125==='native'){nativeStart119();return;}
  if(assistantClosing123||assistantPanel123!=='chat'||voice114||assistantPending113||aiProposal115||aiExecuting116||!active||!$('assistantDialog113')?.open)return;
  voiceNotice114='';assistantError113='';
- if(!navigator.mediaDevices?.getUserMedia||typeof MediaRecorder==='undefined'){
+ if(!voiceCanRecord125()){
   assistantError113='Microphone indisponible ici. Tu peux utiliser la dictée de ton clavier ou écrire ton message.';assistantRender113();return;
  }
- const v={mode:'permission',account:active,chunks:[],bytes:0,stream:null,recorder:null};voice114=v;assistantRender113();
+ const v={mode:'permission',account:active,chunks:[],bytes:0,stream:null,recorder:null,iosAudio:installedIOS119()&&voiceRoute125==='audio'};voice114=v;assistantRender113();
+ // Bound permission hangs; a late permission grant is immediately released.
+ v.timeout=setTimeout(()=>{if(voice114===v&&v.mode==='permission')voiceFail114(v,'Le microphone n’a pas répondu. Réessaie.')},15000);
  try{
   const stream=await navigator.mediaDevices.getUserMedia({audio:true,video:false});
   v.stream=stream;
   if(voice114!==v||active!==v.account||!$('assistantDialog113')?.open){voiceTracks114(v);if(voice114===v)voiceCancel114(true);return;}
-  const formats=['audio/webm;codecs=opus','audio/mp4','audio/webm','audio/ogg;codecs=opus'];
+  clearTimeout(v.timeout);
+ const formats=v.iosAudio?['audio/mp4','audio/mp4;codecs=mp4a.40.2','audio/webm;codecs=opus','audio/webm','audio/ogg;codecs=opus']:['audio/webm;codecs=opus','audio/mp4','audio/webm','audio/ogg;codecs=opus'];
   const preferred=formats.find(t=>MediaRecorder.isTypeSupported?.(t));
   let recorder;
   try{recorder=new MediaRecorder(stream,{...(preferred?{mimeType:preferred}:{}),audioBitsPerSecond:64000});}
@@ -3339,7 +3368,10 @@ async function voiceToggle114(){
    const blob=new Blob(v.chunks,{type:mime});v.chunks=[];
    voiceTranscribe114(v,blob,mime);
   };
-  v.started=Date.now();recorder.start(1000);v.mode='recording';voicePaint114();
+  v.started=Date.now();
+ // iOS fallback uses one complete container instead of sliced MP4 fragments.
+ if(v.iosAudio)recorder.start();else recorder.start(1000);
+ v.mode='recording';voicePaint114();
   v.tick=setInterval(()=>{if(voice114!==v)return;if(Date.now()-v.started>=VOICE_TIME114*1000)voiceStop114();else voicePaint114();},250);
   v.limit=setTimeout(()=>{if(voice114===v&&v.mode==='recording')voiceStop114();},VOICE_TIME114*1000);
  }catch(e){
@@ -3372,11 +3404,9 @@ async function voiceTranscribe114(v,blob,mime){
    throw Error(typeof body.error==='string'?body.error:'Transcription indisponible.');
   }
   if(typeof body.transcript!=='string')throw Error('La fonction Supabase doit être mise à jour en V118.');
-  const t=body.transcript.trim();if(!t)throw Error('Aucune parole reconnue. Réessaie.');if(/[<>]{2,}|\uFFFD/u.test(t))throw Error('Transcription incohérente. Réessaie.');
-  const input=$('assistantInput113'),prefix=input.value.trim();
-  input.value=(prefix?prefix+' '+t:t).slice(0,2000);assistantDraft113=input.value;
-  voiceNotice114='Texte transcrit. Vérifie-le avant de l’envoyer.';assistantError113='';
- }catch(e){if(matches()){assistantError113=v.controller.signal.aborted?'Délai de transcription dépassé. Réessaie.':String(e?.message||'Transcription indisponible.');voiceNotice114='';}}
+  const t=body.transcript.trim();if(!t)throw Error('Aucune parole reconnue. Réessaie.');if(!voiceValidText125(t))throw Error('Transcription incohérente. Réessaie.');
+  voiceAppend125(t);
+ }catch(e){if(matches()){assistantError113=v.controller.signal.aborted?'Délai de transcription dépassé. Réessaie.':String(e?.message||'Transcription indisponible.');voiceNotice114='';if(v.iosAudio)keyboardOffer119=true;}}
  finally{if(voice114===v){voice114=null;voiceCleanup114(v);assistantRender113();}}
 }
 $('assistantDialog113')?.addEventListener('close',()=>voiceCancel114(true));
